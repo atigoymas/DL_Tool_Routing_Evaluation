@@ -1,0 +1,86 @@
+{
+    "activate_my_card": {
+      "label": 0,
+      "description": "Help with activating a new or replacement card."
+    },
+    "age_limit": {
+      "label": 1,
+      "description": "Questions about age requirements for opening or using an account."
+    },
+    "apple_pay_or_google_pay": {
+      "label": 2,
+      "description": "Help with using a card with Apple Pay or Google Pay."
+    },
+    "atm_support": {
+      "label": 3,
+      "description": "Questions about ATM availability, compatibility, or supported ATM usage."
+    },
+    "automatic_top_up": {
+      "label": 4,
+      "description": "Help with setting up, managing, or understanding automatic account top-ups."
+    },
+    "balance_not_updated_after_bank_transfer": {
+      "label": 5,
+      "description": "Help when an account balance has not updated after a bank transfer."
+    },
+    "balance_not_updated_after_cheque_or_cash_deposit": {
+      "label": 6,
+      "description": "Help when an account balance has not updated after a cheque or cash deposit."
+    },
+    "beneficiary_not_allowed": {
+      "label": 7,
+      "description": "Help when a beneficiary cannot be added, selected, or used for a transfer."
+    },
+    "cancel_transfer": {
+      "label": 8,
+      "description": "Help with cancelling or stopping a transfer."
+    },
+    "card_about_to_expire": {
+      "label": 9,
+      "description": "Questions about a card that is approaching its expiration date."
+    },
+    "card_acceptance": {
+      "label": 10,
+      "description": "Questions about where or under what conditions a card can be used."
+    },
+    "card_arrival": {
+      "label": 11,
+      "description": "Help with the status or arrival of a card that has been ordered."
+    },
+    "card_delivery_estimate": {
+      "label": 12,
+      "description": "Questions about how long card delivery is expected to take."
+    },
+    "card_linking": {
+      "label": 13,
+      "description": "Help with linking or connecting a card to an account."
+    },
+    "card_not_working": {
+      "label": 14,
+      "description": "Help when a card is not working during normal use."
+    },
+    "card_payment_fee_charged": {
+      "label": 15,
+      "description": "Help with an unexpected fee associated with a card payment."
+    },
+    "card_payment_not_recognised": {
+      "label": 16,
+      "description": "Help with a card payment or transaction that the user does not recognize."
+    },
+    "card_payment_wrong_exchange_rate": {
+      "label": 17,
+      "description": "Help when an incorrect exchange rate appears to have been applied to a card payment."
+    },
+    "card_swallowed": {
+      "label": 18,
+      "description": "Help when an ATM has retained the user's card."
+    },
+    "cash_withdrawal_charge": {
+      "label": 19,
+      "description": "Help with an unexpected fee associated with an ATM cash withdrawal."
+    },
+    "cash_withdrawal_not_recognised": {
+      "label": 20,
+      "description": "Help with an ATM cash withdrawal that the user does not recognize."
+    }
+  }
