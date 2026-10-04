@@ -13,9 +13,10 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from models import jev, llm
+from models import jev, laya, llm
 
 MODELS = {
+    "laya": laya,
     "jev": jev,
     "llm": llm,
 }
