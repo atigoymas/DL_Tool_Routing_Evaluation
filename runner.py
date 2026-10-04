@@ -6,6 +6,7 @@ and shared tool descriptions, then saves results in a common format.
 """
 
 import json
+import os
 import time
 
 from dotenv import load_dotenv
@@ -61,6 +62,7 @@ def run():
                 "correct": correct,
             })
 
+    os.makedirs("results", exist_ok=True)
     with open("results/results.json", "w") as f:
         json.dump(results, f, indent=2)
 
