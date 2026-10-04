@@ -1,0 +1,1122 @@
+[
+  {
+    "example_id": 0,
+    "text": "The atm won't give my card back!",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "automatic_top_up",
+      "card_about_to_expire",
+      "card_payment_not_recognised",
+      "cash_withdrawal_not_recognised",
+      "card_swallowed"
+    ]
+  },
+  {
+    "example_id": 0,
+    "text": "The atm won't give my card back!",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "balance_not_updated_after_bank_transfer",
+      "card_payment_fee_charged",
+      "card_acceptance",
+      "card_about_to_expire",
+      "cancel_transfer",
+      "card_linking",
+      "beneficiary_not_allowed",
+      "card_payment_wrong_exchange_rate",
+      "card_swallowed",
+      "card_delivery_estimate"
+    ]
+  },
+  {
+    "example_id": 0,
+    "text": "The atm won't give my card back!",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "card_arrival",
+      "card_acceptance",
+      "card_not_working",
+      "card_payment_fee_charged",
+      "card_payment_not_recognised",
+      "atm_support",
+      "card_about_to_expire",
+      "cash_withdrawal_charge",
+      "activate_my_card",
+      "apple_pay_or_google_pay",
+      "cancel_transfer",
+      "card_swallowed",
+      "beneficiary_not_allowed",
+      "card_linking",
+      "age_limit",
+      "card_delivery_estimate",
+      "balance_not_updated_after_bank_transfer",
+      "automatic_top_up",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_payment_wrong_exchange_rate"
+    ]
+  },
+  {
+    "example_id": 1,
+    "text": "Where can the card be used?",
+    "true_label": "card_acceptance",
+    "candidate_tools": [
+      "card_acceptance",
+      "card_about_to_expire",
+      "automatic_top_up",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "beneficiary_not_allowed"
+    ]
+  },
+  {
+    "example_id": 1,
+    "text": "Where can the card be used?",
+    "true_label": "card_acceptance",
+    "candidate_tools": [
+      "card_linking",
+      "card_payment_wrong_exchange_rate",
+      "card_acceptance",
+      "card_delivery_estimate",
+      "card_not_working",
+      "beneficiary_not_allowed",
+      "balance_not_updated_after_bank_transfer",
+      "card_arrival",
+      "apple_pay_or_google_pay",
+      "card_payment_fee_charged"
+    ]
+  },
+  {
+    "example_id": 1,
+    "text": "Where can the card be used?",
+    "true_label": "card_acceptance",
+    "candidate_tools": [
+      "cash_withdrawal_charge",
+      "card_linking",
+      "cash_withdrawal_not_recognised",
+      "automatic_top_up",
+      "card_arrival",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_payment_fee_charged",
+      "card_swallowed",
+      "apple_pay_or_google_pay",
+      "activate_my_card",
+      "card_payment_not_recognised",
+      "card_acceptance",
+      "card_about_to_expire",
+      "atm_support",
+      "age_limit",
+      "cancel_transfer",
+      "card_not_working",
+      "beneficiary_not_allowed",
+      "card_payment_wrong_exchange_rate",
+      "card_delivery_estimate"
+    ]
+  },
+  {
+    "example_id": 2,
+    "text": "WTF??? I tried to withdraw some money at a Metro bank on High St. Kensington and without any notice it disappeared in the machine. The bank was already closed so I couldn't do anything. How do I get it back?",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "cancel_transfer",
+      "card_acceptance",
+      "age_limit",
+      "card_swallowed",
+      "balance_not_updated_after_cheque_or_cash_deposit"
+    ]
+  },
+  {
+    "example_id": 2,
+    "text": "WTF??? I tried to withdraw some money at a Metro bank on High St. Kensington and without any notice it disappeared in the machine. The bank was already closed so I couldn't do anything. How do I get it back?",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "card_delivery_estimate",
+      "atm_support",
+      "apple_pay_or_google_pay",
+      "activate_my_card",
+      "cash_withdrawal_not_recognised",
+      "card_about_to_expire",
+      "card_acceptance",
+      "automatic_top_up",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_swallowed"
+    ]
+  },
+  {
+    "example_id": 2,
+    "text": "WTF??? I tried to withdraw some money at a Metro bank on High St. Kensington and without any notice it disappeared in the machine. The bank was already closed so I couldn't do anything. How do I get it back?",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "card_payment_wrong_exchange_rate",
+      "card_payment_not_recognised",
+      "activate_my_card",
+      "beneficiary_not_allowed",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_arrival",
+      "balance_not_updated_after_bank_transfer",
+      "cash_withdrawal_not_recognised",
+      "apple_pay_or_google_pay",
+      "cash_withdrawal_charge",
+      "card_acceptance",
+      "card_not_working",
+      "age_limit",
+      "automatic_top_up",
+      "cancel_transfer",
+      "card_linking",
+      "card_payment_fee_charged",
+      "card_delivery_estimate",
+      "card_swallowed",
+      "atm_support"
+    ]
+  },
+  {
+    "example_id": 3,
+    "text": "How fast can you deliver?",
+    "true_label": "card_delivery_estimate",
+    "candidate_tools": [
+      "card_payment_fee_charged",
+      "cash_withdrawal_charge",
+      "atm_support",
+      "card_delivery_estimate",
+      "card_payment_not_recognised"
+    ]
+  },
+  {
+    "example_id": 3,
+    "text": "How fast can you deliver?",
+    "true_label": "card_delivery_estimate",
+    "candidate_tools": [
+      "card_delivery_estimate",
+      "card_swallowed",
+      "apple_pay_or_google_pay",
+      "card_payment_wrong_exchange_rate",
+      "cash_withdrawal_charge",
+      "card_not_working",
+      "cancel_transfer",
+      "card_payment_fee_charged",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "automatic_top_up"
+    ]
+  },
+  {
+    "example_id": 3,
+    "text": "How fast can you deliver?",
+    "true_label": "card_delivery_estimate",
+    "candidate_tools": [
+      "card_delivery_estimate",
+      "atm_support",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "activate_my_card",
+      "card_swallowed",
+      "card_about_to_expire",
+      "card_payment_not_recognised",
+      "cash_withdrawal_charge",
+      "card_acceptance",
+      "cash_withdrawal_not_recognised",
+      "beneficiary_not_allowed",
+      "card_not_working",
+      "card_payment_wrong_exchange_rate",
+      "card_payment_fee_charged",
+      "age_limit",
+      "cancel_transfer",
+      "automatic_top_up",
+      "card_linking",
+      "apple_pay_or_google_pay",
+      "card_arrival"
+    ]
+  },
+  {
+    "example_id": 4,
+    "text": "What's the right way to activate my card?",
+    "true_label": "activate_my_card",
+    "candidate_tools": [
+      "cash_withdrawal_not_recognised",
+      "activate_my_card",
+      "card_acceptance",
+      "cancel_transfer",
+      "card_swallowed"
+    ]
+  },
+  {
+    "example_id": 4,
+    "text": "What's the right way to activate my card?",
+    "true_label": "activate_my_card",
+    "candidate_tools": [
+      "atm_support",
+      "card_not_working",
+      "card_payment_not_recognised",
+      "cancel_transfer",
+      "card_arrival",
+      "card_acceptance",
+      "card_delivery_estimate",
+      "card_payment_wrong_exchange_rate",
+      "activate_my_card",
+      "age_limit"
+    ]
+  },
+  {
+    "example_id": 4,
+    "text": "What's the right way to activate my card?",
+    "true_label": "activate_my_card",
+    "candidate_tools": [
+      "cash_withdrawal_charge",
+      "card_payment_wrong_exchange_rate",
+      "card_payment_fee_charged",
+      "card_linking",
+      "card_delivery_estimate",
+      "automatic_top_up",
+      "card_payment_not_recognised",
+      "card_arrival",
+      "card_not_working",
+      "atm_support",
+      "card_acceptance",
+      "activate_my_card",
+      "cash_withdrawal_not_recognised",
+      "beneficiary_not_allowed",
+      "cancel_transfer",
+      "card_about_to_expire",
+      "card_swallowed",
+      "apple_pay_or_google_pay",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "balance_not_updated_after_bank_transfer"
+    ]
+  },
+  {
+    "example_id": 5,
+    "text": "can google pay be used to make a top-up",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "card_acceptance",
+      "card_linking",
+      "apple_pay_or_google_pay",
+      "card_arrival",
+      "beneficiary_not_allowed"
+    ]
+  },
+  {
+    "example_id": 5,
+    "text": "can google pay be used to make a top-up",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "cash_withdrawal_not_recognised",
+      "card_about_to_expire",
+      "atm_support",
+      "card_payment_fee_charged",
+      "card_arrival",
+      "cash_withdrawal_charge",
+      "balance_not_updated_after_bank_transfer",
+      "apple_pay_or_google_pay",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "cancel_transfer"
+    ]
+  },
+  {
+    "example_id": 5,
+    "text": "can google pay be used to make a top-up",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "balance_not_updated_after_bank_transfer",
+      "apple_pay_or_google_pay",
+      "cancel_transfer",
+      "beneficiary_not_allowed",
+      "card_payment_not_recognised",
+      "card_payment_fee_charged",
+      "cash_withdrawal_not_recognised",
+      "activate_my_card",
+      "card_acceptance",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_swallowed",
+      "card_about_to_expire",
+      "card_payment_wrong_exchange_rate",
+      "cash_withdrawal_charge",
+      "card_arrival",
+      "age_limit",
+      "atm_support",
+      "card_delivery_estimate",
+      "card_linking",
+      "automatic_top_up"
+    ]
+  },
+  {
+    "example_id": 6,
+    "text": "going to need a new card what are the fees and time it takes",
+    "true_label": "card_about_to_expire",
+    "candidate_tools": [
+      "apple_pay_or_google_pay",
+      "card_about_to_expire",
+      "cash_withdrawal_not_recognised",
+      "card_payment_wrong_exchange_rate",
+      "automatic_top_up"
+    ]
+  },
+  {
+    "example_id": 6,
+    "text": "going to need a new card what are the fees and time it takes",
+    "true_label": "card_about_to_expire",
+    "candidate_tools": [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "cash_withdrawal_charge",
+      "balance_not_updated_after_bank_transfer",
+      "age_limit",
+      "activate_my_card",
+      "card_not_working",
+      "apple_pay_or_google_pay",
+      "card_swallowed",
+      "card_acceptance",
+      "card_about_to_expire"
+    ]
+  },
+  {
+    "example_id": 6,
+    "text": "going to need a new card what are the fees and time it takes",
+    "true_label": "card_about_to_expire",
+    "candidate_tools": [
+      "balance_not_updated_after_bank_transfer",
+      "card_payment_not_recognised",
+      "age_limit",
+      "card_arrival",
+      "cancel_transfer",
+      "automatic_top_up",
+      "apple_pay_or_google_pay",
+      "card_payment_wrong_exchange_rate",
+      "card_not_working",
+      "card_delivery_estimate",
+      "card_acceptance",
+      "cash_withdrawal_charge",
+      "beneficiary_not_allowed",
+      "card_linking",
+      "card_about_to_expire",
+      "card_swallowed",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_payment_fee_charged",
+      "atm_support",
+      "activate_my_card"
+    ]
+  },
+  {
+    "example_id": 7,
+    "text": "I deposited a check but my balance is still the same.",
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "candidate_tools": [
+      "activate_my_card",
+      "age_limit",
+      "cash_withdrawal_not_recognised",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_about_to_expire"
+    ]
+  },
+  {
+    "example_id": 7,
+    "text": "I deposited a check but my balance is still the same.",
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "candidate_tools": [
+      "card_acceptance",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_about_to_expire",
+      "card_payment_wrong_exchange_rate",
+      "card_arrival",
+      "age_limit",
+      "cash_withdrawal_not_recognised",
+      "atm_support",
+      "balance_not_updated_after_bank_transfer",
+      "card_linking"
+    ]
+  },
+  {
+    "example_id": 7,
+    "text": "I deposited a check but my balance is still the same.",
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "candidate_tools": [
+      "card_swallowed",
+      "card_payment_fee_charged",
+      "beneficiary_not_allowed",
+      "atm_support",
+      "balance_not_updated_after_bank_transfer",
+      "apple_pay_or_google_pay",
+      "card_arrival",
+      "age_limit",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "activate_my_card",
+      "card_delivery_estimate",
+      "card_acceptance",
+      "card_linking",
+      "card_about_to_expire",
+      "automatic_top_up",
+      "cash_withdrawal_not_recognised",
+      "cancel_transfer",
+      "card_not_working",
+      "cash_withdrawal_charge",
+      "card_payment_not_recognised"
+    ]
+  },
+  {
+    "example_id": 8,
+    "text": "Can you please show me where I can find the location to link my card?",
+    "true_label": "card_linking",
+    "candidate_tools": [
+      "card_linking",
+      "cancel_transfer",
+      "card_about_to_expire",
+      "card_swallowed",
+      "card_not_working"
+    ]
+  },
+  {
+    "example_id": 8,
+    "text": "Can you please show me where I can find the location to link my card?",
+    "true_label": "card_linking",
+    "candidate_tools": [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_delivery_estimate",
+      "card_swallowed",
+      "card_acceptance",
+      "cash_withdrawal_charge",
+      "atm_support",
+      "card_arrival",
+      "card_linking",
+      "cancel_transfer",
+      "card_payment_wrong_exchange_rate"
+    ]
+  },
+  {
+    "example_id": 8,
+    "text": "Can you please show me where I can find the location to link my card?",
+    "true_label": "card_linking",
+    "candidate_tools": [
+      "cancel_transfer",
+      "activate_my_card",
+      "card_payment_fee_charged",
+      "cash_withdrawal_not_recognised",
+      "balance_not_updated_after_bank_transfer",
+      "atm_support",
+      "age_limit",
+      "automatic_top_up",
+      "cash_withdrawal_charge",
+      "beneficiary_not_allowed",
+      "card_swallowed",
+      "card_payment_wrong_exchange_rate",
+      "card_payment_not_recognised",
+      "card_acceptance",
+      "card_linking",
+      "card_arrival",
+      "apple_pay_or_google_pay",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_not_working",
+      "card_about_to_expire"
+    ]
+  },
+  {
+    "example_id": 9,
+    "text": "Can I add money with Apple Pay?",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "atm_support",
+      "card_arrival",
+      "apple_pay_or_google_pay",
+      "card_acceptance",
+      "card_delivery_estimate"
+    ]
+  },
+  {
+    "example_id": 9,
+    "text": "Can I add money with Apple Pay?",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "card_not_working",
+      "card_linking",
+      "beneficiary_not_allowed",
+      "card_payment_wrong_exchange_rate",
+      "apple_pay_or_google_pay",
+      "card_acceptance",
+      "card_swallowed",
+      "cash_withdrawal_charge",
+      "card_delivery_estimate",
+      "activate_my_card"
+    ]
+  },
+  {
+    "example_id": 9,
+    "text": "Can I add money with Apple Pay?",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "beneficiary_not_allowed",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "automatic_top_up",
+      "age_limit",
+      "card_acceptance",
+      "card_swallowed",
+      "card_payment_wrong_exchange_rate",
+      "card_payment_not_recognised",
+      "card_arrival",
+      "cancel_transfer",
+      "card_not_working",
+      "card_about_to_expire",
+      "activate_my_card",
+      "balance_not_updated_after_bank_transfer",
+      "apple_pay_or_google_pay",
+      "card_delivery_estimate",
+      "card_linking",
+      "atm_support",
+      "card_payment_fee_charged",
+      "cash_withdrawal_charge"
+    ]
+  },
+  {
+    "example_id": 10,
+    "text": "I made a transfer a few hours ago from a UK banking account.  I do not yet see the transfer.  Please check on this for me.",
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "candidate_tools": [
+      "balance_not_updated_after_bank_transfer",
+      "card_payment_wrong_exchange_rate",
+      "card_linking",
+      "card_swallowed",
+      "age_limit"
+    ]
+  },
+  {
+    "example_id": 10,
+    "text": "I made a transfer a few hours ago from a UK banking account.  I do not yet see the transfer.  Please check on this for me.",
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "candidate_tools": [
+      "card_linking",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "apple_pay_or_google_pay",
+      "automatic_top_up",
+      "card_delivery_estimate",
+      "card_about_to_expire",
+      "card_swallowed",
+      "cash_withdrawal_charge",
+      "balance_not_updated_after_bank_transfer",
+      "beneficiary_not_allowed"
+    ]
+  },
+  {
+    "example_id": 10,
+    "text": "I made a transfer a few hours ago from a UK banking account.  I do not yet see the transfer.  Please check on this for me.",
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "candidate_tools": [
+      "card_about_to_expire",
+      "cash_withdrawal_charge",
+      "card_acceptance",
+      "balance_not_updated_after_bank_transfer",
+      "beneficiary_not_allowed",
+      "apple_pay_or_google_pay",
+      "activate_my_card",
+      "cancel_transfer",
+      "card_swallowed",
+      "atm_support",
+      "card_linking",
+      "card_delivery_estimate",
+      "age_limit",
+      "cash_withdrawal_not_recognised",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_payment_wrong_exchange_rate",
+      "card_not_working",
+      "card_payment_fee_charged",
+      "card_arrival",
+      "card_payment_not_recognised"
+    ]
+  },
+  {
+    "example_id": 11,
+    "text": "What age can sign up for services?",
+    "true_label": "age_limit",
+    "candidate_tools": [
+      "activate_my_card",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "age_limit",
+      "balance_not_updated_after_bank_transfer",
+      "card_arrival"
+    ]
+  },
+  {
+    "example_id": 11,
+    "text": "What age can sign up for services?",
+    "true_label": "age_limit",
+    "candidate_tools": [
+      "card_delivery_estimate",
+      "card_payment_wrong_exchange_rate",
+      "card_linking",
+      "age_limit",
+      "activate_my_card",
+      "apple_pay_or_google_pay",
+      "card_acceptance",
+      "card_not_working",
+      "card_payment_fee_charged",
+      "cash_withdrawal_not_recognised"
+    ]
+  },
+  {
+    "example_id": 11,
+    "text": "What age can sign up for services?",
+    "true_label": "age_limit",
+    "candidate_tools": [
+      "card_not_working",
+      "atm_support",
+      "activate_my_card",
+      "automatic_top_up",
+      "card_payment_fee_charged",
+      "apple_pay_or_google_pay",
+      "card_delivery_estimate",
+      "card_swallowed",
+      "age_limit",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "cancel_transfer",
+      "balance_not_updated_after_bank_transfer",
+      "card_arrival",
+      "cash_withdrawal_charge",
+      "card_linking",
+      "card_payment_wrong_exchange_rate",
+      "cash_withdrawal_not_recognised",
+      "beneficiary_not_allowed",
+      "card_acceptance",
+      "card_payment_not_recognised"
+    ]
+  },
+  {
+    "example_id": 12,
+    "text": "How can I resolve a problem where my card won't go through at all?",
+    "true_label": "card_not_working",
+    "candidate_tools": [
+      "card_about_to_expire",
+      "card_payment_wrong_exchange_rate",
+      "automatic_top_up",
+      "card_not_working",
+      "age_limit"
+    ]
+  },
+  {
+    "example_id": 12,
+    "text": "How can I resolve a problem where my card won't go through at all?",
+    "true_label": "card_not_working",
+    "candidate_tools": [
+      "card_swallowed",
+      "automatic_top_up",
+      "card_payment_wrong_exchange_rate",
+      "card_acceptance",
+      "apple_pay_or_google_pay",
+      "card_payment_fee_charged",
+      "card_not_working",
+      "balance_not_updated_after_bank_transfer",
+      "card_delivery_estimate",
+      "cash_withdrawal_not_recognised"
+    ]
+  },
+  {
+    "example_id": 12,
+    "text": "How can I resolve a problem where my card won't go through at all?",
+    "true_label": "card_not_working",
+    "candidate_tools": [
+      "card_payment_not_recognised",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "age_limit",
+      "apple_pay_or_google_pay",
+      "card_linking",
+      "beneficiary_not_allowed",
+      "card_not_working",
+      "activate_my_card",
+      "balance_not_updated_after_bank_transfer",
+      "card_swallowed",
+      "card_acceptance",
+      "card_delivery_estimate",
+      "automatic_top_up",
+      "cash_withdrawal_charge",
+      "card_payment_wrong_exchange_rate",
+      "cash_withdrawal_not_recognised",
+      "cancel_transfer",
+      "card_about_to_expire",
+      "card_arrival",
+      "atm_support"
+    ]
+  },
+  {
+    "example_id": 13,
+    "text": "What is the process for activating my card?",
+    "true_label": "activate_my_card",
+    "candidate_tools": [
+      "activate_my_card",
+      "card_delivery_estimate",
+      "cancel_transfer",
+      "card_payment_wrong_exchange_rate",
+      "balance_not_updated_after_bank_transfer"
+    ]
+  },
+  {
+    "example_id": 13,
+    "text": "What is the process for activating my card?",
+    "true_label": "activate_my_card",
+    "candidate_tools": [
+      "card_payment_wrong_exchange_rate",
+      "card_not_working",
+      "card_delivery_estimate",
+      "cash_withdrawal_not_recognised",
+      "cancel_transfer",
+      "card_payment_fee_charged",
+      "cash_withdrawal_charge",
+      "activate_my_card",
+      "automatic_top_up",
+      "beneficiary_not_allowed"
+    ]
+  },
+  {
+    "example_id": 13,
+    "text": "What is the process for activating my card?",
+    "true_label": "activate_my_card",
+    "candidate_tools": [
+      "cancel_transfer",
+      "activate_my_card",
+      "card_payment_fee_charged",
+      "card_swallowed",
+      "age_limit",
+      "cash_withdrawal_not_recognised",
+      "cash_withdrawal_charge",
+      "card_arrival",
+      "card_acceptance",
+      "balance_not_updated_after_bank_transfer",
+      "card_payment_wrong_exchange_rate",
+      "card_not_working",
+      "automatic_top_up",
+      "card_linking",
+      "card_payment_not_recognised",
+      "card_delivery_estimate",
+      "apple_pay_or_google_pay",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "beneficiary_not_allowed",
+      "card_about_to_expire"
+    ]
+  },
+  {
+    "example_id": 14,
+    "text": "How come I'm not allowed to transfer funds right now? I just keep getting an error message.",
+    "true_label": "beneficiary_not_allowed",
+    "candidate_tools": [
+      "automatic_top_up",
+      "cash_withdrawal_not_recognised",
+      "beneficiary_not_allowed",
+      "card_delivery_estimate",
+      "cash_withdrawal_charge"
+    ]
+  },
+  {
+    "example_id": 14,
+    "text": "How come I'm not allowed to transfer funds right now? I just keep getting an error message.",
+    "true_label": "beneficiary_not_allowed",
+    "candidate_tools": [
+      "card_linking",
+      "card_swallowed",
+      "card_about_to_expire",
+      "automatic_top_up",
+      "cash_withdrawal_charge",
+      "card_acceptance",
+      "card_arrival",
+      "beneficiary_not_allowed",
+      "balance_not_updated_after_bank_transfer",
+      "activate_my_card"
+    ]
+  },
+  {
+    "example_id": 14,
+    "text": "How come I'm not allowed to transfer funds right now? I just keep getting an error message.",
+    "true_label": "beneficiary_not_allowed",
+    "candidate_tools": [
+      "card_about_to_expire",
+      "atm_support",
+      "activate_my_card",
+      "card_payment_wrong_exchange_rate",
+      "age_limit",
+      "card_payment_fee_charged",
+      "cancel_transfer",
+      "balance_not_updated_after_bank_transfer",
+      "card_linking",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_delivery_estimate",
+      "cash_withdrawal_charge",
+      "card_acceptance",
+      "apple_pay_or_google_pay",
+      "beneficiary_not_allowed",
+      "card_arrival",
+      "card_payment_not_recognised",
+      "card_swallowed",
+      "card_not_working",
+      "automatic_top_up"
+    ]
+  },
+  {
+    "example_id": 15,
+    "text": "Can I have it be delivered at a certain time?",
+    "true_label": "card_delivery_estimate",
+    "candidate_tools": [
+      "card_linking",
+      "card_delivery_estimate",
+      "card_swallowed",
+      "card_about_to_expire",
+      "beneficiary_not_allowed"
+    ]
+  },
+  {
+    "example_id": 15,
+    "text": "Can I have it be delivered at a certain time?",
+    "true_label": "card_delivery_estimate",
+    "candidate_tools": [
+      "card_not_working",
+      "card_swallowed",
+      "atm_support",
+      "card_payment_wrong_exchange_rate",
+      "cash_withdrawal_not_recognised",
+      "apple_pay_or_google_pay",
+      "card_acceptance",
+      "card_about_to_expire",
+      "activate_my_card",
+      "card_delivery_estimate"
+    ]
+  },
+  {
+    "example_id": 15,
+    "text": "Can I have it be delivered at a certain time?",
+    "true_label": "card_delivery_estimate",
+    "candidate_tools": [
+      "apple_pay_or_google_pay",
+      "atm_support",
+      "cancel_transfer",
+      "cash_withdrawal_not_recognised",
+      "card_acceptance",
+      "card_not_working",
+      "cash_withdrawal_charge",
+      "card_arrival",
+      "activate_my_card",
+      "balance_not_updated_after_bank_transfer",
+      "beneficiary_not_allowed",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_swallowed",
+      "automatic_top_up",
+      "card_linking",
+      "card_payment_fee_charged",
+      "card_payment_not_recognised",
+      "age_limit",
+      "card_delivery_estimate",
+      "card_payment_wrong_exchange_rate"
+    ]
+  },
+  {
+    "example_id": 16,
+    "text": "The rate applied to my foreign purchase was incorrect",
+    "true_label": "card_payment_wrong_exchange_rate",
+    "candidate_tools": [
+      "card_payment_wrong_exchange_rate",
+      "balance_not_updated_after_bank_transfer",
+      "card_not_working",
+      "card_delivery_estimate",
+      "age_limit"
+    ]
+  },
+  {
+    "example_id": 16,
+    "text": "The rate applied to my foreign purchase was incorrect",
+    "true_label": "card_payment_wrong_exchange_rate",
+    "candidate_tools": [
+      "card_acceptance",
+      "card_payment_wrong_exchange_rate",
+      "cash_withdrawal_charge",
+      "age_limit",
+      "beneficiary_not_allowed",
+      "card_payment_not_recognised",
+      "card_not_working",
+      "card_about_to_expire",
+      "card_payment_fee_charged",
+      "automatic_top_up"
+    ]
+  },
+  {
+    "example_id": 16,
+    "text": "The rate applied to my foreign purchase was incorrect",
+    "true_label": "card_payment_wrong_exchange_rate",
+    "candidate_tools": [
+      "card_payment_not_recognised",
+      "card_payment_wrong_exchange_rate",
+      "card_swallowed",
+      "atm_support",
+      "age_limit",
+      "automatic_top_up",
+      "card_payment_fee_charged",
+      "cancel_transfer",
+      "card_linking",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_delivery_estimate",
+      "cash_withdrawal_charge",
+      "activate_my_card",
+      "card_arrival",
+      "balance_not_updated_after_bank_transfer",
+      "beneficiary_not_allowed",
+      "cash_withdrawal_not_recognised",
+      "card_about_to_expire",
+      "apple_pay_or_google_pay",
+      "card_not_working"
+    ]
+  },
+  {
+    "example_id": 17,
+    "text": "There is a payment that is not mine in the app.  Please advise/",
+    "true_label": "card_payment_not_recognised",
+    "candidate_tools": [
+      "card_payment_not_recognised",
+      "card_about_to_expire",
+      "beneficiary_not_allowed",
+      "cash_withdrawal_not_recognised",
+      "card_payment_fee_charged"
+    ]
+  },
+  {
+    "example_id": 17,
+    "text": "There is a payment that is not mine in the app.  Please advise/",
+    "true_label": "card_payment_not_recognised",
+    "candidate_tools": [
+      "card_arrival",
+      "cash_withdrawal_charge",
+      "card_payment_not_recognised",
+      "apple_pay_or_google_pay",
+      "atm_support",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_payment_wrong_exchange_rate",
+      "card_acceptance",
+      "card_about_to_expire",
+      "automatic_top_up"
+    ]
+  },
+  {
+    "example_id": 17,
+    "text": "There is a payment that is not mine in the app.  Please advise/",
+    "true_label": "card_payment_not_recognised",
+    "candidate_tools": [
+      "card_about_to_expire",
+      "card_payment_not_recognised",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_linking",
+      "cancel_transfer",
+      "card_payment_wrong_exchange_rate",
+      "card_not_working",
+      "card_delivery_estimate",
+      "apple_pay_or_google_pay",
+      "beneficiary_not_allowed",
+      "balance_not_updated_after_bank_transfer",
+      "automatic_top_up",
+      "card_arrival",
+      "age_limit",
+      "activate_my_card",
+      "cash_withdrawal_not_recognised",
+      "cash_withdrawal_charge",
+      "card_payment_fee_charged",
+      "atm_support",
+      "card_acceptance"
+    ]
+  },
+  {
+    "example_id": 18,
+    "text": "I got my American Express in Apple Pay, why is top up not working?",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "apple_pay_or_google_pay",
+      "cancel_transfer",
+      "cash_withdrawal_charge",
+      "card_payment_wrong_exchange_rate",
+      "card_linking"
+    ]
+  },
+  {
+    "example_id": 18,
+    "text": "I got my American Express in Apple Pay, why is top up not working?",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "card_arrival",
+      "card_payment_not_recognised",
+      "card_payment_fee_charged",
+      "beneficiary_not_allowed",
+      "activate_my_card",
+      "atm_support",
+      "cash_withdrawal_charge",
+      "automatic_top_up",
+      "card_payment_wrong_exchange_rate",
+      "apple_pay_or_google_pay"
+    ]
+  },
+  {
+    "example_id": 18,
+    "text": "I got my American Express in Apple Pay, why is top up not working?",
+    "true_label": "apple_pay_or_google_pay",
+    "candidate_tools": [
+      "card_payment_fee_charged",
+      "card_delivery_estimate",
+      "balance_not_updated_after_bank_transfer",
+      "apple_pay_or_google_pay",
+      "age_limit",
+      "card_payment_not_recognised",
+      "automatic_top_up",
+      "atm_support",
+      "cancel_transfer",
+      "card_acceptance",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "card_payment_wrong_exchange_rate",
+      "cash_withdrawal_not_recognised",
+      "beneficiary_not_allowed",
+      "card_linking",
+      "cash_withdrawal_charge",
+      "card_about_to_expire",
+      "card_swallowed",
+      "card_arrival",
+      "activate_my_card"
+    ]
+  },
+  {
+    "example_id": 19,
+    "text": "What should I do with my atm that got stuck?",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "card_not_working",
+      "automatic_top_up",
+      "card_acceptance",
+      "card_arrival",
+      "card_swallowed"
+    ]
+  },
+  {
+    "example_id": 19,
+    "text": "What should I do with my atm that got stuck?",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "card_acceptance",
+      "cancel_transfer",
+      "activate_my_card",
+      "card_swallowed",
+      "atm_support",
+      "card_about_to_expire",
+      "card_payment_not_recognised",
+      "cash_withdrawal_not_recognised",
+      "automatic_top_up",
+      "balance_not_updated_after_cheque_or_cash_deposit"
+    ]
+  },
+  {
+    "example_id": 19,
+    "text": "What should I do with my atm that got stuck?",
+    "true_label": "card_swallowed",
+    "candidate_tools": [
+      "age_limit",
+      "balance_not_updated_after_bank_transfer",
+      "cash_withdrawal_not_recognised",
+      "card_payment_not_recognised",
+      "beneficiary_not_allowed",
+      "automatic_top_up",
+      "card_not_working",
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      "activate_my_card",
+      "card_payment_fee_charged",
+      "cash_withdrawal_charge",
+      "cancel_transfer",
+      "apple_pay_or_google_pay",
+      "card_payment_wrong_exchange_rate",
+      "card_swallowed",
+      "card_linking",
+      "atm_support",
+      "card_about_to_expire",
+      "card_arrival",
+      "card_acceptance"
+    ]
+  }
+]
