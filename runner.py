@@ -8,10 +8,13 @@ and shared tool descriptions, then saves results in a common format.
 import json
 import time
 
-from models import jev, laya, llm
+from dotenv import load_dotenv
+
+load_dotenv()
+
+from models import jev, llm
 
 MODELS = {
-    "laya": laya,
     "jev": jev,
     "llm": llm,
 }
