@@ -1,0 +1,1802 @@
+[
+  {
+    "example_id": 0,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": 0.2693,
+    "latency_ms": 13989.94820000371,
+    "correct": false
+  },
+  {
+    "example_id": 0,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 1.0,
+    "latency_ms": 351.3332000002265,
+    "correct": true
+  },
+  {
+    "example_id": 0,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": null,
+    "latency_ms": 3839.735699999437,
+    "correct": true
+  },
+  {
+    "example_id": 0,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 0.9488,
+    "latency_ms": 125.05620000592899,
+    "correct": true
+  },
+  {
+    "example_id": 0,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 1.0,
+    "latency_ms": 243.11820000002626,
+    "correct": true
+  },
+  {
+    "example_id": 0,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": null,
+    "latency_ms": 2771.7869999978575,
+    "correct": true
+  },
+  {
+    "example_id": 0,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "atm_support",
+    "confidence": 0.9891,
+    "latency_ms": 198.37700000061886,
+    "correct": false
+  },
+  {
+    "example_id": 0,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 1.0,
+    "latency_ms": 352.6772000041092,
+    "correct": true
+  },
+  {
+    "example_id": 0,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": null,
+    "latency_ms": 2563.0123000009917,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": 0.4898,
+    "latency_ms": 260.35789999878034,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": 1.0,
+    "latency_ms": 250.2126999970642,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": null,
+    "latency_ms": 2702.383399999235,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": 0.7044,
+    "latency_ms": 114.6939000027487,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": 1.0,
+    "latency_ms": 238.07030000170926,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": null,
+    "latency_ms": 4454.111099999864,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": 0.3366,
+    "latency_ms": 259.4091999999364,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": 1.0,
+    "latency_ms": 252.75959999999031,
+    "correct": true
+  },
+  {
+    "example_id": 1,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_acceptance",
+    "predicted_label": "card_acceptance",
+    "confidence": null,
+    "latency_ms": 2379.2616999999154,
+    "correct": true
+  },
+  {
+    "example_id": 2,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": 0.9079,
+    "latency_ms": 89.64730000298005,
+    "correct": false
+  },
+  {
+    "example_id": 2,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 0.67,
+    "latency_ms": 250.7047999970382,
+    "correct": true
+  },
+  {
+    "example_id": 2,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": null,
+    "latency_ms": 3648.9646999980323,
+    "correct": true
+  },
+  {
+    "example_id": 2,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "cash_withdrawal_not_recognised",
+    "confidence": 0.3461,
+    "latency_ms": 181.96639999951003,
+    "correct": false
+  },
+  {
+    "example_id": 2,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "cash_withdrawal_not_recognised",
+    "confidence": 0.99,
+    "latency_ms": 252.2668000019621,
+    "correct": false
+  },
+  {
+    "example_id": 2,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "atm_support",
+    "confidence": null,
+    "latency_ms": 2638.2239000013215,
+    "correct": false
+  },
+  {
+    "example_id": 2,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "cash_withdrawal_not_recognised",
+    "confidence": 0.5905,
+    "latency_ms": 233.33029999776045,
+    "correct": false
+  },
+  {
+    "example_id": 2,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "cash_withdrawal_not_recognised",
+    "confidence": 0.97,
+    "latency_ms": 275.6909000017913,
+    "correct": false
+  },
+  {
+    "example_id": 2,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "cash_withdrawal_not_recognised",
+    "confidence": null,
+    "latency_ms": 30024.373399995966,
+    "correct": false
+  },
+  {
+    "example_id": 3,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "atm_support",
+    "confidence": 0.3806,
+    "latency_ms": 55.61969999689609,
+    "correct": false
+  },
+  {
+    "example_id": 3,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 1.0,
+    "latency_ms": 245.7570999977179,
+    "correct": true
+  },
+  {
+    "example_id": 3,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": null,
+    "latency_ms": 5555.845100003353,
+    "correct": true
+  },
+  {
+    "example_id": 3,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 0.5241,
+    "latency_ms": 328.1879999994999,
+    "correct": true
+  },
+  {
+    "example_id": 3,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 1.0,
+    "latency_ms": 255.72839999949792,
+    "correct": true
+  },
+  {
+    "example_id": 3,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": null,
+    "latency_ms": 4804.57259999821,
+    "correct": true
+  },
+  {
+    "example_id": 3,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_arrival",
+    "confidence": 0.9802,
+    "latency_ms": 295.34530000091763,
+    "correct": false
+  },
+  {
+    "example_id": 3,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 0.98,
+    "latency_ms": 385.8392999973148,
+    "correct": true
+  },
+  {
+    "example_id": 3,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": null,
+    "latency_ms": 5592.356699999073,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 0.9015,
+    "latency_ms": 261.3696000044001,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 1.0,
+    "latency_ms": 228.54760000336682,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": null,
+    "latency_ms": 2644.2743000006885,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 0.9956,
+    "latency_ms": 101.34960000141291,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 1.0,
+    "latency_ms": 255.43820000166306,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": null,
+    "latency_ms": 6045.697400004428,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 1.0,
+    "latency_ms": 321.4829999997164,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 1.0,
+    "latency_ms": 263.21119999920484,
+    "correct": true
+  },
+  {
+    "example_id": 4,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": null,
+    "latency_ms": 5982.312599997385,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.8936,
+    "latency_ms": 240.92039999959525,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.99,
+    "latency_ms": 264.0278000035323,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": null,
+    "latency_ms": 2545.240899999044,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.5698,
+    "latency_ms": 308.05030000192346,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 1.0,
+    "latency_ms": 244.0896000043722,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": null,
+    "latency_ms": 3681.8637999967905,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.9999,
+    "latency_ms": 141.79019999573939,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.95,
+    "latency_ms": 272.28780000586994,
+    "correct": true
+  },
+  {
+    "example_id": 5,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "automatic_top_up",
+    "confidence": null,
+    "latency_ms": 2557.39480000193,
+    "correct": false
+  },
+  {
+    "example_id": 6,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "card_about_to_expire",
+    "confidence": 0.3895,
+    "latency_ms": 258.2022999995388,
+    "correct": true
+  },
+  {
+    "example_id": 6,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "card_about_to_expire",
+    "confidence": 0.99,
+    "latency_ms": 246.07639999885578,
+    "correct": true
+  },
+  {
+    "example_id": 6,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "card_about_to_expire",
+    "confidence": null,
+    "latency_ms": 7412.830700006452,
+    "correct": true
+  },
+  {
+    "example_id": 6,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "card_about_to_expire",
+    "confidence": 0.5715,
+    "latency_ms": 291.557799995644,
+    "correct": true
+  },
+  {
+    "example_id": 6,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "activate_my_card",
+    "confidence": 0.75,
+    "latency_ms": 257.7603999961866,
+    "correct": false
+  },
+  {
+    "example_id": 6,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "activate_my_card",
+    "confidence": null,
+    "latency_ms": 5521.779999995488,
+    "correct": false
+  },
+  {
+    "example_id": 6,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "card_payment_fee_charged",
+    "confidence": 0.9997,
+    "latency_ms": 263.44699999754084,
+    "correct": false
+  },
+  {
+    "example_id": 6,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 0.78,
+    "latency_ms": 249.69830000190996,
+    "correct": false
+  },
+  {
+    "example_id": 6,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_about_to_expire",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": null,
+    "latency_ms": 4400.754599999345,
+    "correct": false
+  },
+  {
+    "example_id": 7,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": 0.9533,
+    "latency_ms": 259.42859999486245,
+    "correct": true
+  },
+  {
+    "example_id": 7,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": 1.0,
+    "latency_ms": 266.98339999711607,
+    "correct": true
+  },
+  {
+    "example_id": 7,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": null,
+    "latency_ms": 2621.847299997171,
+    "correct": true
+  },
+  {
+    "example_id": 7,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": 0.8922,
+    "latency_ms": 210.40150000044378,
+    "correct": true
+  },
+  {
+    "example_id": 7,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": 1.0,
+    "latency_ms": 254.03360000200337,
+    "correct": true
+  },
+  {
+    "example_id": 7,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": null,
+    "latency_ms": 2684.5418000011705,
+    "correct": true
+  },
+  {
+    "example_id": 7,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": 0.6394,
+    "latency_ms": 242.07149999710964,
+    "correct": false
+  },
+  {
+    "example_id": 7,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": 1.0,
+    "latency_ms": 241.39109999669017,
+    "correct": true
+  },
+  {
+    "example_id": 7,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "predicted_label": "balance_not_updated_after_cheque_or_cash_deposit",
+    "confidence": null,
+    "latency_ms": 2230.9112999937497,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": 0.9883,
+    "latency_ms": 80.56249999935972,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": 1.0,
+    "latency_ms": 295.04950000409735,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": null,
+    "latency_ms": 2778.698099995381,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": 0.991,
+    "latency_ms": 190.42069999704836,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": 1.0,
+    "latency_ms": 285.98390000115614,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": null,
+    "latency_ms": 2857.448700000532,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": 1.0,
+    "latency_ms": 240.59780000243336,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": 1.0,
+    "latency_ms": 280.82919999724254,
+    "correct": true
+  },
+  {
+    "example_id": 8,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_linking",
+    "predicted_label": "card_linking",
+    "confidence": null,
+    "latency_ms": 5103.622899994662,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.8687,
+    "latency_ms": 219.88409999903524,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 1.0,
+    "latency_ms": 247.45999999868218,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": null,
+    "latency_ms": 2309.710299996368,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.9954,
+    "latency_ms": 240.24659999849973,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.96,
+    "latency_ms": 266.8961000017589,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": null,
+    "latency_ms": 2549.5286000004853,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 1.0,
+    "latency_ms": 104.74320000503212,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.86,
+    "latency_ms": 270.741000000271,
+    "correct": true
+  },
+  {
+    "example_id": 9,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": null,
+    "latency_ms": 2369.8131999990437,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": 0.9675,
+    "latency_ms": 238.91419999563368,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": 1.0,
+    "latency_ms": 264.2340999955195,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": null,
+    "latency_ms": 2643.2027999981074,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": 0.9684,
+    "latency_ms": 123.3996999944793,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": 1.0,
+    "latency_ms": 289.92290000314824,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": null,
+    "latency_ms": 2335.071400004381,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": 0.4906,
+    "latency_ms": 269.70540000183973,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": 1.0,
+    "latency_ms": 256.56540000636596,
+    "correct": true
+  },
+  {
+    "example_id": 10,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "balance_not_updated_after_bank_transfer",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": null,
+    "latency_ms": 4818.136800000502,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": 0.9803,
+    "latency_ms": 198.41359999554697,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": 1.0,
+    "latency_ms": 240.86360000364948,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": null,
+    "latency_ms": 5064.317600001232,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": 0.9995,
+    "latency_ms": 278.80919999734033,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": 1.0,
+    "latency_ms": 269.6479999940493,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": null,
+    "latency_ms": 2849.1987000015797,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": 1.0,
+    "latency_ms": 114.84040000505047,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": 1.0,
+    "latency_ms": 249.66069999936735,
+    "correct": true
+  },
+  {
+    "example_id": 11,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "age_limit",
+    "predicted_label": "age_limit",
+    "confidence": null,
+    "latency_ms": 2266.2247000043862,
+    "correct": true
+  },
+  {
+    "example_id": 12,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_not_working",
+    "predicted_label": "card_not_working",
+    "confidence": 0.6911,
+    "latency_ms": 257.45569999708096,
+    "correct": true
+  },
+  {
+    "example_id": 12,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_not_working",
+    "predicted_label": "card_not_working",
+    "confidence": 1.0,
+    "latency_ms": 268.6898999963887,
+    "correct": true
+  },
+  {
+    "example_id": 12,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_not_working",
+    "predicted_label": "card_not_working",
+    "confidence": null,
+    "latency_ms": 5219.764800000121,
+    "correct": true
+  },
+  {
+    "example_id": 12,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_not_working",
+    "predicted_label": "cash_withdrawal_not_recognised",
+    "confidence": 0.7258,
+    "latency_ms": 286.3976000007824,
+    "correct": false
+  },
+  {
+    "example_id": 12,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_not_working",
+    "predicted_label": "card_not_working",
+    "confidence": 1.0,
+    "latency_ms": 277.57069999643136,
+    "correct": true
+  },
+  {
+    "example_id": 12,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_not_working",
+    "predicted_label": "card_not_working",
+    "confidence": null,
+    "latency_ms": 2361.7918000018108,
+    "correct": true
+  },
+  {
+    "example_id": 12,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_not_working",
+    "predicted_label": "card_swallowed",
+    "confidence": 0.934,
+    "latency_ms": 185.54939999739872,
+    "correct": false
+  },
+  {
+    "example_id": 12,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_not_working",
+    "predicted_label": "card_not_working",
+    "confidence": 1.0,
+    "latency_ms": 253.86599999910686,
+    "correct": true
+  },
+  {
+    "example_id": 12,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_not_working",
+    "predicted_label": "card_not_working",
+    "confidence": null,
+    "latency_ms": 3637.970999996469,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 0.9979,
+    "latency_ms": 252.75719999626745,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 1.0,
+    "latency_ms": 245.35950000426965,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": null,
+    "latency_ms": 2265.2390000002924,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 0.997,
+    "latency_ms": 104.18599999684375,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 1.0,
+    "latency_ms": 293.64479999640025,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": null,
+    "latency_ms": 5114.469100000861,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 1.0,
+    "latency_ms": 245.9409000002779,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": 1.0,
+    "latency_ms": 253.65219999366673,
+    "correct": true
+  },
+  {
+    "example_id": 13,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "activate_my_card",
+    "predicted_label": "activate_my_card",
+    "confidence": null,
+    "latency_ms": 4949.696899995615,
+    "correct": true
+  },
+  {
+    "example_id": 14,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "cash_withdrawal_not_recognised",
+    "confidence": 0.7916,
+    "latency_ms": 182.09980000392534,
+    "correct": false
+  },
+  {
+    "example_id": 14,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "beneficiary_not_allowed",
+    "confidence": 0.99,
+    "latency_ms": 236.1455999998725,
+    "correct": true
+  },
+  {
+    "example_id": 14,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "beneficiary_not_allowed",
+    "confidence": null,
+    "latency_ms": 5369.297000004735,
+    "correct": true
+  },
+  {
+    "example_id": 14,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "balance_not_updated_after_bank_transfer",
+    "confidence": 0.4327,
+    "latency_ms": 29.469799999787938,
+    "correct": false
+  },
+  {
+    "example_id": 14,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "beneficiary_not_allowed",
+    "confidence": 0.78,
+    "latency_ms": 248.8898000010522,
+    "correct": true
+  },
+  {
+    "example_id": 14,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "beneficiary_not_allowed",
+    "confidence": null,
+    "latency_ms": 3443.5661000024993,
+    "correct": true
+  },
+  {
+    "example_id": 14,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "beneficiary_not_allowed",
+    "confidence": 0.9829,
+    "latency_ms": 260.76450000255136,
+    "correct": true
+  },
+  {
+    "example_id": 14,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "beneficiary_not_allowed",
+    "confidence": 0.46,
+    "latency_ms": 266.3630999959423,
+    "correct": true
+  },
+  {
+    "example_id": 14,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "beneficiary_not_allowed",
+    "predicted_label": "beneficiary_not_allowed",
+    "confidence": null,
+    "latency_ms": 4417.559699999401,
+    "correct": true
+  },
+  {
+    "example_id": 15,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 0.6559,
+    "latency_ms": 235.9329000028083,
+    "correct": true
+  },
+  {
+    "example_id": 15,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 1.0,
+    "latency_ms": 266.8508999995538,
+    "correct": true
+  },
+  {
+    "example_id": 15,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": null,
+    "latency_ms": 2320.082400001411,
+    "correct": true
+  },
+  {
+    "example_id": 15,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "atm_support",
+    "confidence": 0.2641,
+    "latency_ms": 256.04110000131186,
+    "correct": false
+  },
+  {
+    "example_id": 15,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 1.0,
+    "latency_ms": 239.58259999926668,
+    "correct": true
+  },
+  {
+    "example_id": 15,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": null,
+    "latency_ms": 2379.643100000976,
+    "correct": true
+  },
+  {
+    "example_id": 15,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": 0.9999,
+    "latency_ms": 78.02429999719607,
+    "correct": true
+  },
+  {
+    "example_id": 15,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_arrival",
+    "confidence": 0.51,
+    "latency_ms": 261.71469999826513,
+    "correct": false
+  },
+  {
+    "example_id": 15,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_delivery_estimate",
+    "predicted_label": "card_delivery_estimate",
+    "confidence": null,
+    "latency_ms": 5237.010199998622,
+    "correct": true
+  },
+  {
+    "example_id": 16,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_wrong_exchange_rate",
+    "confidence": 0.9857,
+    "latency_ms": 236.77600000519305,
+    "correct": true
+  },
+  {
+    "example_id": 16,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_wrong_exchange_rate",
+    "confidence": 1.0,
+    "latency_ms": 282.3177999962354,
+    "correct": true
+  },
+  {
+    "example_id": 16,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_wrong_exchange_rate",
+    "confidence": null,
+    "latency_ms": 3302.3227999947267,
+    "correct": true
+  },
+  {
+    "example_id": 16,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_wrong_exchange_rate",
+    "confidence": 0.858,
+    "latency_ms": 175.12029999488732,
+    "correct": true
+  },
+  {
+    "example_id": 16,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_wrong_exchange_rate",
+    "confidence": 1.0,
+    "latency_ms": 281.262999997125,
+    "correct": true
+  },
+  {
+    "example_id": 16,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_wrong_exchange_rate",
+    "confidence": null,
+    "latency_ms": 3437.2413999954006,
+    "correct": true
+  },
+  {
+    "example_id": 16,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": 0.6252,
+    "latency_ms": 262.76949999737553,
+    "correct": false
+  },
+  {
+    "example_id": 16,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_wrong_exchange_rate",
+    "confidence": 1.0,
+    "latency_ms": 294.66490000049816,
+    "correct": true
+  },
+  {
+    "example_id": 16,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_payment_wrong_exchange_rate",
+    "predicted_label": "card_payment_wrong_exchange_rate",
+    "confidence": null,
+    "latency_ms": 5432.335999998031,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": 0.8076,
+    "latency_ms": 270.4991999999038,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": 1.0,
+    "latency_ms": 246.78100000164704,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": null,
+    "latency_ms": 2992.431899998337,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": 0.8732,
+    "latency_ms": 153.64250000129687,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": 1.0,
+    "latency_ms": 241.36490000091726,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": null,
+    "latency_ms": 5517.531400000735,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": 0.7882,
+    "latency_ms": 328.23669999925187,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": 1.0,
+    "latency_ms": 319.9304999943706,
+    "correct": true
+  },
+  {
+    "example_id": 17,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_payment_not_recognised",
+    "predicted_label": "card_payment_not_recognised",
+    "confidence": null,
+    "latency_ms": 2996.773700004269,
+    "correct": true
+  },
+  {
+    "example_id": 18,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.7494,
+    "latency_ms": 252.21980000060285,
+    "correct": true
+  },
+  {
+    "example_id": 18,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.96,
+    "latency_ms": 251.85149999742862,
+    "correct": true
+  },
+  {
+    "example_id": 18,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": null,
+    "latency_ms": 3069.1995000015595,
+    "correct": true
+  },
+  {
+    "example_id": 18,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.5055,
+    "latency_ms": 276.61860000080196,
+    "correct": true
+  },
+  {
+    "example_id": 18,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.94,
+    "latency_ms": 332.9085000004852,
+    "correct": true
+  },
+  {
+    "example_id": 18,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": null,
+    "latency_ms": 5718.8916000013705,
+    "correct": true
+  },
+  {
+    "example_id": 18,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "automatic_top_up",
+    "confidence": 1.0,
+    "latency_ms": 185.15859999752138,
+    "correct": false
+  },
+  {
+    "example_id": 18,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": 0.84,
+    "latency_ms": 238.3512000014889,
+    "correct": true
+  },
+  {
+    "example_id": 18,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "apple_pay_or_google_pay",
+    "predicted_label": "apple_pay_or_google_pay",
+    "confidence": null,
+    "latency_ms": 6168.043300000136,
+    "correct": true
+  },
+  {
+    "example_id": 19,
+    "model": "laya",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_not_working",
+    "confidence": 0.4083,
+    "latency_ms": 250.94289999833563,
+    "correct": false
+  },
+  {
+    "example_id": 19,
+    "model": "jev",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 0.99,
+    "latency_ms": 289.17229999933625,
+    "correct": true
+  },
+  {
+    "example_id": 19,
+    "model": "llm",
+    "num_tools": 5,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": null,
+    "latency_ms": 2968.977399999858,
+    "correct": true
+  },
+  {
+    "example_id": 19,
+    "model": "laya",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 0.6893,
+    "latency_ms": 273.9942999978666,
+    "correct": true
+  },
+  {
+    "example_id": 19,
+    "model": "jev",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 0.77,
+    "latency_ms": 269.42939999571536,
+    "correct": true
+  },
+  {
+    "example_id": 19,
+    "model": "llm",
+    "num_tools": 10,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": null,
+    "latency_ms": 3008.3735000007437,
+    "correct": true
+  },
+  {
+    "example_id": 19,
+    "model": "laya",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "atm_support",
+    "confidence": 0.9989,
+    "latency_ms": 119.89219999668421,
+    "correct": false
+  },
+  {
+    "example_id": 19,
+    "model": "jev",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": 0.49,
+    "latency_ms": 253.62780000432394,
+    "correct": true
+  },
+  {
+    "example_id": 19,
+    "model": "llm",
+    "num_tools": 20,
+    "true_label": "card_swallowed",
+    "predicted_label": "card_swallowed",
+    "confidence": null,
+    "latency_ms": 2865.4855999993742,
+    "correct": true
+  }
+]
