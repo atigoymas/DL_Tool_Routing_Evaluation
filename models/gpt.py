@@ -1,4 +1,3 @@
-import json
 import os
 
 from openai import OpenAI
@@ -7,14 +6,7 @@ from openai import OpenAI
 MODEL = "openai/gpt5_6_luna"
 
 
-def load_tools():
-    with open("data/tools.json", "r") as f:
-        return json.load(f)
-
-
-def predict(text, candidate_tools):
-    tool_definitions = load_tools()
-
+def predict(text, candidate_tools, tool_definitions):
     tools = {
         tool: tool_definitions[tool]["description"]
         for tool in candidate_tools
