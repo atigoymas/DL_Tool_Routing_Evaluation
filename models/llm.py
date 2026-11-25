@@ -56,7 +56,10 @@ Return exactly one tool name from the list and nothing else."""
     if prediction not in candidate_tools:
         raise ValueError(f"Invalid prediction: {prediction}")
 
+    usage = getattr(response, "usage", None)  # real token counts, used for cost (data/prices.json)
     return {
         "prediction": prediction,
+        "input_tokens": getattr(usage, "prompt_tokens", None),
+        "output_tokens": getattr(usage, "completion_tokens", None),
         "confidence": None
     }

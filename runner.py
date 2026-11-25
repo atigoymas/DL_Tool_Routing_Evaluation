@@ -1,10 +1,25 @@
 """
 Shared experiment runner.
 
-Runs every model over every test case using the same candidate tools
-and shared tool descriptions, then saves results in a common format.
+Runs a model over every test case using the same candidate tools and shared
+tool descriptions, then saves results in a common format.
+
+Each member runs their own model; results go to results/runs/<model>.json:
+
+    python runner.py --model laya
+    python runner.py --model jev
+    python runner.py --model llm
+    python runner.py --model laya --limit 10     # quick check first
+
+Runs resume: cases already in the output file are skipped, so a long run that
+stops (rate limit, network) can simply be started again. A call that raises is
+recorded as an error (counted as wrong) and the run continues.
+
+Then:  python analyze.py
 """
 
+import argparse
+import importlib
 import json
 import os
 import time
@@ -13,13 +28,10 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from models import jev, laya, llm
-
-MODELS = {
-    "laya": laya,
-    "jev": jev,
-    "llm": llm,
-}
+MODELS = ("laya", "jev", "llm")
+RUNS_DIR = "results/runs"
+# Optional fields an adapter may return; saved with each row (token counts and device feed the cost analysis).
+EXTRA_FIELDS = ("input_tokens", "output_tokens", "device", "retries", "raw")
 
 
 def load_json(path):
@@ -27,48 +39,79 @@ def load_json(path):
         return json.load(f)
 
 
-def run():
+def save(path, results):
+    tmp = path + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(results, f, indent=2)
+    os.replace(tmp, path)
+
+
+def run(model_name, limit=None, cases_path="data/test_cases.json"):
+    model = importlib.import_module(f"models.{model_name}")
     tools = load_json("data/tools.json")
-    test_cases = load_json("data/test_cases.json")
+    test_cases = load_json(cases_path)
+    if limit:
+        test_cases = test_cases[:limit]
 
-    results = []
+    os.makedirs(RUNS_DIR, exist_ok=True)
+    out_path = os.path.join(RUNS_DIR, f"{model_name}.json")
+    results = load_json(out_path) if os.path.exists(out_path) else []
+    done = {r["case_id"] for r in results if "error" not in r}
+    results = [r for r in results if "error" not in r]  # retry earlier failures
 
-    for case in test_cases:
-        for model_name, model in MODELS.items():
-            start = time.perf_counter()
+    todo = [c for c in test_cases if c["case_id"] not in done]
+    print(f"{model_name}: {len(done)} cases already done, {len(todo)} to run")
 
+    for i, case in enumerate(todo, 1):
+        start = time.perf_counter()
+        error = None
+        try:
             result = model.predict(
                 text=case["text"],
                 candidate_tools=case["candidate_tools"],
-                tool_definitions=tools
+                tool_definitions=tools,
             )
+            prediction, confidence = result["prediction"], result["confidence"]
+            extra = {k: result[k] for k in EXTRA_FIELDS if result.get(k) is not None}
+        except Exception as exc:
+            prediction, confidence, extra = None, None, {}
+            error = f"{type(exc).__name__}: {exc}"
+        latency_ms = (time.perf_counter() - start) * 1000
 
-            latency_ms = (time.perf_counter() - start) * 1000
+        row = {
+            "case_id": case["case_id"],
+            "example_id": case["example_id"],
+            "set_id": case.get("set_id", 0),
+            "split": case.get("split"),
+            "distractors": case.get("distractors", "random"),
+            "reorder_of": case.get("reorder_of"),
+            "model": model_name,
+            "num_tools": len(case["candidate_tools"]),
+            "true_label": case["true_label"],
+            "predicted_label": prediction,
+            "confidence": confidence,
+            "latency_ms": latency_ms,
+            "correct": prediction == case["true_label"],
+            **extra,
+        }
+        if error:
+            row["error"] = error
+        results.append(row)
 
-            prediction = result["prediction"]
-            confidence = result["confidence"]
+        if i % 25 == 0 or i == len(todo):
+            save(out_path, results)
+            errors = sum("error" in r for r in results)
+            print(f"  {i}/{len(todo)} done ({errors} errors so far)")
 
-            correct = (
-                prediction == case["true_label"]
-            )
-
-            results.append({
-                "example_id": case["example_id"],
-                "model": model_name,
-                "num_tools": len(case["candidate_tools"]),
-                "true_label": case["true_label"],
-                "predicted_label": prediction,
-                "confidence": confidence,
-                "latency_ms": latency_ms,
-                "correct": correct,
-            })
-
-    os.makedirs("results", exist_ok=True)
-    with open("results/results.json", "w") as f:
-        json.dump(results, f, indent=2)
-
+    save(out_path, results)
+    print(f"wrote {out_path}")
     return results
 
 
 if __name__ == "__main__":
-    run()
+    parser = argparse.ArgumentParser(description="Run one routing model over data/test_cases.json.")
+    parser.add_argument("--model", choices=MODELS, required=True)
+    parser.add_argument("--limit", type=int, help="only the first N cases (quick check)")
+    parser.add_argument("--cases", default="data/test_cases.json")
+    args = parser.parse_args()
+    run(args.model, args.limit, args.cases)

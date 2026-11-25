@@ -1,0 +1,850 @@
+{
+  "source": [
+    "results.json (pilot run)"
+  ],
+  "models_run": [
+    "laya",
+    "jev",
+    "llm"
+  ],
+  "tool_counts": [
+    5,
+    10,
+    20
+  ],
+  "has_split": false,
+  "in_sample": true,
+  "models": {
+    "laya": {
+      "overall": {
+        "accuracy": 0.7,
+        "accuracy_ci": [
+          0.5749,
+          0.801
+        ],
+        "n": 60,
+        "n_correct": 42,
+        "n_wrong": 18,
+        "median_latency_ms": 240,
+        "conf_correct": 0.8334,
+        "conf_correct_ci": [
+          0.7688,
+          0.8896
+        ],
+        "conf_wrong": 0.6824,
+        "conf_wrong_ci": [
+          0.5591,
+          0.8138
+        ],
+        "failed_calls": 0,
+        "ece": 0.1358,
+        "reliability": [
+          {
+            "bin": [
+              0.2,
+              0.4
+            ],
+            "confidence": 0.331,
+            "accuracy": 0.3333,
+            "n": 6
+          },
+          {
+            "bin": [
+              0.4,
+              0.6
+            ],
+            "confidence": 0.5092,
+            "accuracy": 0.6667,
+            "n": 9
+          },
+          {
+            "bin": [
+              0.6,
+              0.8
+            ],
+            "confidence": 0.706,
+            "accuracy": 0.6,
+            "n": 10
+          },
+          {
+            "bin": [
+              0.8,
+              1.0
+            ],
+            "confidence": 0.9616,
+            "accuracy": 0.8,
+            "n": 35
+          }
+        ],
+        "auroc": 0.6554,
+        "high_conf_errors": 7
+      },
+      "by_tools": {
+        "5": {
+          "accuracy": 0.75,
+          "accuracy_ci": [
+            0.5313,
+            0.8881
+          ],
+          "n": 20,
+          "n_correct": 15,
+          "n_wrong": 5,
+          "median_latency_ms": 246,
+          "conf_correct": 0.8213,
+          "conf_correct_ci": [
+            0.7239,
+            0.9112
+          ],
+          "conf_wrong": 0.5515,
+          "conf_wrong_ci": [
+            0.3416,
+            0.7615
+          ],
+          "failed_calls": 0
+        },
+        "10": {
+          "accuracy": 0.8,
+          "accuracy_ci": [
+            0.584,
+            0.9193
+          ],
+          "n": 20,
+          "n_correct": 16,
+          "n_wrong": 4,
+          "median_latency_ms": 200,
+          "conf_correct": 0.8177,
+          "conf_correct_ci": [
+            0.7257,
+            0.9049
+          ],
+          "conf_wrong": 0.4422,
+          "conf_wrong_ci": [
+            0.3051,
+            0.6309
+          ],
+          "failed_calls": 0
+        },
+        "20": {
+          "accuracy": 0.55,
+          "accuracy_ci": [
+            0.3421,
+            0.7418
+          ],
+          "n": 20,
+          "n_correct": 11,
+          "n_wrong": 9,
+          "median_latency_ms": 241,
+          "conf_correct": 0.8726,
+          "conf_correct_ci": [
+            0.7249,
+            0.9969
+          ],
+          "conf_wrong": 0.8619,
+          "conf_wrong_ci": [
+            0.7414,
+            0.9558
+          ],
+          "failed_calls": 0
+        }
+      }
+    },
+    "jev": {
+      "overall": {
+        "accuracy": 0.9167,
+        "accuracy_ci": [
+          0.8193,
+          0.9639
+        ],
+        "n": 60,
+        "n_correct": 55,
+        "n_wrong": 5,
+        "median_latency_ms": 257,
+        "conf_correct": 0.9567,
+        "conf_correct_ci": [
+          0.9227,
+          0.9836
+        ],
+        "conf_wrong": 0.8,
+        "conf_wrong_ci": [
+          0.65,
+          0.94
+        ],
+        "failed_calls": 0,
+        "ece": 0.0451,
+        "reliability": [
+          {
+            "bin": [
+              0.4,
+              0.6
+            ],
+            "confidence": 0.4867,
+            "accuracy": 0.6667,
+            "n": 3
+          },
+          {
+            "bin": [
+              0.6,
+              0.8
+            ],
+            "confidence": 0.75,
+            "accuracy": 0.6,
+            "n": 5
+          },
+          {
+            "bin": [
+              0.8,
+              1.0
+            ],
+            "confidence": 0.9887,
+            "accuracy": 0.9615,
+            "n": 52
+          }
+        ],
+        "auroc": 0.8745,
+        "high_conf_errors": 2
+      },
+      "by_tools": {
+        "5": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            0.8389,
+            1.0
+          ],
+          "n": 20,
+          "n_correct": 20,
+          "n_wrong": 0,
+          "median_latency_ms": 251,
+          "conf_correct": 0.9795,
+          "conf_correct_ci": [
+            0.9445,
+            0.9985
+          ],
+          "conf_wrong": null,
+          "conf_wrong_ci": [
+            null,
+            null
+          ],
+          "failed_calls": 0
+        },
+        "10": {
+          "accuracy": 0.9,
+          "accuracy_ci": [
+            0.699,
+            0.9721
+          ],
+          "n": 20,
+          "n_correct": 18,
+          "n_wrong": 2,
+          "median_latency_ms": 257,
+          "conf_correct": 0.9694,
+          "conf_correct_ci": [
+            0.9333,
+            0.9967
+          ],
+          "conf_wrong": 0.87,
+          "conf_wrong_ci": [
+            0.75,
+            0.99
+          ],
+          "failed_calls": 0
+        },
+        "20": {
+          "accuracy": 0.85,
+          "accuracy_ci": [
+            0.6396,
+            0.9476
+          ],
+          "n": 20,
+          "n_correct": 17,
+          "n_wrong": 3,
+          "median_latency_ms": 262,
+          "conf_correct": 0.9165,
+          "conf_correct_ci": [
+            0.8282,
+            0.9865
+          ],
+          "conf_wrong": 0.7533,
+          "conf_wrong_ci": [
+            0.51,
+            0.97
+          ],
+          "failed_calls": 0
+        }
+      }
+    },
+    "llm": {
+      "overall": {
+        "accuracy": 0.9167,
+        "accuracy_ci": [
+          0.8193,
+          0.9639
+        ],
+        "n": 60,
+        "n_correct": 55,
+        "n_wrong": 5,
+        "median_latency_ms": 3186,
+        "conf_correct": null,
+        "conf_correct_ci": [
+          null,
+          null
+        ],
+        "conf_wrong": null,
+        "conf_wrong_ci": [
+          null,
+          null
+        ],
+        "failed_calls": 0
+      },
+      "by_tools": {
+        "5": {
+          "accuracy": 1.0,
+          "accuracy_ci": [
+            0.8389,
+            1.0
+          ],
+          "n": 20,
+          "n_correct": 20,
+          "n_wrong": 0,
+          "median_latency_ms": 2981,
+          "conf_correct": null,
+          "conf_correct_ci": [
+            null,
+            null
+          ],
+          "conf_wrong": null,
+          "conf_wrong_ci": [
+            null,
+            null
+          ],
+          "failed_calls": 0
+        },
+        "10": {
+          "accuracy": 0.9,
+          "accuracy_ci": [
+            0.699,
+            0.9721
+          ],
+          "n": 20,
+          "n_correct": 18,
+          "n_wrong": 2,
+          "median_latency_ms": 3223,
+          "conf_correct": null,
+          "conf_correct_ci": [
+            null,
+            null
+          ],
+          "conf_wrong": null,
+          "conf_wrong_ci": [
+            null,
+            null
+          ],
+          "failed_calls": 0
+        },
+        "20": {
+          "accuracy": 0.85,
+          "accuracy_ci": [
+            0.6396,
+            0.9476
+          ],
+          "n": 20,
+          "n_correct": 17,
+          "n_wrong": 3,
+          "median_latency_ms": 4409,
+          "conf_correct": null,
+          "conf_correct_ci": [
+            null,
+            null
+          ],
+          "conf_wrong": null,
+          "conf_wrong_ci": [
+            null,
+            null
+          ],
+          "failed_calls": 0
+        }
+      }
+    }
+  },
+  "fallback": {
+    "jev": {
+      "chosen_threshold": 0.55,
+      "chosen_on": "all (in-sample)",
+      "reported_on": "all (in-sample)",
+      "result": {
+        "threshold": 0.55,
+        "accuracy": 0.9333,
+        "accuracy_ci": [
+          0.8407,
+          0.9738
+        ],
+        "llm_share": 0.05,
+        "llm_calls_per_1000": 50,
+        "mean_latency_ms": 476,
+        "n": 60
+      },
+      "curve": [
+        {
+          "threshold": 0.0,
+          "accuracy": 0.9167,
+          "accuracy_ci": [
+            0.8193,
+            0.9639
+          ],
+          "llm_share": 0.0,
+          "llm_calls_per_1000": 0,
+          "mean_latency_ms": 267,
+          "n": 60
+        },
+        {
+          "threshold": 0.5,
+          "accuracy": 0.9167,
+          "accuracy_ci": [
+            0.8193,
+            0.9639
+          ],
+          "llm_share": 0.0333,
+          "llm_calls_per_1000": 33,
+          "mean_latency_ms": 389,
+          "n": 60
+        },
+        {
+          "threshold": 0.55,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.05,
+          "llm_calls_per_1000": 50,
+          "mean_latency_ms": 476,
+          "n": 60
+        },
+        {
+          "threshold": 0.6,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.05,
+          "llm_calls_per_1000": 50,
+          "mean_latency_ms": 476,
+          "n": 60
+        },
+        {
+          "threshold": 0.65,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.05,
+          "llm_calls_per_1000": 50,
+          "mean_latency_ms": 476,
+          "n": 60
+        },
+        {
+          "threshold": 0.7,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.0667,
+          "llm_calls_per_1000": 67,
+          "mean_latency_ms": 537,
+          "n": 60
+        },
+        {
+          "threshold": 0.75,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.0667,
+          "llm_calls_per_1000": 67,
+          "mean_latency_ms": 537,
+          "n": 60
+        },
+        {
+          "threshold": 0.8,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.1333,
+          "llm_calls_per_1000": 133,
+          "mean_latency_ms": 810,
+          "n": 60
+        },
+        {
+          "threshold": 0.85,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.15,
+          "llm_calls_per_1000": 150,
+          "mean_latency_ms": 912,
+          "n": 60
+        },
+        {
+          "threshold": 0.9,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.1667,
+          "llm_calls_per_1000": 167,
+          "mean_latency_ms": 952,
+          "n": 60
+        },
+        {
+          "threshold": 0.95,
+          "accuracy": 0.9333,
+          "accuracy_ci": [
+            0.8407,
+            0.9738
+          ],
+          "llm_share": 0.1833,
+          "llm_calls_per_1000": 183,
+          "mean_latency_ms": 1047,
+          "n": 60
+        },
+        {
+          "threshold": 1.01,
+          "accuracy": 0.9167,
+          "accuracy_ci": [
+            0.8193,
+            0.9639
+          ],
+          "llm_share": 1.0,
+          "llm_calls_per_1000": 1000,
+          "mean_latency_ms": 4458,
+          "n": 60
+        }
+      ]
+    },
+    "laya": {
+      "chosen_threshold": 0.95,
+      "chosen_on": "all (in-sample)",
+      "reported_on": "all (in-sample)",
+      "result": {
+        "threshold": 0.95,
+        "accuracy": 0.8667,
+        "accuracy_ci": [
+          0.7583,
+          0.9309
+        ],
+        "llm_share": 0.5833,
+        "llm_calls_per_1000": 583,
+        "mean_latency_ms": 3051,
+        "n": 60
+      },
+      "curve": [
+        {
+          "threshold": 0.0,
+          "accuracy": 0.7,
+          "accuracy_ci": [
+            0.5749,
+            0.801
+          ],
+          "llm_share": 0.0,
+          "llm_calls_per_1000": 0,
+          "mean_latency_ms": 442,
+          "n": 60
+        },
+        {
+          "threshold": 0.5,
+          "accuracy": 0.7833,
+          "accuracy_ci": [
+            0.6638,
+            0.8688
+          ],
+          "llm_share": 0.1667,
+          "llm_calls_per_1000": 167,
+          "mean_latency_ms": 1077,
+          "n": 60
+        },
+        {
+          "threshold": 0.55,
+          "accuracy": 0.7833,
+          "accuracy_ci": [
+            0.6638,
+            0.8688
+          ],
+          "llm_share": 0.2,
+          "llm_calls_per_1000": 200,
+          "mean_latency_ms": 1253,
+          "n": 60
+        },
+        {
+          "threshold": 0.6,
+          "accuracy": 0.7667,
+          "accuracy_ci": [
+            0.6456,
+            0.8556
+          ],
+          "llm_share": 0.25,
+          "llm_calls_per_1000": 250,
+          "mean_latency_ms": 1906,
+          "n": 60
+        },
+        {
+          "threshold": 0.65,
+          "accuracy": 0.8,
+          "accuracy_ci": [
+            0.6822,
+            0.8817
+          ],
+          "llm_share": 0.2833,
+          "llm_calls_per_1000": 283,
+          "mean_latency_ms": 2034,
+          "n": 60
+        },
+        {
+          "threshold": 0.7,
+          "accuracy": 0.8,
+          "accuracy_ci": [
+            0.6822,
+            0.8817
+          ],
+          "llm_share": 0.3333,
+          "llm_calls_per_1000": 333,
+          "mean_latency_ms": 2210,
+          "n": 60
+        },
+        {
+          "threshold": 0.75,
+          "accuracy": 0.8167,
+          "accuracy_ci": [
+            0.7008,
+            0.8944
+          ],
+          "llm_share": 0.3833,
+          "llm_calls_per_1000": 383,
+          "mean_latency_ms": 2375,
+          "n": 60
+        },
+        {
+          "threshold": 0.8,
+          "accuracy": 0.8333,
+          "accuracy_ci": [
+            0.7197,
+            0.9069
+          ],
+          "llm_share": 0.4167,
+          "llm_calls_per_1000": 417,
+          "mean_latency_ms": 2514,
+          "n": 60
+        },
+        {
+          "threshold": 0.85,
+          "accuracy": 0.8333,
+          "accuracy_ci": [
+            0.7197,
+            0.9069
+          ],
+          "llm_share": 0.4333,
+          "llm_calls_per_1000": 433,
+          "mean_latency_ms": 2564,
+          "n": 60
+        },
+        {
+          "threshold": 0.9,
+          "accuracy": 0.8333,
+          "accuracy_ci": [
+            0.7197,
+            0.9069
+          ],
+          "llm_share": 0.5167,
+          "llm_calls_per_1000": 517,
+          "mean_latency_ms": 2839,
+          "n": 60
+        },
+        {
+          "threshold": 0.95,
+          "accuracy": 0.8667,
+          "accuracy_ci": [
+            0.7583,
+            0.9309
+          ],
+          "llm_share": 0.5833,
+          "llm_calls_per_1000": 583,
+          "mean_latency_ms": 3051,
+          "n": 60
+        },
+        {
+          "threshold": 1.01,
+          "accuracy": 0.9167,
+          "accuracy_ci": [
+            0.8193,
+            0.9639
+          ],
+          "llm_share": 1.0,
+          "llm_calls_per_1000": 1000,
+          "mean_latency_ms": 4632,
+          "n": 60
+        }
+      ]
+    }
+  },
+  "baselines": {
+    "laya": {
+      "accuracy": 0.7,
+      "accuracy_ci": [
+        0.5749,
+        0.801
+      ],
+      "mean_latency_ms": 442,
+      "llm_share": 0.0,
+      "llm_calls_per_1000": 0,
+      "n": 60
+    },
+    "jev": {
+      "accuracy": 0.9167,
+      "accuracy_ci": [
+        0.8193,
+        0.9639
+      ],
+      "mean_latency_ms": 267,
+      "llm_share": 0.0,
+      "llm_calls_per_1000": 0,
+      "n": 60
+    },
+    "llm": {
+      "accuracy": 0.9167,
+      "accuracy_ci": [
+        0.8193,
+        0.9639
+      ],
+      "mean_latency_ms": 4191,
+      "llm_share": 1.0,
+      "llm_calls_per_1000": 1000,
+      "n": 60
+    }
+  },
+  "controlled": {
+    "draws": {},
+    "order": {},
+    "similar": {}
+  },
+  "errors": {
+    "laya": {
+      "total_errors": 18,
+      "counts": {
+        "Failed call": 0,
+        "Order-sensitive": 0,
+        "Similar-intent confusion": 7,
+        "Hard for all models": 1,
+        "Other": 10
+      },
+      "share": {
+        "Failed call": 0.0,
+        "Order-sensitive": 0.0,
+        "Similar-intent confusion": 0.3889,
+        "Hard for all models": 0.0556,
+        "Other": 0.5556
+      },
+      "mean_confidence": {
+        "Other": 0.676,
+        "Similar-intent confusion": 0.6462,
+        "Hard for all models": 0.9997
+      }
+    },
+    "jev": {
+      "total_errors": 5,
+      "counts": {
+        "Failed call": 0,
+        "Order-sensitive": 0,
+        "Similar-intent confusion": 4,
+        "Hard for all models": 1,
+        "Other": 0
+      },
+      "share": {
+        "Failed call": 0.0,
+        "Order-sensitive": 0.0,
+        "Similar-intent confusion": 0.8,
+        "Hard for all models": 0.2,
+        "Other": 0.0
+      },
+      "mean_confidence": {
+        "Similar-intent confusion": 0.805,
+        "Hard for all models": 0.78
+      }
+    },
+    "llm": {
+      "total_errors": 5,
+      "counts": {
+        "Failed call": 0,
+        "Order-sensitive": 0,
+        "Similar-intent confusion": 2,
+        "Hard for all models": 2,
+        "Other": 1
+      },
+      "share": {
+        "Failed call": 0.0,
+        "Order-sensitive": 0.0,
+        "Similar-intent confusion": 0.4,
+        "Hard for all models": 0.4,
+        "Other": 0.2
+      },
+      "mean_confidence": {}
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "card_swallowed",
+      "predicted": "cash_withdrawal_not_recognised",
+      "count": 5,
+      "similarity": 0.2778
+    },
+    {
+      "true": "card_swallowed",
+      "predicted": "atm_support",
+      "count": 3,
+      "similarity": 0.1111
+    },
+    {
+      "true": "card_delivery_estimate",
+      "predicted": "atm_support",
+      "count": 2,
+      "similarity": 0.0
+    },
+    {
+      "true": "card_delivery_estimate",
+      "predicted": "card_arrival",
+      "count": 2,
+      "similarity": 0.6111
+    },
+    {
+      "true": "apple_pay_or_google_pay",
+      "predicted": "automatic_top_up",
+      "count": 2,
+      "similarity": 0.0
+    },
+    {
+      "true": "card_about_to_expire",
+      "predicted": "activate_my_card",
+      "count": 2,
+      "similarity": 0.3611
+    },
+    {
+      "true": "card_about_to_expire",
+      "predicted": "card_delivery_estimate",
+      "count": 2,
+      "similarity": 0.1
+    },
+    {
+      "true": "card_swallowed",
+      "predicted": "card_payment_not_recognised",
+      "count": 1,
+      "similarity": 0.1111
+    }
+  ],
+  "n_shared_cases": 60
+}

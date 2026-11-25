@@ -15,6 +15,9 @@ import sys
 from pathlib import Path
 
 
+DEVICE = None
+
+
 @functools.cache
 def setup():
     """
@@ -40,6 +43,8 @@ def setup():
     else:
         device = "cpu"
 
+    global DEVICE
+    DEVICE = device  # recorded with each prediction, used for compute cost (data/prices.json)
     print(f"Loading Laya on {device}")
     return Router(device=device)
 
@@ -86,6 +91,7 @@ def predict(text, candidate_tools, tool_definitions):
 
     return {
         "prediction": prediction,
+        "device": DEVICE,
         "confidence": None if confidence is None else float(confidence)
     }
 

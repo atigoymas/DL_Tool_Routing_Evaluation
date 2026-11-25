@@ -1,0 +1,40 @@
+{
+  "retrieved": "2026-11-24",
+  "note": "Third-party price trackers agree on these figures; confirm against each provider's own pricing page before the final report.",
+  "jev": {
+    "billing": "tokens",
+    "usd_per_million_input_tokens": 0.042,
+    "usd_per_million_output_tokens": 0.0,
+    "sources": [
+      "https://www.requesty.ai/blog/typesafe-jev-explained",
+      "https://llmgateway.io/models/jev",
+      "https://openrouter.ai/typesafe/jev-1.13"
+    ],
+    "caveat": "TypeSafe bills input tokens only; output tokens are free."
+  },
+  "llm": {
+    "billing": "tokens",
+    "model": "openai/gpt5_6_luna (models/llm.py), served through ASU CreateAI",
+    "usd_per_million_input_tokens": 0.20,
+    "usd_per_million_output_tokens": 1.20,
+    "sources": [
+      "https://openrouter.ai/openai/gpt-5.6-luna",
+      "https://www.requesty.ai/models/openai/gpt-5.6-luna",
+      "https://www.layer3labs.io/guides/gpt-5-6-pricing"
+    ],
+    "caveat": "Public list price for GPT-5.6 Luna (standard tier, under 272K input tokens). ASU CreateAI does not publish its own rates; replace if ASU provides them."
+  },
+  "laya": {
+    "billing": "compute_time",
+    "instances": {
+      "cuda": {"name": "AWS g4dn.xlarge (NVIDIA T4), on-demand, us-east-1", "usd_per_hour": 0.526},
+      "cpu": {"name": "AWS c7i.xlarge (4 vCPU), on-demand, us-east-1", "usd_per_hour": 0.1785},
+      "mps": {"name": "AWS c7i.xlarge (4 vCPU), on-demand, us-east-1 (no Apple equivalent; CPU used as proxy)", "usd_per_hour": 0.1785}
+    },
+    "sources": [
+      "https://www.doit.com/compute/spot/us-east-1/g4dn.xlarge",
+      "https://www.doit.com/compute/spot/us-east-1/c7i.xlarge"
+    ],
+    "caveat": "Laya runs locally, so its cost is the cloud-equivalent compute time: latency x hourly instance price, assuming the instance is fully used for routing."
+  }
+}

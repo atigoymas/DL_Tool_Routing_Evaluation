@@ -91,3 +91,39 @@ Possible areas include:
 - **High-confidence errors:** cases where the model selects the wrong tool while remaining highly confident.
 
 The exact failure analysis will depend on what we observe in the baseline experiments.
+
+## Reproducing the results
+
+All commands run from the repository root (Python 3.12).
+
+```bash
+pip install -r requirements.txt
+```
+
+Credentials, set in the terminal (no `.env` file needed):
+
+- LLM baseline: `CREATEAI_SERVICE_TOKEN`
+- Jev: the key read by `typesafe-sdk` (see `models/jev.py`)
+- Laya: none; it runs locally and downloads its checkpoint on first use
+
+| Step | Who | Command | Output |
+|---|---|---|---|
+| 1. Build test cases from Banking77 (random draws, reordered copies, similar distractors, val/test split) | fallback-agent owner, once | `python prepare_dataset.py` | `data/test_cases.json` |
+| 2a. Quick check that your model works | each member | `python runner.py --model <laya\|jev\|llm> --limit 10` | `results/runs/<model>.json` |
+| 2b. Full run (resumes if interrupted) | each member | `python runner.py --model <laya\|jev\|llm>` | `results/runs/<model>.json` |
+| 3. Accuracy (95% CI), calibration, AUROC, controlled comparisons, error categories, fallback thresholds | fallback-agent owner | `python analyze.py` | `results/summary.json` |
+| 4. Each member's metrics for their model (accuracy, confidence, failures, fallback, cost) | each member | `python -m analysis.<metric>.<laya\|jev\|llm\|fallback>` | `results/<metric>/<model>.json` |
+| 5. Report figure | fallback-agent owner | `python analysis/make_figures.py` | `report/figures/routing.pdf` |
+
+Without `results/runs/`, `analyze.py` uses the pilot run in `results/results.json`. Cost and latency per model: `python -m analysis.cost.<laya|jev|llm|fallback>`, using real token counts from each API and the list prices (with sources) in `data/prices.json`. `analyze.py` chooses the fallback threshold on the `val` split and reports it on the `test` split when the test cases have a `split` field; otherwise it marks the results as in-sample.
+
+## Banking support agent (demo)
+
+A demo bank with all 77 Banking77 intents as working tools (`tools/<tool>/tool.py`), routed by `models/fallback_agent.py` in one of two fallback modes: Jev first or Laya first, with the LLM taking over below a confidence threshold. All data is synthetic.
+
+```bash
+python app.py                                  # API on http://localhost:8000
+cd frontend && npm install && npm run dev      # chat on http://localhost:3000 (customer001@example.com / demo1234)
+python models/fallback_agent.py                # route messages from the terminal with any model
+python -m tools                        # check all 77 tools
+```
