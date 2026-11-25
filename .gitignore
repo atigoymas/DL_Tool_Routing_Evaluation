@@ -1,0 +1,8 @@
+data/bank.db
+__pycache__/
+.venv/
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+*.tsbuildinfo
+report/

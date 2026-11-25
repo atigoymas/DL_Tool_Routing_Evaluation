@@ -49,7 +49,10 @@ def predict(text, candidate_tools, tool_definitions):
             f"Invalid prediction: {prediction}"
         )
 
+    usage = getattr(response, "usage", None)  # real token counts, used for cost (data/prices.json)
     return {
         "prediction": prediction,
+        "input_tokens": getattr(usage, "input_tokens", None),
+        "output_tokens": getattr(usage, "output_tokens", None),
         "confidence": confidence
     }

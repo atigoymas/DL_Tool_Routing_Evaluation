@@ -1,0 +1,8 @@
+# Routing experiments
+python-dotenv>=1.0     # runner.py
+openai>=2.0            # models/llm.py
+typesafe-sdk>=0.7      # models/jev.py (Jev)
+laya>=0.3              # models/laya.py (Laya, runs locally; downloads its checkpoint on first use)
+torch>=2.4             # Laya
+matplotlib>=3.8        # analysis/make_figures.py
+# The banking demo (app.py, db.py, tools/) uses only the standard library.
