@@ -1,0 +1,86 @@
+{
+  "metric": "cost",
+  "model": "jev",
+  "pricing": "$0.042 per 1M input tokens, $0.0 per 1M output tokens (2026-11-24)",
+  "sources": [
+    "https://www.requesty.ai/blog/typesafe-jev-explained",
+    "https://llmgateway.io/models/jev",
+    "https://openrouter.ai/typesafe/jev-1.13"
+  ],
+  "overall": {
+    "requests": 1000,
+    "latency_ms": {
+      "median": 127,
+      "p95": 167,
+      "mean": 133
+    },
+    "input_tokens_median": 794,
+    "usd_per_request": 4.429e-05,
+    "usd_per_1000": 0.04429,
+    "usd_per_1000_correct": 0.04976
+  },
+  "by_tools": {
+    "5": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 125,
+        "p95": 170,
+        "mean": 129
+      },
+      "input_tokens_median": 418,
+      "usd_per_request": 1.758e-05,
+      "usd_per_1000": 0.01758,
+      "usd_per_1000_correct": 0.01841
+    },
+    "10": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 127,
+        "p95": 183,
+        "mean": 133
+      },
+      "input_tokens_median": 543,
+      "usd_per_request": 2.284e-05,
+      "usd_per_1000": 0.02284,
+      "usd_per_1000_correct": 0.02404
+    },
+    "20": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 127,
+        "p95": 166,
+        "mean": 133
+      },
+      "input_tokens_median": 794,
+      "usd_per_request": 3.335e-05,
+      "usd_per_1000": 0.03335,
+      "usd_per_1000_correct": 0.03664
+    },
+    "40": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 127,
+        "p95": 153,
+        "mean": 130
+      },
+      "input_tokens_median": 1293,
+      "usd_per_request": 5.438e-05,
+      "usd_per_1000": 0.05438,
+      "usd_per_1000_correct": 0.06474
+    },
+    "77": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 133,
+        "p95": 167,
+        "mean": 138
+      },
+      "input_tokens_median": 2220,
+      "usd_per_request": 9.329e-05,
+      "usd_per_1000": 0.09329,
+      "usd_per_1000_correct": 0.11735
+    }
+  },
+  "missing_cost": 0,
+  "status": "done"
+}

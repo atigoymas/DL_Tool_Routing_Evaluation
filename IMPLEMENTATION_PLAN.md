@@ -219,6 +219,8 @@ Done when: the same message shows a visibly higher cost in `llm` mode than in `j
 
 ## Member 4: Fallback agent
 
+**Status:** code done (fallback analysis, thresholds from `results/summary.json`, `--evaluate`, threshold slider, Fallback panel). Left: run the commands below once Members 1–3 have pushed their runs, hand-label `results/fallback/hard_cases.csv`, and the items under **Also**.
+
 **Implement**
 
 | File | Change |

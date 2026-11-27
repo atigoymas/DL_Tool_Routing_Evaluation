@@ -1,0 +1,86 @@
+{
+  "metric": "cost",
+  "model": "llm",
+  "pricing": "$0.2 per 1M input tokens, $1.2 per 1M output tokens (2026-11-24)",
+  "sources": [
+    "https://openrouter.ai/openai/gpt-5.6-luna",
+    "https://www.requesty.ai/models/openai/gpt-5.6-luna",
+    "https://www.layer3labs.io/guides/gpt-5-6-pricing"
+  ],
+  "overall": {
+    "requests": 1000,
+    "latency_ms": {
+      "median": 2377,
+      "p95": 4118,
+      "mean": 2684
+    },
+    "input_tokens_median": 1264,
+    "usd_per_request": 0.00031158,
+    "usd_per_1000": 0.31158,
+    "usd_per_1000_correct": 0.33979
+  },
+  "by_tools": {
+    "5": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 2374,
+        "p95": 3694,
+        "mean": 2487
+      },
+      "input_tokens_median": 1016,
+      "usd_per_request": 0.0002169,
+      "usd_per_1000": 0.2169,
+      "usd_per_1000_correct": 0.22477
+    },
+    "10": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 2337,
+        "p95": 4228,
+        "mean": 2661
+      },
+      "input_tokens_median": 1099,
+      "usd_per_request": 0.00023704,
+      "usd_per_1000": 0.23704,
+      "usd_per_1000_correct": 0.24437
+    },
+    "20": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 2342,
+        "p95": 4254,
+        "mean": 2776
+      },
+      "input_tokens_median": 1264,
+      "usd_per_request": 0.00027793,
+      "usd_per_1000": 0.27793,
+      "usd_per_1000_correct": 0.29726
+    },
+    "40": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 2412,
+        "p95": 4206,
+        "mean": 2820
+      },
+      "input_tokens_median": 1593,
+      "usd_per_request": 0.00035017,
+      "usd_per_1000": 0.35017,
+      "usd_per_1000_correct": 0.39567
+    },
+    "77": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 2433,
+        "p95": 3956,
+        "mean": 2676
+      },
+      "input_tokens_median": 2205,
+      "usd_per_request": 0.00047587,
+      "usd_per_1000": 0.47587,
+      "usd_per_1000_correct": 0.57334
+    }
+  },
+  "missing_cost": 0,
+  "status": "done"
+}

@@ -1,0 +1,152 @@
+{
+  "metric": "cost",
+  "model": "fallback",
+  "pricing": "first router's cost, plus the LLM's cost when it falls back",
+  "modes": {
+    "jev_llm": {
+      "threshold": 0.95,
+      "overall": {
+        "requests": 1000,
+        "latency_ms": {
+          "median": 135,
+          "p95": 3834,
+          "mean": 892
+        },
+        "usd_per_request": 0.00014165,
+        "usd_per_1000": 0.14165,
+        "usd_per_1000_correct": 0.15464
+      },
+      "by_tools": {
+        "5": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 126,
+            "p95": 2498,
+            "mean": 354
+          },
+          "usd_per_request": 3.576e-05,
+          "usd_per_1000": 0.03576,
+          "usd_per_1000_correct": 0.03687
+        },
+        "10": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 133,
+            "p95": 3508,
+            "mean": 669
+          },
+          "usd_per_request": 7.013e-05,
+          "usd_per_1000": 0.07013,
+          "usd_per_1000_correct": 0.0723
+        },
+        "20": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 133,
+            "p95": 3784,
+            "mean": 800
+          },
+          "usd_per_request": 0.00010397,
+          "usd_per_1000": 0.10397,
+          "usd_per_1000_correct": 0.11179
+        },
+        "40": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 138,
+            "p95": 4110,
+            "mean": 1270
+          },
+          "usd_per_request": 0.00019442,
+          "usd_per_1000": 0.19442,
+          "usd_per_1000_correct": 0.21969
+        },
+        "77": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 150,
+            "p95": 3856,
+            "mean": 1366
+          },
+          "usd_per_request": 0.00030396,
+          "usd_per_1000": 0.30396,
+          "usd_per_1000_correct": 0.36844
+        }
+      },
+      "missing_cost": 0
+    },
+    "laya_llm": {
+      "threshold": 0.95,
+      "overall": {
+        "requests": 1000,
+        "latency_ms": {
+          "median": 35,
+          "p95": 3836,
+          "mean": 1183
+        },
+        "usd_per_request": 0.00013363,
+        "usd_per_1000": 0.13363,
+        "usd_per_1000_correct": 0.16237
+      },
+      "by_tools": {
+        "5": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 2192,
+            "p95": 3705,
+            "mean": 1746
+          },
+          "usd_per_request": 0.00015515,
+          "usd_per_1000": 0.15515,
+          "usd_per_1000_correct": 0.16078
+        },
+        "10": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 30,
+            "p95": 3761,
+            "mean": 1277
+          },
+          "usd_per_request": 0.00011945,
+          "usd_per_1000": 0.11945,
+          "usd_per_1000_correct": 0.12379
+        },
+        "20": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 27,
+            "p95": 3973,
+            "mean": 886
+          },
+          "usd_per_request": 9.004e-05,
+          "usd_per_1000": 0.09004,
+          "usd_per_1000_correct": 0.10349
+        },
+        "40": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 28,
+            "p95": 3836,
+            "mean": 860
+          },
+          "usd_per_request": 0.00010574,
+          "usd_per_1000": 0.10574,
+          "usd_per_1000_correct": 0.1555
+        },
+        "77": {
+          "requests": 200,
+          "latency_ms": {
+            "median": 36,
+            "p95": 3756,
+            "mean": 1145
+          },
+          "usd_per_request": 0.00019778,
+          "usd_per_1000": 0.19778,
+          "usd_per_1000_correct": 0.31147
+        }
+      },
+      "missing_cost": 0
+    }
+  },
+  "status": "done"
+}

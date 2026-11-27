@@ -1,0 +1,79 @@
+{
+  "metric": "cost",
+  "model": "laya",
+  "pricing": "latency x cuda: AWS g4dn.xlarge (NVIDIA T4), on-demand, us-east-1 at $0.526/h; cpu: AWS c7i.xlarge (4 vCPU), on-demand, us-east-1 at $0.1785/h; mps: AWS c7i.xlarge (4 vCPU), on-demand, us-east-1 (no Apple equivalent; CPU used as proxy) at $0.1785/h",
+  "sources": [
+    "https://www.doit.com/compute/spot/us-east-1/g4dn.xlarge",
+    "https://www.doit.com/compute/spot/us-east-1/c7i.xlarge"
+  ],
+  "overall": {
+    "requests": 1000,
+    "latency_ms": {
+      "median": 27,
+      "p95": 36,
+      "mean": 42
+    },
+    "usd_per_request": 6.12e-06,
+    "usd_per_1000": 0.00612,
+    "usd_per_1000_correct": 0.00921
+  },
+  "by_tools": {
+    "5": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 26,
+        "p95": 33,
+        "mean": 93
+      },
+      "usd_per_request": 1.358e-05,
+      "usd_per_1000": 0.01358,
+      "usd_per_1000_correct": 0.015
+    },
+    "10": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 26,
+        "p95": 31,
+        "mean": 26
+      },
+      "usd_per_request": 3.84e-06,
+      "usd_per_1000": 0.00384,
+      "usd_per_1000_correct": 0.00468
+    },
+    "20": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 26,
+        "p95": 33,
+        "mean": 27
+      },
+      "usd_per_request": 3.91e-06,
+      "usd_per_1000": 0.00391,
+      "usd_per_1000_correct": 0.00547
+    },
+    "40": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 27,
+        "p95": 32,
+        "mean": 28
+      },
+      "usd_per_request": 4.05e-06,
+      "usd_per_1000": 0.00405,
+      "usd_per_1000_correct": 0.00779
+    },
+    "77": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 35,
+        "p95": 38,
+        "mean": 36
+      },
+      "usd_per_request": 5.2e-06,
+      "usd_per_1000": 0.0052,
+      "usd_per_1000_correct": 0.01446
+    }
+  },
+  "missing_cost": 0,
+  "status": "done"
+}
