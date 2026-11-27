@@ -1,0 +1,79 @@
+{
+  "metric": "cost",
+  "model": "laya",
+  "pricing": "latency x cuda: AWS g4dn.xlarge (NVIDIA T4), on-demand, us-east-1 at $0.526/h; cpu: AWS c7i.xlarge (4 vCPU), on-demand, us-east-1 at $0.1785/h; mps: AWS c7i.xlarge (4 vCPU), on-demand, us-east-1 (no Apple equivalent; CPU used as proxy) at $0.1785/h",
+  "sources": [
+    "https://www.doit.com/compute/spot/us-east-1/g4dn.xlarge",
+    "https://www.doit.com/compute/spot/us-east-1/c7i.xlarge"
+  ],
+  "overall": {
+    "requests": 1000,
+    "latency_ms": {
+      "median": 1098,
+      "p95": 1998,
+      "mean": 1225
+    },
+    "usd_per_request": 6.073e-05,
+    "usd_per_1000": 0.06073,
+    "usd_per_1000_correct": 0.09145
+  },
+  "by_tools": {
+    "5": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 738,
+        "p95": 938,
+        "mean": 838
+      },
+      "usd_per_request": 4.155e-05,
+      "usd_per_1000": 0.04155,
+      "usd_per_1000_correct": 0.04591
+    },
+    "10": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 1104,
+        "p95": 1370,
+        "mean": 1137
+      },
+      "usd_per_request": 5.636e-05,
+      "usd_per_1000": 0.05636,
+      "usd_per_1000_correct": 0.06832
+    },
+    "20": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 1089,
+        "p95": 1307,
+        "mean": 1089
+      },
+      "usd_per_request": 5.401e-05,
+      "usd_per_1000": 0.05401,
+      "usd_per_1000_correct": 0.07554
+    },
+    "40": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 1101,
+        "p95": 1304,
+        "mean": 1120
+      },
+      "usd_per_request": 5.554e-05,
+      "usd_per_1000": 0.05554,
+      "usd_per_1000_correct": 0.10785
+    },
+    "77": {
+      "requests": 200,
+      "latency_ms": {
+        "median": 1919,
+        "p95": 2295,
+        "mean": 1940
+      },
+      "usd_per_request": 9.617e-05,
+      "usd_per_1000": 0.09617,
+      "usd_per_1000_correct": 0.26713
+    }
+  },
+  "missing_cost": 0,
+  "status": "done"
+}

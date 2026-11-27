@@ -8,4 +8,7 @@ from analysis.confidence.template import run
 MODEL = "laya"
 
 if __name__ == "__main__":
-    run(MODEL)
+    run(
+        MODEL,
+        meaning="Laya's reported confidence score for the selected tool."
+    )

@@ -1,0 +1,256 @@
+{
+  "metric": "confidence",
+  "model": "laya",
+  "meaning": "Laya's reported confidence score for the selected tool.",
+  "before": {
+    "ece": 0.2052,
+    "auroc": 0.6502,
+    "high_conf_errors": 119,
+    "n_wrong": 206,
+    "reliability": [
+      {
+        "bin": [
+          0.0,
+          0.1
+        ],
+        "confidence": 0.0578,
+        "accuracy": 0,
+        "n": 1
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "confidence": 0.1816,
+        "accuracy": 0,
+        "n": 6
+      },
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "confidence": 0.269,
+        "accuracy": 0.2857,
+        "n": 14
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "confidence": 0.3534,
+        "accuracy": 0.5909,
+        "n": 22
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "confidence": 0.4583,
+        "accuracy": 0.3333,
+        "n": 30
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "confidence": 0.5416,
+        "accuracy": 0.4062,
+        "n": 32
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "confidence": 0.6474,
+        "accuracy": 0.6471,
+        "n": 34
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "confidence": 0.744,
+        "accuracy": 0.6774,
+        "n": 31
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "confidence": 0.8533,
+        "accuracy": 0.5957,
+        "n": 47
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "confidence": 0.985,
+        "accuracy": 0.7389,
+        "n": 383
+      }
+    ]
+  },
+  "temperature": {
+    "T": 4.9,
+    "ece": 0.0758,
+    "auroc": 0.6473,
+    "high_conf_errors": 47,
+    "n_wrong": 206,
+    "reliability": [
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "confidence": 0.3613,
+        "accuracy": 0,
+        "n": 1
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "confidence": 0.4707,
+        "accuracy": 0.375,
+        "n": 72
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "confidence": 0.5462,
+        "accuracy": 0.5746,
+        "n": 134
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "confidence": 0.6489,
+        "accuracy": 0.7414,
+        "n": 116
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "confidence": 0.747,
+        "accuracy": 0.7045,
+        "n": 88
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "confidence": 0.8569,
+        "accuracy": 0.7513,
+        "n": 189
+      }
+    ]
+  },
+  "isotonic": {
+    "ece": 0.1044,
+    "auroc": 0.6576,
+    "high_conf_errors": 22,
+    "n_wrong": 206,
+    "reliability": [
+      {
+        "bin": [
+          0.0,
+          0.1
+        ],
+        "confidence": 0.0002,
+        "accuracy": 0.125,
+        "n": 8
+      },
+      {
+        "bin": [
+          0.1,
+          0.2
+        ],
+        "confidence": 0.163,
+        "accuracy": 0.3929,
+        "n": 84
+      },
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "confidence": 0.2031,
+        "accuracy": 0,
+        "n": 1
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "confidence": 0.334,
+        "accuracy": 0,
+        "n": 1
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "confidence": 0.4419,
+        "accuracy": 0.629,
+        "n": 62
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "confidence": 0.5163,
+        "accuracy": 0.7222,
+        "n": 18
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "confidence": 0.6644,
+        "accuracy": 0,
+        "n": 1
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "confidence": 0.7433,
+        "accuracy": 0.6854,
+        "n": 302
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "confidence": 0.8889,
+        "accuracy": 0.8211,
+        "n": 123
+      }
+    ]
+  },
+  "status": "done"
+}

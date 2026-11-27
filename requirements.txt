@@ -6,3 +6,4 @@ laya>=0.3              # models/laya.py (Laya, runs locally; downloads its check
 torch>=2.4             # Laya
 matplotlib>=3.8        # analysis/make_figures.py
 # The banking demo (app.py, db.py, tools/) uses only the standard library.
+scikit-learn>=1.4
