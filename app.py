@@ -36,10 +36,12 @@ pending = {}        # confirmation id -> {"customer_id", "intent", "message"}
 # Chat logic
 # ---------------------------------------------------------------------------
 
-def chat(customer_id, message, router="jev_llm", intent=None):
-    """Route the message (or use `intent` directly, for tests) and build the bank's reply."""
+def chat(customer_id, message, router="jev_llm", intent=None, threshold=None):
+    """Route the message (or use `intent` directly, for tests) and build the bank's reply.
+
+    `threshold` overrides the first router's confidence threshold in a fallback mode."""
     if intent is None:
-        routed = route(message, router)
+        routed = route(message, router, threshold=threshold)
     else:
         routed = {"intent": intent, "confidence": None, "answered_by": "forced", "latency_ms": 0, "threshold": None, "steps": []}
     intent = routed["intent"]
@@ -236,7 +238,12 @@ class Handler(BaseHTTPRequestHandler):
                     return self._send(400, {"error": "Message is empty."})
                 if router not in ROUTERS:
                     return self._send(400, {"error": f"Unknown router: {router}"})
-                return self._send(200, chat(customer_id, message, router))
+                threshold = body.get("threshold")
+                if threshold is not None:
+                    if isinstance(threshold, bool) or not isinstance(threshold, (int, float)) or not 0 <= threshold <= 1:
+                        return self._send(400, {"error": "threshold must be a number between 0 and 1."})
+                    threshold = float(threshold) if router in FALLBACK_MODES else None
+                return self._send(200, chat(customer_id, message, router, threshold=threshold))
             if self.path == "/api/route":
                 message = str(body.get("message", "")).strip()[:1000]
                 model = body.get("model")

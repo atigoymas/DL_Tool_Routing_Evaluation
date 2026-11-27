@@ -51,8 +51,9 @@ export const login = (email: string, password: string) =>
 
 export const logout = (token: string) => post("/api/logout", {}, token).catch(() => undefined);
 
-export const sendChat = (token: string, message: string, router: Router) =>
-  post<ChatResult>("/api/chat", { message, router }, token);
+/** `threshold` (0–1) overrides the first router's threshold in a fallback mode; omit it for the chosen one. */
+export const sendChat = (token: string, message: string, router: Router, threshold?: number | null) =>
+  post<ChatResult>("/api/chat", { message, router, ...(typeof threshold === "number" ? { threshold } : {}) }, token);
 
 export const confirmAction = (token: string, id: string, approved: boolean) =>
   post<{ reply: string }>("/api/confirm", { id, approved }, token);

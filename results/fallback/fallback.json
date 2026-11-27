@@ -1,0 +1,269 @@
+{
+  "metric": "fallback",
+  "model": "fallback",
+  "chosen_threshold": {
+    "jev": 0.95,
+    "laya": 0.95
+  },
+  "test": {
+    "jev_llm": {
+      "accuracy": 0.905,
+      "accuracy_ci": [
+        0.8789,
+        0.926
+      ],
+      "llm_share": 0.2767,
+      "llm_calls_per_1000": 277,
+      "mean_latency_ms": 935,
+      "n": 600,
+      "threshold": 0.95
+    },
+    "laya_llm": {
+      "accuracy": 0.8133,
+      "accuracy_ci": [
+        0.7802,
+        0.8425
+      ],
+      "llm_share": 0.4317,
+      "llm_calls_per_1000": 432,
+      "mean_latency_ms": 1200,
+      "n": 600,
+      "threshold": 0.95
+    }
+  },
+  "curve": [],
+  "triggers": {
+    "jev_conf": {
+      "threshold": 0.95,
+      "val": {
+        "accuracy": 0.9325,
+        "accuracy_ci": [
+          0.9036,
+          0.9532
+        ],
+        "llm_share": 0.225,
+        "llm_calls_per_1000": 225,
+        "mean_latency_ms": 827,
+        "n": 400
+      },
+      "test": {
+        "accuracy": 0.905,
+        "accuracy_ci": [
+          0.8789,
+          0.926
+        ],
+        "llm_share": 0.2767,
+        "llm_calls_per_1000": 277,
+        "mean_latency_ms": 935,
+        "n": 600
+      }
+    },
+    "laya_conf": {
+      "threshold": 0.95,
+      "val": {
+        "accuracy": 0.8375,
+        "accuracy_ci": [
+          0.7982,
+          0.8704
+        ],
+        "llm_share": 0.3975,
+        "llm_calls_per_1000": 398,
+        "mean_latency_ms": 1158,
+        "n": 400
+      },
+      "test": {
+        "accuracy": 0.8133,
+        "accuracy_ci": [
+          0.7802,
+          0.8425
+        ],
+        "llm_share": 0.4317,
+        "llm_calls_per_1000": 432,
+        "mean_latency_ms": 1200,
+        "n": 600
+      }
+    },
+    "disagree": {
+      "threshold": null,
+      "val": {
+        "accuracy": 0.9275,
+        "accuracy_ci": [
+          0.8978,
+          0.949
+        ],
+        "llm_share": 0.31,
+        "llm_calls_per_1000": 310,
+        "mean_latency_ms": 1072,
+        "n": 400
+      },
+      "test": {
+        "accuracy": 0.9083,
+        "accuracy_ci": [
+          0.8826,
+          0.9289
+        ],
+        "llm_share": 0.3533,
+        "llm_calls_per_1000": 353,
+        "mean_latency_ms": 1105,
+        "n": 600
+      }
+    },
+    "either": {
+      "threshold": 0.9,
+      "val": {
+        "accuracy": 0.9325,
+        "accuracy_ci": [
+          0.9036,
+          0.9532
+        ],
+        "llm_share": 0.355,
+        "llm_calls_per_1000": 355,
+        "mean_latency_ms": 1201,
+        "n": 400
+      },
+      "test": {
+        "accuracy": 0.9067,
+        "accuracy_ci": [
+          0.8807,
+          0.9274
+        ],
+        "llm_share": 0.4333,
+        "llm_calls_per_1000": 433,
+        "mean_latency_ms": 1336,
+        "n": 600
+      }
+    }
+  },
+  "n_val": 400,
+  "n_test": 600,
+  "by_tools": {
+    "5": {
+      "jev_llm": {
+        "accuracy": 0.9667,
+        "accuracy_ci": [
+          0.9174,
+          0.987
+        ],
+        "llm_share": 0.0833,
+        "llm_calls_per_1000": 83,
+        "mean_latency_ms": 328,
+        "n": 120
+      },
+      "laya_llm": {
+        "accuracy": 0.9583,
+        "accuracy_ci": [
+          0.9062,
+          0.9821
+        ],
+        "llm_share": 0.6667,
+        "llm_calls_per_1000": 667,
+        "mean_latency_ms": 1660,
+        "n": 120
+      }
+    },
+    "10": {
+      "jev_llm": {
+        "accuracy": 0.9667,
+        "accuracy_ci": [
+          0.9174,
+          0.987
+        ],
+        "llm_share": 0.2,
+        "llm_calls_per_1000": 200,
+        "mean_latency_ms": 729,
+        "n": 120
+      },
+      "laya_llm": {
+        "accuracy": 0.9583,
+        "accuracy_ci": [
+          0.9062,
+          0.9821
+        ],
+        "llm_share": 0.5,
+        "llm_calls_per_1000": 500,
+        "mean_latency_ms": 1396,
+        "n": 120
+      }
+    },
+    "20": {
+      "jev_llm": {
+        "accuracy": 0.925,
+        "accuracy_ci": [
+          0.8636,
+          0.96
+        ],
+        "llm_share": 0.2583,
+        "llm_calls_per_1000": 258,
+        "mean_latency_ms": 941,
+        "n": 120
+      },
+      "laya_llm": {
+        "accuracy": 0.875,
+        "accuracy_ci": [
+          0.804,
+          0.9228
+        ],
+        "llm_share": 0.3083,
+        "llm_calls_per_1000": 308,
+        "mean_latency_ms": 949,
+        "n": 120
+      }
+    },
+    "40": {
+      "jev_llm": {
+        "accuracy": 0.8583,
+        "accuracy_ci": [
+          0.7848,
+          0.9096
+        ],
+        "llm_share": 0.4083,
+        "llm_calls_per_1000": 408,
+        "mean_latency_ms": 1322,
+        "n": 120
+      },
+      "laya_llm": {
+        "accuracy": 0.6417,
+        "accuracy_ci": [
+          0.5527,
+          0.7218
+        ],
+        "llm_share": 0.2667,
+        "llm_calls_per_1000": 267,
+        "mean_latency_ms": 821,
+        "n": 120
+      }
+    },
+    "77": {
+      "jev_llm": {
+        "accuracy": 0.8083,
+        "accuracy_ci": [
+          0.7288,
+          0.8688
+        ],
+        "llm_share": 0.4333,
+        "llm_calls_per_1000": 433,
+        "mean_latency_ms": 1354,
+        "n": 120
+      },
+      "laya_llm": {
+        "accuracy": 0.6333,
+        "accuracy_ci": [
+          0.5442,
+          0.7142
+        ],
+        "llm_share": 0.4167,
+        "llm_calls_per_1000": 417,
+        "mean_latency_ms": 1171,
+        "n": 120
+      }
+    }
+  },
+  "best_trigger": "jev_conf",
+  "hard_cases": {
+    "messages": 8,
+    "labels": {
+      "unlabelled": 8
+    }
+  },
+  "status": "done"
+}
