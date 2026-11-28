@@ -3,8 +3,8 @@
   "model": "laya",
   "meaning": "Laya's reported confidence score for the selected tool.",
   "before": {
-    "ece": 0.2052,
-    "auroc": 0.6502,
+    "ece": 0.2,
+    "auroc": 0.6517,
     "high_conf_errors": 119,
     "n_wrong": 206,
     "reliability": [
@@ -13,7 +13,7 @@
           0.0,
           0.1
         ],
-        "confidence": 0.0578,
+        "confidence": 0.0586,
         "accuracy": 0,
         "n": 1
       },
@@ -22,7 +22,7 @@
           0.1,
           0.2
         ],
-        "confidence": 0.1816,
+        "confidence": 0.1819,
         "accuracy": 0,
         "n": 6
       },
@@ -31,17 +31,17 @@
           0.2,
           0.3
         ],
-        "confidence": 0.269,
-        "accuracy": 0.2857,
-        "n": 14
+        "confidence": 0.2611,
+        "accuracy": 0.3333,
+        "n": 12
       },
       {
         "bin": [
           0.3,
           0.4
         ],
-        "confidence": 0.3534,
-        "accuracy": 0.5909,
+        "confidence": 0.3469,
+        "accuracy": 0.4545,
         "n": 22
       },
       {
@@ -49,62 +49,62 @@
           0.4,
           0.5
         ],
-        "confidence": 0.4583,
-        "accuracy": 0.3333,
-        "n": 30
+        "confidence": 0.448,
+        "accuracy": 0.4138,
+        "n": 29
       },
       {
         "bin": [
           0.5,
           0.6
         ],
-        "confidence": 0.5416,
-        "accuracy": 0.4062,
-        "n": 32
+        "confidence": 0.5454,
+        "accuracy": 0.4054,
+        "n": 37
       },
       {
         "bin": [
           0.6,
           0.7
         ],
-        "confidence": 0.6474,
-        "accuracy": 0.6471,
-        "n": 34
+        "confidence": 0.6462,
+        "accuracy": 0.6562,
+        "n": 32
       },
       {
         "bin": [
           0.7,
           0.8
         ],
-        "confidence": 0.744,
-        "accuracy": 0.6774,
-        "n": 31
+        "confidence": 0.7552,
+        "accuracy": 0.6429,
+        "n": 28
       },
       {
         "bin": [
           0.8,
           0.9
         ],
-        "confidence": 0.8533,
-        "accuracy": 0.5957,
-        "n": 47
+        "confidence": 0.8521,
+        "accuracy": 0.6667,
+        "n": 48
       },
       {
         "bin": [
           0.9,
           1.0
         ],
-        "confidence": 0.985,
-        "accuracy": 0.7389,
-        "n": 383
+        "confidence": 0.9847,
+        "accuracy": 0.7325,
+        "n": 385
       }
     ]
   },
   "temperature": {
-    "T": 4.9,
-    "ece": 0.0758,
-    "auroc": 0.6473,
-    "high_conf_errors": 47,
+    "T": 4.95,
+    "ece": 0.0715,
+    "auroc": 0.6487,
+    "high_conf_errors": 45,
     "n_wrong": 206,
     "reliability": [
       {
@@ -112,7 +112,7 @@
           0.3,
           0.4
         ],
-        "confidence": 0.3613,
+        "confidence": 0.3633,
         "accuracy": 0,
         "n": 1
       },
@@ -121,52 +121,52 @@
           0.4,
           0.5
         ],
-        "confidence": 0.4707,
-        "accuracy": 0.375,
-        "n": 72
+        "confidence": 0.4696,
+        "accuracy": 0.3768,
+        "n": 69
       },
       {
         "bin": [
           0.5,
           0.6
         ],
-        "confidence": 0.5462,
-        "accuracy": 0.5746,
-        "n": 134
+        "confidence": 0.5466,
+        "accuracy": 0.5725,
+        "n": 138
       },
       {
         "bin": [
           0.6,
           0.7
         ],
-        "confidence": 0.6489,
-        "accuracy": 0.7414,
-        "n": 116
+        "confidence": 0.6492,
+        "accuracy": 0.735,
+        "n": 117
       },
       {
         "bin": [
           0.7,
           0.8
         ],
-        "confidence": 0.747,
-        "accuracy": 0.7045,
-        "n": 88
+        "confidence": 0.7445,
+        "accuracy": 0.6897,
+        "n": 87
       },
       {
         "bin": [
           0.8,
           0.9
         ],
-        "confidence": 0.8569,
-        "accuracy": 0.7513,
-        "n": 189
+        "confidence": 0.8549,
+        "accuracy": 0.7606,
+        "n": 188
       }
     ]
   },
   "isotonic": {
-    "ece": 0.1044,
-    "auroc": 0.6576,
-    "high_conf_errors": 22,
+    "ece": 0.0971,
+    "auroc": 0.65,
+    "high_conf_errors": 30,
     "n_wrong": 206,
     "reliability": [
       {
@@ -174,62 +174,62 @@
           0.0,
           0.1
         ],
-        "confidence": 0.0002,
-        "accuracy": 0.125,
-        "n": 8
+        "confidence": 0.0,
+        "accuracy": 0.2222,
+        "n": 9
       },
       {
         "bin": [
           0.1,
           0.2
         ],
-        "confidence": 0.163,
-        "accuracy": 0.3929,
-        "n": 84
+        "confidence": 0.1951,
+        "accuracy": 0.3714,
+        "n": 70
       },
       {
         "bin": [
           0.2,
           0.3
         ],
-        "confidence": 0.2031,
-        "accuracy": 0,
-        "n": 1
+        "confidence": 0.2482,
+        "accuracy": 0.3333,
+        "n": 9
       },
       {
         "bin": [
           0.3,
           0.4
         ],
-        "confidence": 0.334,
-        "accuracy": 0,
-        "n": 1
+        "confidence": 0.3338,
+        "accuracy": 0.6122,
+        "n": 49
       },
       {
         "bin": [
           0.4,
           0.5
         ],
-        "confidence": 0.4419,
-        "accuracy": 0.629,
-        "n": 62
+        "confidence": 0.4803,
+        "accuracy": 0.5,
+        "n": 2
       },
       {
         "bin": [
           0.5,
           0.6
         ],
-        "confidence": 0.5163,
-        "accuracy": 0.7222,
-        "n": 18
+        "confidence": 0.5086,
+        "accuracy": 0.5556,
+        "n": 9
       },
       {
         "bin": [
           0.6,
           0.7
         ],
-        "confidence": 0.6644,
-        "accuracy": 0,
+        "confidence": 0.6356,
+        "accuracy": 1,
         "n": 1
       },
       {
@@ -237,18 +237,18 @@
           0.7,
           0.8
         ],
-        "confidence": 0.7433,
-        "accuracy": 0.6854,
-        "n": 302
+        "confidence": 0.7522,
+        "accuracy": 0.6916,
+        "n": 308
       },
       {
         "bin": [
           0.8,
           0.9
         ],
-        "confidence": 0.8889,
-        "accuracy": 0.8211,
-        "n": 123
+        "confidence": 0.8604,
+        "accuracy": 0.7902,
+        "n": 143
       }
     ]
   },

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { type ChatResult, type Router, ApiError, confirmAction, resetDemo, sendChat } from "@/lib/api";
+import { type ChatResult, type Router, ApiError, confirmAction, getThresholds, resetDemo, sendChat } from "@/lib/api";
 
 const SUGGESTIONS = [
   "I lost my card.",
@@ -37,9 +37,15 @@ export default function Chat({ token, name, onSignOut }: { token: string; name: 
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState("");
   const [router, setRouter] = useState<Router>("jev_llm");
+  const [chosen, setChosen] = useState<Record<string, number>>({}); // thresholds chosen on val (or defaults)
+  const [custom, setCustom] = useState<Record<string, number>>({}); // slider overrides per first router
   const [busy, setBusy] = useState(false);
   const endRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLTextAreaElement>(null);
+
+  useEffect(() => {
+    getThresholds().then(setChosen).catch(() => setChosen({}));
+  }, []);
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
@@ -66,7 +72,8 @@ export default function Chat({ token, name, onSignOut }: { token: string; name: 
     const message = text.trim();
     if (!message || busy) return;
     setInput("");
-    run(message, () => sendChat(token, message, router));
+    const first = FIRST[router];
+    run(message, () => sendChat(token, message, router, first ? custom[first] ?? null : null));
   };
 
   const answer = (msgId: number, confirmationId: string, approved: boolean) => {
@@ -96,6 +103,15 @@ export default function Chat({ token, name, onSignOut }: { token: string; name: 
               <option key={r.value} value={r.value}>{r.label}</option>
             ))}
           </select>
+          {FIRST[router] && typeof chosen[FIRST[router]!] === "number" && (
+            <ThresholdSlider
+              router={FIRST[router]!}
+              chosen={chosen[FIRST[router]!]}
+              value={custom[FIRST[router]!] ?? chosen[FIRST[router]!]}
+              onChange={(t) => setCustom((c) => ({ ...c, [FIRST[router]!]: t }))}
+              onReset={() => setCustom((c) => { const { [FIRST[router]!]: _, ...rest } = c; return rest; })}
+            />
+          )}
           <Link className="button-link" href="/flow">Flow view</Link>
           <button className="ghost" onClick={reset} title="Restore the demo data">Reset demo</button>
           <button className="ghost" onClick={onSignOut}>Sign out</button>
@@ -184,6 +200,30 @@ export default function Chat({ token, name, onSignOut }: { token: string; name: 
 }
 
 const NAMES: Record<string, string> = { jev: "Jev", laya: "Laya", llm: "LLM" };
+
+// First router of each fallback mode (the slider sets its threshold).
+const FIRST: Partial<Record<Router, string>> = { jev_llm: "jev", laya_llm: "laya" };
+
+/** Threshold t for the first router: below it, the LLM answers instead. */
+function ThresholdSlider({ router, chosen, value, onChange, onReset }: {
+  router: string;
+  chosen: number;
+  value: number;
+  onChange: (t: number) => void;
+  onReset: () => void;
+}) {
+  return (
+    <span className="threshold" title={`${NAMES[router]} answers when its confidence is at least t; otherwise the LLM does`}>
+      <label className="fine muted" htmlFor="threshold">t</label>
+      <input id="threshold" type="range" min={0.5} max={0.95} step={0.05} value={value}
+        onChange={(e) => onChange(Number(e.target.value))} aria-label={`${NAMES[router]} threshold`} />
+      <code>{value.toFixed(2)}</code>
+      {value !== chosen && (
+        <button type="button" className="ghost small" onClick={onReset} title="Back to the chosen threshold">reset</button>
+      )}
+    </span>
+  );
+}
 
 function RouteInfo({ r }: { r: ChatResult }) {
   const first = r.steps[0];
