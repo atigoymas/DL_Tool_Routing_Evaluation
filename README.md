@@ -103,7 +103,7 @@ pip install -r requirements.txt
 Credentials, set in the terminal (no `.env` file needed):
 
 - LLM baseline: `CREATEAI_SERVICE_TOKEN`
-- Jev: the key read by `typesafe-sdk` (see `models/jev.py`)
+- Jev: `TYPESAFE_API_KEY` (read by `typesafe-sdk`)
 - Laya: none; it runs locally and downloads its checkpoint on first use
 
 | Step | Who | Command | Output |
