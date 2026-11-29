@@ -1,0 +1,205 @@
+{
+  "metric": "failures",
+  "model": "laya",
+  "categories": {
+    "Failed call": {
+      "count": 0,
+      "share": 0.0,
+      "mean_confidence": null
+    },
+    "Order-sensitive": {
+      "count": 61,
+      "share": 0.1196,
+      "mean_confidence": 0.6672
+    },
+    "Similar-intent confusion": {
+      "count": 265,
+      "share": 0.5196,
+      "mean_confidence": 0.8298
+    },
+    "Hard for all models": {
+      "count": 16,
+      "share": 0.0314,
+      "mean_confidence": 0.7026
+    },
+    "Other": {
+      "count": 168,
+      "share": 0.3294,
+      "mean_confidence": 0.6551
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "failed_transfer",
+      "predicted": "declined_transfer",
+      "count": 16,
+      "similarity": 0.5833
+    },
+    {
+      "true": "card_not_working",
+      "predicted": "declined_card_payment",
+      "count": 13,
+      "similarity": 0.6429
+    },
+    {
+      "true": "supported_cards_and_currencies",
+      "predicted": "transfer_into_account",
+      "count": 11,
+      "similarity": 0.0
+    },
+    {
+      "true": "unable_to_verify_identity",
+      "predicted": "verify_my_identity",
+      "count": 11,
+      "similarity": 0.5833
+    },
+    {
+      "true": "get_physical_card",
+      "predicted": "pin_blocked",
+      "count": 10,
+      "similarity": 0.4167
+    },
+    {
+      "true": "visa_or_mastercard",
+      "predicted": "supported_cards_and_currencies",
+      "count": 10,
+      "similarity": 0.25
+    },
+    {
+      "true": "getting_spare_card",
+      "predicted": "supported_cards_and_currencies",
+      "count": 8,
+      "similarity": 0.125
+    },
+    {
+      "true": "request_refund",
+      "predicted": "Refund_not_showing_up",
+      "count": 7,
+      "similarity": 0.6429
+    }
+  ],
+  "similar_vs_random": {
+    "5": {
+      "random": {
+        "accuracy": 0.91,
+        "accuracy_ci": [
+          0.8377,
+          0.9519
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.78,
+        "accuracy_ci": [
+          0.6893,
+          0.85
+        ],
+        "n": 100
+      }
+    },
+    "10": {
+      "random": {
+        "accuracy": 0.82,
+        "accuracy_ci": [
+          0.7333,
+          0.883
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.64,
+        "accuracy_ci": [
+          0.5424,
+          0.7273
+        ],
+        "n": 100
+      }
+    },
+    "20": {
+      "random": {
+        "accuracy": 0.74,
+        "accuracy_ci": [
+          0.6463,
+          0.816
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.61,
+        "accuracy_ci": [
+          0.512,
+          0.6998
+        ],
+        "n": 100
+      }
+    }
+  },
+  "order": {
+    "pairs": 500,
+    "flip_rate": 0.232,
+    "flip_ci": [
+      0.1971,
+      0.271
+    ]
+  },
+  "wording": {},
+  "examples": {
+    "Order-sensitive": [
+      {
+        "text": "My transfer did not seem to work.",
+        "true_label": "failed_transfer",
+        "predicted_label": "declined_transfer",
+        "confidence": 1.0
+      },
+      {
+        "text": "I see a cash withdrawal that I did not perform.",
+        "true_label": "cash_withdrawal_not_recognised",
+        "predicted_label": "declined_cash_withdrawal",
+        "confidence": 0.9998
+      }
+    ],
+    "Similar-intent confusion": [
+      {
+        "text": "Help me find my card pin!",
+        "true_label": "get_physical_card",
+        "predicted_label": "pin_blocked",
+        "confidence": 1.0
+      },
+      {
+        "text": "I have friends that would like to top-up my account is that possible?",
+        "true_label": "topping_up_by_card",
+        "predicted_label": "top_up_by_card_charge",
+        "confidence": 1.0
+      }
+    ],
+    "Hard for all models": [
+      {
+        "text": "I got my American Express in Apple Bay but top up is not working",
+        "true_label": "apple_pay_or_google_pay",
+        "predicted_label": "top_up_failed",
+        "confidence": 0.9972
+      },
+      {
+        "text": "I made an out of country transfer and it hasn't went through yet.",
+        "true_label": "balance_not_updated_after_bank_transfer",
+        "predicted_label": "declined_card_payment",
+        "confidence": 0.9736
+      }
+    ],
+    "Other": [
+      {
+        "text": "My card was declined today when eating and I need to know what's wrong.",
+        "true_label": "card_not_working",
+        "predicted_label": "declined_cash_withdrawal",
+        "confidence": 1.0
+      },
+      {
+        "text": "Can you tell me what to do to reset my passcode?",
+        "true_label": "passcode_forgotten",
+        "predicted_label": "change_pin",
+        "confidence": 1.0
+      }
+    ]
+  },
+  "status": "done"
+}

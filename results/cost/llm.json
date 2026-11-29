@@ -10,75 +10,75 @@
   "overall": {
     "requests": 1000,
     "latency_ms": {
-      "median": 2377,
-      "p95": 4118,
-      "mean": 2684
+      "median": 1290,
+      "p95": 3102,
+      "mean": 1553
     },
     "input_tokens_median": 1264,
-    "usd_per_request": 0.00031158,
-    "usd_per_1000": 0.31158,
-    "usd_per_1000_correct": 0.33979
+    "usd_per_request": 0.00031075,
+    "usd_per_1000": 0.31075,
+    "usd_per_1000_correct": 0.33668
   },
   "by_tools": {
     "5": {
       "requests": 200,
       "latency_ms": {
-        "median": 2374,
-        "p95": 3694,
-        "mean": 2487
+        "median": 1310,
+        "p95": 2867,
+        "mean": 1465
       },
       "input_tokens_median": 1016,
-      "usd_per_request": 0.0002169,
-      "usd_per_1000": 0.2169,
-      "usd_per_1000_correct": 0.22477
+      "usd_per_request": 0.00021862,
+      "usd_per_1000": 0.21862,
+      "usd_per_1000_correct": 0.22422
     },
     "10": {
       "requests": 200,
       "latency_ms": {
-        "median": 2337,
-        "p95": 4228,
-        "mean": 2661
+        "median": 1271,
+        "p95": 2851,
+        "mean": 1477
       },
       "input_tokens_median": 1099,
-      "usd_per_request": 0.00023704,
-      "usd_per_1000": 0.23704,
-      "usd_per_1000_correct": 0.24437
+      "usd_per_request": 0.00023586,
+      "usd_per_1000": 0.23586,
+      "usd_per_1000_correct": 0.24315
     },
     "20": {
       "requests": 200,
       "latency_ms": {
-        "median": 2342,
-        "p95": 4254,
-        "mean": 2776
+        "median": 1264,
+        "p95": 3092,
+        "mean": 1571
       },
       "input_tokens_median": 1264,
-      "usd_per_request": 0.00027793,
-      "usd_per_1000": 0.27793,
-      "usd_per_1000_correct": 0.29726
+      "usd_per_request": 0.00027858,
+      "usd_per_1000": 0.27858,
+      "usd_per_1000_correct": 0.2948
     },
     "40": {
       "requests": 200,
       "latency_ms": {
-        "median": 2412,
-        "p95": 4206,
-        "mean": 2820
+        "median": 1295,
+        "p95": 3102,
+        "mean": 1580
       },
       "input_tokens_median": 1593,
-      "usd_per_request": 0.00035017,
-      "usd_per_1000": 0.35017,
-      "usd_per_1000_correct": 0.39567
+      "usd_per_request": 0.0003496,
+      "usd_per_1000": 0.3496,
+      "usd_per_1000_correct": 0.39503
     },
     "77": {
       "requests": 200,
       "latency_ms": {
-        "median": 2433,
-        "p95": 3956,
-        "mean": 2676
+        "median": 1307,
+        "p95": 3278,
+        "mean": 1671
       },
       "input_tokens_median": 2205,
-      "usd_per_request": 0.00047587,
-      "usd_per_1000": 0.47587,
-      "usd_per_1000_correct": 0.57334
+      "usd_per_request": 0.00047111,
+      "usd_per_1000": 0.47111,
+      "usd_per_1000_correct": 0.56085
     }
   },
   "missing_cost": 0,

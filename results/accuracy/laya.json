@@ -1,0 +1,112 @@
+{
+  "metric": "accuracy",
+  "model": "laya",
+  "by_tools": {
+    "5": {
+      "accuracy": 0.905,
+      "accuracy_ci": [
+        0.8564,
+        0.9383
+      ],
+      "n": 200
+    },
+    "10": {
+      "accuracy": 0.82,
+      "accuracy_ci": [
+        0.7609,
+        0.8671
+      ],
+      "n": 200
+    },
+    "20": {
+      "accuracy": 0.715,
+      "accuracy_ci": [
+        0.6488,
+        0.7731
+      ],
+      "n": 200
+    },
+    "40": {
+      "accuracy": 0.52,
+      "accuracy_ci": [
+        0.451,
+        0.5882
+      ],
+      "n": 200
+    },
+    "77": {
+      "accuracy": 0.36,
+      "accuracy_ci": [
+        0.2967,
+        0.4286
+      ],
+      "n": 200
+    }
+  },
+  "draw_spread": {
+    "5": {
+      "set0": 0.91,
+      "set1": 0.9,
+      "difference": 0.01
+    },
+    "10": {
+      "set0": 0.82,
+      "set1": 0.82,
+      "difference": 0.0
+    },
+    "20": {
+      "set0": 0.74,
+      "set1": 0.69,
+      "difference": 0.05
+    },
+    "40": {
+      "set0": 0.53,
+      "set1": 0.51,
+      "difference": 0.02
+    },
+    "77": {
+      "set0": 0.35,
+      "set1": 0.37,
+      "difference": 0.02
+    }
+  },
+  "breaking_point": 10,
+  "vs_llm": {
+    "5": {
+      "model_only": 3,
+      "llm_only": 17,
+      "p_value": 0.0026,
+      "p_holm": 0.0026,
+      "significant": true
+    },
+    "10": {
+      "model_only": 2,
+      "llm_only": 32,
+      "p_value": 0.0,
+      "p_holm": 0.0,
+      "significant": true
+    },
+    "20": {
+      "model_only": 4,
+      "llm_only": 50,
+      "p_value": 0.0,
+      "p_holm": 0.0,
+      "significant": true
+    },
+    "40": {
+      "model_only": 6,
+      "llm_only": 79,
+      "p_value": 0.0,
+      "p_holm": 0.0,
+      "significant": true
+    },
+    "77": {
+      "model_only": 7,
+      "llm_only": 103,
+      "p_value": 0.0,
+      "p_holm": 0.0,
+      "significant": true
+    }
+  },
+  "status": "done"
+}
