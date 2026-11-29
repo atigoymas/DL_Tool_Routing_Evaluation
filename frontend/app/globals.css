@@ -193,3 +193,12 @@ header button, header select { padding: 6px 10px; font-size: 13.5px; }
 .cmp-status td.missing, .cmp-status td.todo { color: var(--muted); font-size: 12px; }
 .cmp-status td.done { font-weight: 600; }
 .cmp-sub { display: block; }
+
+/* Threshold slider (chat header, fallback modes) */
+.threshold { display: inline-flex; align-items: center; gap: 6px; }
+.threshold input[type="range"] { width: 110px; accent-color: var(--text, #fff); }
+.threshold code { font-size: 12px; min-width: 32px; }
+button.small { padding: 2px 8px; font-size: 12px; }
+
+.cmp-triggers { margin-top: 12px; }
+.cmp-best td { font-weight: 600; }
