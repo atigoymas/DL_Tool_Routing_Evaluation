@@ -1,8 +1,8 @@
 case_id,num_tools,text,true_label,laya,jev,llm,label
-47-10-random-0,10,How much am I charged for a SEPA transfer?,top_up_by_bank_transfer_charge,transfer_fee_charged,transfer_fee_charged,transfer_fee_charged,
-62-20-random-0,20,I made an out of country transfer and it hasn't went through yet.,balance_not_updated_after_bank_transfer,balance_not_updated_after_cheque_or_cash_deposit,transfer_timing,transfer_timing,
-73-40-random-0,40,I got my American Express in Apple Bay but top up is not working,apple_pay_or_google_pay,top_up_failed,top_up_failed,topping_up_by_card,
-74-40-random-0,40,I topped up my card but the money disappeared.,topping_up_by_card,top_up_by_card_charge,verify_top_up,top_up_reverted,
-78-10-random-0,10,"I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",declined_transfer,declined_card_payment,declined_card_payment,declined_card_payment,
-89-20-random-1,20,im not sure what this charge is for,card_payment_fee_charged,exchange_charge,card_payment_not_recognised,card_payment_not_recognised,
-94-40-random-0,40,Am I allowed to use any card to make a payment?,visa_or_mastercard,card_payment_not_recognised,card_acceptance,card_acceptance,
+47-10-random-0,10,How much am I charged for a SEPA transfer?,top_up_by_bank_transfer_charge,transfer_fee_charged,transfer_fee_charged,transfer_fee_charged,ambiguous request
+62-20-random-0,20,I made an out of country transfer and it hasn't went through yet.,balance_not_updated_after_bank_transfer,balance_not_updated_after_cheque_or_cash_deposit,transfer_timing,transfer_timing,likely mislabeled
+73-40-random-0,40,I got my American Express in Apple Bay but top up is not working,apple_pay_or_google_pay,top_up_failed,top_up_failed,topping_up_by_card,genuinely hard
+74-40-random-0,40,I topped up my card but the money disappeared.,topping_up_by_card,top_up_by_card_charge,verify_top_up,top_up_reverted,ambiguous request
+78-10-random-0,10,"I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",declined_transfer,declined_card_payment,declined_card_payment,declined_card_payment,likely mislabeled
+89-20-random-1,20,im not sure what this charge is for,card_payment_fee_charged,exchange_charge,card_payment_not_recognised,card_payment_not_recognised,ambiguous request
+94-40-random-0,40,Am I allowed to use any card to make a payment?,visa_or_mastercard,card_payment_not_recognised,card_acceptance,card_acceptance,ambiguous request

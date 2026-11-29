@@ -262,7 +262,9 @@
   "hard_cases": {
     "messages": 7,
     "labels": {
-      "unlabelled": 7
+      "ambiguous request": 4,
+      "likely mislabeled": 2,
+      "genuinely hard": 1
     }
   },
   "status": "done"
