@@ -16,6 +16,7 @@ Models need their usual credentials in the environment (e.g. CREATEAI_SERVICE_TO
 import json
 import random
 import secrets
+from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -24,6 +25,7 @@ from tools.common import Decline, audit
 from db import get_db, reset_db
 from models.fallback_agent import CHOICES as ROUTERS
 from models.fallback_agent import FALLBACK_MODES, THRESHOLDS, call_model, load_tools, route
+from analysis.cost.template import row_cost
 
 PORT = 8000
 BANKING77_TEST = "data/test_data/banking77_test.json"
@@ -36,6 +38,27 @@ pending = {}        # confirmation id -> {"customer_id", "intent", "message"}
 # Chat logic
 # ---------------------------------------------------------------------------
 
+PRICES_PATH = Path(__file__).resolve().parent / "data" / "prices.json"
+
+
+def reply_cost(steps):
+    """USD for one reply: every router call priced like analysis/cost/template.py (list prices in
+    data/prices.json; Jev and the LLM by token counts, Laya by compute time). None if no step could be priced."""
+    try:
+        prices = json.loads(PRICES_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    costs = []
+    for step in steps:
+        row = {"model": step.get("router"), "latency_ms": step.get("latency_ms", 0),
+               "input_tokens": step.get("input_tokens"), "output_tokens": step.get("output_tokens"),
+               "device": step.get("device")}
+        if row["model"] in prices:
+            costs.append(row_cost(row, prices))
+    costs = [c for c in costs if c is not None]
+    return sum(costs) if costs else None
+
+
 def chat(customer_id, message, router="jev_llm", intent=None, threshold=None):
     """Route the message (or use `intent` directly, for tests) and build the bank's reply.
 
@@ -45,6 +68,7 @@ def chat(customer_id, message, router="jev_llm", intent=None, threshold=None):
     else:
         routed = {"intent": intent, "confidence": None, "answered_by": "forced", "latency_ms": 0, "threshold": None, "steps": []}
     intent = routed["intent"]
+    routed = {**routed, "cost_usd": reply_cost(routed["steps"])}
     db = get_db()
     try:
         row = db.execute("SELECT * FROM intents WHERE name = ?", (intent,)).fetchone()

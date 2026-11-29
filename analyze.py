@@ -232,7 +232,8 @@ def error_categories(rows_by_model):
 # ---------------------------------------------------------------------------
 
 def load_rows(runs_glob, pilot):
-    files = sorted(glob.glob(runs_glob))
+    # results/runs/<model>_<variant>.json are wording runs (runner.py --tools): not part of the main summary
+    files = [f for f in sorted(glob.glob(runs_glob)) if "_" not in os.path.basename(f)]
     if files:
         rows = [r for f in files for r in json.load(open(f, encoding="utf-8"))]
         source = [os.path.basename(f) for f in files]

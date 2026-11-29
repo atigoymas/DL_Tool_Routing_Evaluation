@@ -32,6 +32,7 @@ interface Message {
 
 let nextId = 1;
 const pct = (n: number) => `${Math.round(n * 100)}%`;
+const cost = (n: number) => (n > 0 && n < 0.00001 ? "<$0.00001" : `$${n.toFixed(5)}`);
 
 export default function Chat({ token, name, onSignOut }: { token: string; name: string; onSignOut: () => void }) {
   const [messages, setMessages] = useState<Message[]>([]);
@@ -237,6 +238,7 @@ function RouteInfo({ r }: { r: ChatResult }) {
       {" · answered by "}
       <strong>{r.answered_by}</strong>
       {` · ${r.latency_ms} ms`}
+      {typeof r.cost_usd === "number" && ` · ${cost(r.cost_usd)}`}
       {fellBack && (
         <span className="fallback">
           {" · fell back to LLM ("}

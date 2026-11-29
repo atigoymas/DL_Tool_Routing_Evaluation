@@ -17,6 +17,7 @@ export interface ChatResult {
   answered_by: string;
   threshold: number | null;
   latency_ms: number;
+  cost_usd: number | null; // list-price cost of every router call behind this reply
   steps: RouteStep[];
   confirmation: { id: string; prompt: string } | null;
 }
