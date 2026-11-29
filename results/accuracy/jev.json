@@ -71,6 +71,42 @@
     }
   },
   "breaking_point": 40,
-  "vs_llm": {},
+  "vs_llm": {
+    "5": {
+      "model_only": 1,
+      "llm_only": 5,
+      "p_value": 0.2188,
+      "p_holm": 0.5677,
+      "significant": false
+    },
+    "10": {
+      "model_only": 1,
+      "llm_only": 5,
+      "p_value": 0.2188,
+      "p_holm": 0.5677,
+      "significant": false
+    },
+    "20": {
+      "model_only": 2,
+      "llm_only": 9,
+      "p_value": 0.0654,
+      "p_holm": 0.2869,
+      "significant": false
+    },
+    "40": {
+      "model_only": 3,
+      "llm_only": 11,
+      "p_value": 0.0574,
+      "p_holm": 0.2869,
+      "significant": false
+    },
+    "77": {
+      "model_only": 7,
+      "llm_only": 14,
+      "p_value": 0.1892,
+      "p_holm": 0.5677,
+      "significant": false
+    }
+  },
   "status": "done"
 }

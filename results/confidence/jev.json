@@ -1,0 +1,220 @@
+{
+  "metric": "confidence",
+  "model": "jev",
+  "meaning": "Jev's reported confidence for the selected tool.",
+  "before": {
+    "ece": 0.0393,
+    "auroc": 0.8795,
+    "high_conf_errors": 26,
+    "n_wrong": 67,
+    "reliability": [
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "confidence": 0.26,
+        "accuracy": 1,
+        "n": 1
+      },
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "confidence": 0.3475,
+        "accuracy": 0,
+        "n": 8
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "confidence": 0.455,
+        "accuracy": 0.375,
+        "n": 8
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "confidence": 0.5463,
+        "accuracy": 0.5789,
+        "n": 19
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "confidence": 0.6555,
+        "accuracy": 0.5517,
+        "n": 29
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "confidence": 0.7436,
+        "accuracy": 0.72,
+        "n": 25
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "confidence": 0.8555,
+        "accuracy": 0.7955,
+        "n": 44
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "confidence": 0.9905,
+        "accuracy": 0.9635,
+        "n": 466
+      }
+    ]
+  },
+  "temperature": {
+    "T": 1.8,
+    "ece": 0.0296,
+    "auroc": 0.8795,
+    "high_conf_errors": 15,
+    "n_wrong": 67,
+    "reliability": [
+      {
+        "bin": [
+          0.3,
+          0.4
+        ],
+        "confidence": 0.3821,
+        "accuracy": 0.3333,
+        "n": 3
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "confidence": 0.4512,
+        "accuracy": 0.2143,
+        "n": 14
+      },
+      {
+        "bin": [
+          0.5,
+          0.6
+        ],
+        "confidence": 0.5564,
+        "accuracy": 0.5122,
+        "n": 41
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "confidence": 0.6488,
+        "accuracy": 0.7561,
+        "n": 41
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "confidence": 0.7545,
+        "accuracy": 0.8235,
+        "n": 51
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "confidence": 0.8577,
+        "accuracy": 0.8841,
+        "n": 69
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "confidence": 0.9888,
+        "accuracy": 0.9816,
+        "n": 381
+      }
+    ]
+  },
+  "isotonic": {
+    "ece": 0.0295,
+    "auroc": 0.8771,
+    "high_conf_errors": 18,
+    "n_wrong": 67,
+    "reliability": [
+      {
+        "bin": [
+          0.2,
+          0.3
+        ],
+        "confidence": 0.2308,
+        "accuracy": 0.2353,
+        "n": 17
+      },
+      {
+        "bin": [
+          0.4,
+          0.5
+        ],
+        "confidence": 0.4815,
+        "accuracy": 0.5833,
+        "n": 60
+      },
+      {
+        "bin": [
+          0.6,
+          0.7
+        ],
+        "confidence": 0.6667,
+        "accuracy": 0.7188,
+        "n": 32
+      },
+      {
+        "bin": [
+          0.7,
+          0.8
+        ],
+        "confidence": 0.7564,
+        "accuracy": 0.6,
+        "n": 5
+      },
+      {
+        "bin": [
+          0.8,
+          0.9
+        ],
+        "confidence": 0.8462,
+        "accuracy": 0.9259,
+        "n": 27
+      },
+      {
+        "bin": [
+          0.9,
+          1.0
+        ],
+        "confidence": 0.9801,
+        "accuracy": 0.9651,
+        "n": 459
+      }
+    ]
+  },
+  "status": "done"
+}

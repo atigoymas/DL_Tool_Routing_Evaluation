@@ -1,0 +1,205 @@
+{
+  "metric": "failures",
+  "model": "jev",
+  "categories": {
+    "Failed call": {
+      "count": 0,
+      "share": 0.0,
+      "mean_confidence": null
+    },
+    "Order-sensitive": {
+      "count": 10,
+      "share": 0.0625,
+      "mean_confidence": 0.536
+    },
+    "Similar-intent confusion": {
+      "count": 100,
+      "share": 0.625,
+      "mean_confidence": 0.7247
+    },
+    "Hard for all models": {
+      "count": 8,
+      "share": 0.05,
+      "mean_confidence": 0.7412
+    },
+    "Other": {
+      "count": 42,
+      "share": 0.2625,
+      "mean_confidence": 0.66
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "get_physical_card",
+      "predicted": "change_pin",
+      "count": 11,
+      "similarity": 0.3929
+    },
+    {
+      "true": "top_up_by_bank_transfer_charge",
+      "predicted": "transfer_fee_charged",
+      "count": 9,
+      "similarity": 0.25
+    },
+    {
+      "true": "contactless_not_working",
+      "predicted": "apple_pay_or_google_pay",
+      "count": 8,
+      "similarity": 0.25
+    },
+    {
+      "true": "supported_cards_and_currencies",
+      "predicted": "fiat_currency_support",
+      "count": 7,
+      "similarity": 0.5833
+    },
+    {
+      "true": "declined_transfer",
+      "predicted": "declined_card_payment",
+      "count": 7,
+      "similarity": 0.25
+    },
+    {
+      "true": "card_not_working",
+      "predicted": "declined_card_payment",
+      "count": 6,
+      "similarity": 0.6429
+    },
+    {
+      "true": "card_payment_fee_charged",
+      "predicted": "top_up_by_card_charge",
+      "count": 6,
+      "similarity": 0.225
+    },
+    {
+      "true": "apple_pay_or_google_pay",
+      "predicted": "top_up_failed",
+      "count": 6,
+      "similarity": 0.0
+    }
+  ],
+  "similar_vs_random": {
+    "5": {
+      "random": {
+        "accuracy": 0.94,
+        "accuracy_ci": [
+          0.8752,
+          0.9722
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.9,
+        "accuracy_ci": [
+          0.8256,
+          0.9448
+        ],
+        "n": 100
+      }
+    },
+    "10": {
+      "random": {
+        "accuracy": 0.96,
+        "accuracy_ci": [
+          0.9016,
+          0.9843
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.85,
+        "accuracy_ci": [
+          0.7672,
+          0.9069
+        ],
+        "n": 100
+      }
+    },
+    "20": {
+      "random": {
+        "accuracy": 0.91,
+        "accuracy_ci": [
+          0.8377,
+          0.9519
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.84,
+        "accuracy_ci": [
+          0.7558,
+          0.899
+        ],
+        "n": 100
+      }
+    }
+  },
+  "order": {
+    "pairs": 500,
+    "flip_rate": 0.034,
+    "flip_ci": [
+      0.0213,
+      0.0538
+    ]
+  },
+  "wording": {},
+  "examples": {
+    "Order-sensitive": [
+      {
+        "text": "If I want a physical card, do I have to pay anything?",
+        "true_label": "order_physical_card",
+        "predicted_label": "get_physical_card",
+        "confidence": 0.73
+      },
+      {
+        "text": "How do I interconvert between AUD and GBP?",
+        "true_label": "exchange_via_app",
+        "predicted_label": "exchange_rate",
+        "confidence": 0.62
+      }
+    ],
+    "Similar-intent confusion": [
+      {
+        "text": "My card was declined today when eating and I need to know what's wrong.",
+        "true_label": "card_not_working",
+        "predicted_label": "declined_card_payment",
+        "confidence": 1.0
+      },
+      {
+        "text": "I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",
+        "true_label": "declined_transfer",
+        "predicted_label": "declined_card_payment",
+        "confidence": 1.0
+      }
+    ],
+    "Hard for all models": [
+      {
+        "text": "I got my American Express in Apple Bay but top up is not working",
+        "true_label": "apple_pay_or_google_pay",
+        "predicted_label": "top_up_failed",
+        "confidence": 0.91
+      },
+      {
+        "text": "I have friends that would like to top-up my account is that possible?",
+        "true_label": "topping_up_by_card",
+        "predicted_label": "receiving_money",
+        "confidence": 0.68
+      }
+    ],
+    "Other": [
+      {
+        "text": "I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",
+        "true_label": "declined_transfer",
+        "predicted_label": "card_not_working",
+        "confidence": 0.99
+      },
+      {
+        "text": "I got my American Express in Apple Bay but top up is not working",
+        "true_label": "apple_pay_or_google_pay",
+        "predicted_label": "verify_top_up",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "status": "done"
+}
