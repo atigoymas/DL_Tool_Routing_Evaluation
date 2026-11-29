@@ -32,6 +32,7 @@ interface Message {
 
 let nextId = 1;
 const pct = (n: number) => `${Math.round(n * 100)}%`;
+const cost = (n: number) => (n > 0 && n < 0.00001 ? "<$0.00001" : `$${n.toFixed(5)}`);
 
 export default function Chat({ token, name, onSignOut }: { token: string; name: string; onSignOut: () => void }) {
   const [messages, setMessages] = useState<Message[]>([]);
@@ -151,6 +152,13 @@ export default function Chat({ token, name, onSignOut }: { token: string; name: 
             </div>
             {m.result && <RouteInfo r={m.result} />}
             {m.result && <RouteSteps steps={m.result.steps} />}
+
+            {m.result && typeof m.result.confidence === "number" &&
+              Number.isFinite(m.result.confidence) &&
+              m.result.confidence >= 0 &&
+              m.result.confidence <= 1 && (
+                <ConfidenceBar confidence={m.result.confidence} />
+              )}
           </div>
         ))}
 
@@ -231,6 +239,7 @@ function RouteInfo({ r }: { r: ChatResult }) {
       {" · answered by "}
       <strong>{r.answered_by}</strong>
       {` · ${r.latency_ms} ms`}
+      {typeof r.cost_usd === "number" && ` · ${cost(r.cost_usd)}`}
       {fellBack && (
         <span className="fallback">
           {" · fell back to LLM ("}
@@ -261,5 +270,36 @@ function RouteSteps({ steps }: { steps: RouteStep[] }) {
         ))}
       </ol>
     </details>
+  );
+}
+
+function ConfidenceBar({ confidence }: { confidence: number }) {
+  const percent = Math.round(confidence * 100);
+
+  const level =
+    confidence >= 0.8
+      ? "high"
+      : confidence >= 0.5
+        ? "medium"
+        : "low";
+
+  return (
+    <div className="confidence-indicator">
+      <div className="confidence-label">
+        <span>Router confidence</span>
+        <strong>{percent}%</strong>
+      </div>
+
+      <div className="confidence-track">
+        <div
+          className={`confidence-fill ${level}`}
+          style={{ width: `${percent}%` }}
+        />
+      </div>
+
+      <span className="fine muted">
+        Reported confidence, not guaranteed accuracy.
+      </span>
+    </div>
   );
 }

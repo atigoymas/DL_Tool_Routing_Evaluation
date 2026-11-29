@@ -88,12 +88,18 @@ def call_model(name, text, candidate_tools, tool_definitions):
     result = _model(name).predict(
         text=text, candidate_tools=candidate_tools, tool_definitions=tool_definitions
     )
-    return {
+    step = {
         "router": name,
         "intent": result["prediction"],
         "confidence": result["confidence"],
         "latency_ms": round((time.perf_counter() - start) * 1000),
     }
+    # Needed to price the step (analysis/cost/template.py): tokens for Jev and the LLM,
+    # the device Laya ran on. Left out when the model does not report them.
+    for key in ("input_tokens", "output_tokens", "device"):
+        if result.get(key) is not None:
+            step[key] = result[key]
+    return step
 
 
 def route(text, model="jev_llm", candidate_tools=None, tool_definitions=None, threshold=None):

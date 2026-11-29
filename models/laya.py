@@ -95,6 +95,11 @@ def predict(text, candidate_tools, tool_definitions):
         "confidence": None if confidence is None else float(confidence)
     }
 
+def warmup(text, candidate_tools, tool_definitions):
+    """Initialize Laya and run one untimed prediction."""
+    setup()
+    predict(text, candidate_tools, tool_definitions)
+
 ##I made the below to show example usage, run setup() if you don't own laya (it requires only 1gb of RAM)
 # if __name__ == "__main__":
 #     import json

@@ -1,0 +1,310 @@
+{
+  "activate_my_card": {
+    "label": 0,
+    "description": "Activate a card"
+  },
+  "age_limit": {
+    "label": 1,
+    "description": "Account age requirements"
+  },
+  "apple_pay_or_google_pay": {
+    "label": 2,
+    "description": "Apple/Google Pay usage"
+  },
+  "atm_support": {
+    "label": 3,
+    "description": "ATM availability support"
+  },
+  "automatic_top_up": {
+    "label": 4,
+    "description": "Automatic top-up setup"
+  },
+  "balance_not_updated_after_bank_transfer": {
+    "label": 5,
+    "description": "Balance stale after transfer"
+  },
+  "balance_not_updated_after_cheque_or_cash_deposit": {
+    "label": 6,
+    "description": "Balance stale after deposit"
+  },
+  "beneficiary_not_allowed": {
+    "label": 7,
+    "description": "Beneficiary cannot be used"
+  },
+  "cancel_transfer": {
+    "label": 8,
+    "description": "Cancel a transfer"
+  },
+  "card_about_to_expire": {
+    "label": 9,
+    "description": "Card expiring soon"
+  },
+  "card_acceptance": {
+    "label": 10,
+    "description": "Where cards accepted"
+  },
+  "card_arrival": {
+    "label": 11,
+    "description": "Ordered card status"
+  },
+  "card_delivery_estimate": {
+    "label": 12,
+    "description": "Card delivery time"
+  },
+  "card_linking": {
+    "label": 13,
+    "description": "Link card to account"
+  },
+  "card_not_working": {
+    "label": 14,
+    "description": "Card not working"
+  },
+  "card_payment_fee_charged": {
+    "label": 15,
+    "description": "Card payment fee"
+  },
+  "card_payment_not_recognised": {
+    "label": 16,
+    "description": "Unrecognised card payment"
+  },
+  "card_payment_wrong_exchange_rate": {
+    "label": 17,
+    "description": "Wrong card payment rate"
+  },
+  "card_swallowed": {
+    "label": 18,
+    "description": "ATM kept card"
+  },
+  "cash_withdrawal_charge": {
+    "label": 19,
+    "description": "ATM withdrawal fee"
+  },
+  "cash_withdrawal_not_recognised": {
+    "label": 20,
+    "description": "Unrecognised ATM withdrawal"
+  },
+  "change_pin": {
+    "label": 21,
+    "description": "Change card PIN"
+  },
+  "compromised_card": {
+    "label": 22,
+    "description": "Compromised card details"
+  },
+  "contactless_not_working": {
+    "label": 23,
+    "description": "Contactless not working"
+  },
+  "country_support": {
+    "label": 24,
+    "description": "Supported countries"
+  },
+  "declined_card_payment": {
+    "label": 25,
+    "description": "Declined card payment"
+  },
+  "declined_cash_withdrawal": {
+    "label": 26,
+    "description": "Declined ATM withdrawal"
+  },
+  "declined_transfer": {
+    "label": 27,
+    "description": "Declined transfer"
+  },
+  "direct_debit_payment_not_recognised": {
+    "label": 28,
+    "description": "Unrecognised direct debit"
+  },
+  "disposable_card_limits": {
+    "label": 29,
+    "description": "Disposable card limits"
+  },
+  "edit_personal_details": {
+    "label": 30,
+    "description": "Edit personal details"
+  },
+  "exchange_charge": {
+    "label": 31,
+    "description": "Currency exchange fee"
+  },
+  "exchange_rate": {
+    "label": 32,
+    "description": "Exchange rates info"
+  },
+  "exchange_via_app": {
+    "label": 33,
+    "description": "Exchange in app"
+  },
+  "extra_charge_on_statement": {
+    "label": 34,
+    "description": "Unexpected statement charge"
+  },
+  "failed_transfer": {
+    "label": 35,
+    "description": "Failed transfer"
+  },
+  "fiat_currency_support": {
+    "label": 36,
+    "description": "Supported currencies"
+  },
+  "get_disposable_virtual_card": {
+    "label": 37,
+    "description": "Get disposable virtual card"
+  },
+  "get_physical_card": {
+    "label": 38,
+    "description": "Get physical card"
+  },
+  "getting_spare_card": {
+    "label": 39,
+    "description": "Get additional card"
+  },
+  "getting_virtual_card": {
+    "label": 40,
+    "description": "Get virtual card"
+  },
+  "lost_or_stolen_card": {
+    "label": 41,
+    "description": "Lost or stolen card"
+  },
+  "lost_or_stolen_phone": {
+    "label": 42,
+    "description": "Lost or stolen phone"
+  },
+  "order_physical_card": {
+    "label": 43,
+    "description": "Order physical card"
+  },
+  "passcode_forgotten": {
+    "label": 44,
+    "description": "Forgotten app passcode"
+  },
+  "pending_card_payment": {
+    "label": 45,
+    "description": "Pending card payment"
+  },
+  "pending_cash_withdrawal": {
+    "label": 46,
+    "description": "Pending ATM withdrawal"
+  },
+  "pending_top_up": {
+    "label": 47,
+    "description": "Pending top-up"
+  },
+  "pending_transfer": {
+    "label": 48,
+    "description": "Pending transfer"
+  },
+  "pin_blocked": {
+    "label": 49,
+    "description": "Blocked PIN"
+  },
+  "receiving_money": {
+    "label": 50,
+    "description": "Receiving money"
+  },
+  "Refund_not_showing_up": {
+    "label": 51,
+    "description": "Missing expected refund"
+  },
+  "request_refund": {
+    "label": 52,
+    "description": "Request a refund"
+  },
+  "reverted_card_payment?": {
+    "label": 53,
+    "description": "Reverted card payment"
+  },
+  "supported_cards_and_currencies": {
+    "label": 54,
+    "description": "Supported cards, currencies"
+  },
+  "terminate_account": {
+    "label": 55,
+    "description": "Close account"
+  },
+  "top_up_by_bank_transfer_charge": {
+    "label": 56,
+    "description": "Bank transfer top-up fees"
+  },
+  "top_up_by_card_charge": {
+    "label": 57,
+    "description": "Card top-up fees"
+  },
+  "top_up_by_cash_or_cheque": {
+    "label": 58,
+    "description": "Top up cash/cheque"
+  },
+  "top_up_failed": {
+    "label": 59,
+    "description": "Failed top-up"
+  },
+  "top_up_limits": {
+    "label": 60,
+    "description": "Top-up limits"
+  },
+  "top_up_reverted": {
+    "label": 61,
+    "description": "Reversed top-up"
+  },
+  "topping_up_by_card": {
+    "label": 62,
+    "description": "Top up by card"
+  },
+  "transaction_charged_twice": {
+    "label": 63,
+    "description": "Duplicate charge"
+  },
+  "transfer_fee_charged": {
+    "label": 64,
+    "description": "Transfer fee"
+  },
+  "transfer_into_account": {
+    "label": 65,
+    "description": "Transfer into account"
+  },
+  "transfer_not_received_by_recipient": {
+    "label": 66,
+    "description": "Recipient did not receive"
+  },
+  "transfer_timing": {
+    "label": 67,
+    "description": "Transfer duration"
+  },
+  "unable_to_verify_identity": {
+    "label": 68,
+    "description": "Identity verification failing"
+  },
+  "verify_my_identity": {
+    "label": 69,
+    "description": "Verify my identity"
+  },
+  "verify_source_of_funds": {
+    "label": 70,
+    "description": "Verify source of funds"
+  },
+  "verify_top_up": {
+    "label": 71,
+    "description": "Verify a top-up"
+  },
+  "virtual_card_not_working": {
+    "label": 72,
+    "description": "Virtual card not working"
+  },
+  "visa_or_mastercard": {
+    "label": 73,
+    "description": "Visa or Mastercard"
+  },
+  "why_verify_identity": {
+    "label": 74,
+    "description": "Why verify identity"
+  },
+  "wrong_amount_of_cash_received": {
+    "label": 75,
+    "description": "Wrong cash amount"
+  },
+  "wrong_exchange_rate_for_cash_withdrawal": {
+    "label": 76,
+    "description": "Wrong ATM exchange rate"
+  }
+}
