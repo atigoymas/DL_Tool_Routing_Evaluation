@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { type ChatResult, type Router, ApiError, confirmAction, getThresholds, resetDemo, sendChat } from "@/lib/api";
+import { type ChatResult, type RouteStep, type Router, ApiError, confirmAction, getThresholds, resetDemo, sendChat } from "@/lib/api";
 
 const SUGGESTIONS = [
   "I lost my card.",
@@ -151,6 +151,7 @@ export default function Chat({ token, name, onSignOut }: { token: string; name: 
               )}
             </div>
             {m.result && <RouteInfo r={m.result} />}
+            {m.result && <RouteSteps steps={m.result.steps} />}
 
             {m.result && typeof m.result.confidence === "number" &&
               Number.isFinite(m.result.confidence) &&
@@ -251,6 +252,27 @@ function RouteInfo({ r }: { r: ChatResult }) {
     </div>
   );
 }
+
+/** "Show routing steps": every router that ran, in order (a fallback lists Jev, then the LLM). */
+function RouteSteps({ steps }: { steps: RouteStep[] }) {
+  if (!steps.length) return null;
+  return (
+    <details className="steps">
+      <summary>Show routing steps</summary>
+      <ol>
+        {steps.map((s, i) => (
+          <li key={i}>
+            <strong>{NAMES[s.router] ?? s.router}</strong>
+            {s.error ? ` failed: ${s.error}` : <> picked <code>{s.intent}</code></>}
+            {typeof s.confidence === "number" && ` · ${pct(s.confidence)}`}
+            {typeof s.latency_ms === "number" && ` · ${Math.round(s.latency_ms)} ms`}
+          </li>
+        ))}
+      </ol>
+    </details>
+  );
+}
+
 function ConfidenceBar({ confidence }: { confidence: number }) {
   const percent = Math.round(confidence * 100);
 

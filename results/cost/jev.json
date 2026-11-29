@@ -10,22 +10,22 @@
   "overall": {
     "requests": 1000,
     "latency_ms": {
-      "median": 127,
-      "p95": 167,
-      "mean": 133
+      "median": 85,
+      "p95": 108,
+      "mean": 89
     },
     "input_tokens_median": 794,
     "usd_per_request": 4.429e-05,
     "usd_per_1000": 0.04429,
-    "usd_per_1000_correct": 0.04976
+    "usd_per_1000_correct": 0.0496
   },
   "by_tools": {
     "5": {
       "requests": 200,
       "latency_ms": {
-        "median": 125,
-        "p95": 170,
-        "mean": 129
+        "median": 82,
+        "p95": 104,
+        "mean": 92
       },
       "input_tokens_median": 418,
       "usd_per_request": 1.758e-05,
@@ -35,9 +35,9 @@
     "10": {
       "requests": 200,
       "latency_ms": {
-        "median": 127,
-        "p95": 183,
-        "mean": 133
+        "median": 82,
+        "p95": 104,
+        "mean": 85
       },
       "input_tokens_median": 543,
       "usd_per_request": 2.284e-05,
@@ -47,9 +47,9 @@
     "20": {
       "requests": 200,
       "latency_ms": {
-        "median": 127,
-        "p95": 166,
-        "mean": 133
+        "median": 84,
+        "p95": 105,
+        "mean": 87
       },
       "input_tokens_median": 794,
       "usd_per_request": 3.335e-05,
@@ -59,26 +59,26 @@
     "40": {
       "requests": 200,
       "latency_ms": {
-        "median": 127,
-        "p95": 153,
-        "mean": 130
+        "median": 86,
+        "p95": 105,
+        "mean": 88
       },
       "input_tokens_median": 1293,
       "usd_per_request": 5.438e-05,
       "usd_per_1000": 0.05438,
-      "usd_per_1000_correct": 0.06474
+      "usd_per_1000_correct": 0.06436
     },
     "77": {
       "requests": 200,
       "latency_ms": {
-        "median": 133,
-        "p95": 167,
-        "mean": 138
+        "median": 90,
+        "p95": 112,
+        "mean": 94
       },
       "input_tokens_median": 2220,
       "usd_per_request": 9.329e-05,
       "usd_per_1000": 0.09329,
-      "usd_per_1000_correct": 0.11735
+      "usd_per_1000_correct": 0.11589
     }
   },
   "missing_cost": 0,

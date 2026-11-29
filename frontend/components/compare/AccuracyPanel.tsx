@@ -24,11 +24,39 @@ const ROWS: Row[] = [
       </>
     ),
   },
-  // TODO (Jev owner): add rows for
-  //   - accuracy at 5 / 10 / 20 / 40 tools (or one row "5 → 77" showing the drop)
-  //   - breaking point (first tool count where accuracy drops significantly)
-  //   - draw-to-draw spread at 77 tools (set0 vs set1)
-  //   - McNemar vs the LLM at 77 tools: Holm-corrected p and whether it is significant
+  {
+    label: "Accuracy, 5 → 77 tools",
+    hint: "change in points",
+    value: (r, m) => {
+      const bt = pick(r, m).by_tools;
+      const lo = bt?.["5"]?.accuracy, hi = bt?.["77"]?.accuracy;
+      return <>{pct(lo)} → {pct(hi)} <span className="fine muted">({typeof lo === "number" && typeof hi === "number" ? `${((hi - lo) * 100).toFixed(1)} pts` : "–"})</span></>;
+    },
+  },
+  {
+    label: "Breaking point",
+    hint: "first tool count significantly below 5 tools",
+    value: (r, m) => {
+      const b = pick(r, m).breaking_point;
+      return b === undefined ? "–" : b === null ? "none" : `${b} tools`;
+    },
+  },
+  {
+    label: "Draw spread, 77 tools",
+    hint: "set 0 vs set 1",
+    value: (r, m) => {
+      const d = pick(r, m).draw_spread?.["77"];
+      return d ? <>{pct(d.set0)} vs {pct(d.set1)} <span className="fine muted">(Δ {pct(d.difference)})</span></> : "–";
+    },
+  },
+  {
+    label: "McNemar vs LLM, 77 tools",
+    hint: "exact, Holm-corrected",
+    value: (r, m) => {
+      const v = pick(r, m).vs_llm?.["77"];
+      return v ? <>p = {v.p_holm} <span className="fine muted">({v.significant ? "significant" : "not significant"}; {v.model_only} vs {v.llm_only} only-correct)</span></> : "–";
+    },
+  },
 ];
 
 export default function AccuracyPanel({ results }: { results?: MetricResults }) {

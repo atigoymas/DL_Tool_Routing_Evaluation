@@ -3,27 +3,27 @@
   "model": "jev",
   "chosen_threshold": 0.95,
   "test": {
-    "accuracy": 0.905,
+    "accuracy": 0.9133,
     "accuracy_ci": [
-      0.8789,
-      0.926
+      0.8881,
+      0.9333
     ],
     "llm_share": 0.2767,
     "llm_calls_per_1000": 277,
-    "mean_latency_ms": 935,
+    "mean_latency_ms": 607,
     "n": 600,
     "threshold": 0.95
   },
   "curve": [
     {
-      "accuracy": 0.89,
+      "accuracy": 0.8917,
       "accuracy_ci": [
-        0.8624,
-        0.9126
+        0.8643,
+        0.9141
       ],
-      "llm_share": 0.03,
-      "llm_calls_per_1000": 30,
-      "mean_latency_ms": 227,
+      "llm_share": 0.0283,
+      "llm_calls_per_1000": 28,
+      "mean_latency_ms": 162,
       "n": 600,
       "threshold": 0.5
     },
@@ -35,57 +35,33 @@
       ],
       "llm_share": 0.045,
       "llm_calls_per_1000": 45,
-      "mean_latency_ms": 266,
+      "mean_latency_ms": 193,
       "n": 600,
       "threshold": 0.55
     },
     {
-      "accuracy": 0.8933,
+      "accuracy": 0.895,
       "accuracy_ci": [
-        0.8661,
-        0.9156
+        0.8679,
+        0.9171
       ],
-      "llm_share": 0.0633,
-      "llm_calls_per_1000": 63,
-      "mean_latency_ms": 324,
+      "llm_share": 0.06,
+      "llm_calls_per_1000": 60,
+      "mean_latency_ms": 226,
       "n": 600,
       "threshold": 0.6
     },
     {
-      "accuracy": 0.8933,
+      "accuracy": 0.8983,
       "accuracy_ci": [
-        0.8661,
-        0.9156
+        0.8716,
+        0.92
       ],
-      "llm_share": 0.0783,
-      "llm_calls_per_1000": 78,
-      "mean_latency_ms": 369,
+      "llm_share": 0.075,
+      "llm_calls_per_1000": 75,
+      "mean_latency_ms": 250,
       "n": 600,
       "threshold": 0.65
-    },
-    {
-      "accuracy": 0.8967,
-      "accuracy_ci": [
-        0.8697,
-        0.9186
-      ],
-      "llm_share": 0.11,
-      "llm_calls_per_1000": 110,
-      "mean_latency_ms": 459,
-      "n": 600,
-      "threshold": 0.7
-    },
-    {
-      "accuracy": 0.8967,
-      "accuracy_ci": [
-        0.8697,
-        0.9186
-      ],
-      "llm_share": 0.13,
-      "llm_calls_per_1000": 130,
-      "mean_latency_ms": 514,
-      "n": 600,
-      "threshold": 0.75
     },
     {
       "accuracy": 0.9017,
@@ -93,45 +69,69 @@
         0.8752,
         0.923
       ],
-      "llm_share": 0.145,
-      "llm_calls_per_1000": 145,
-      "mean_latency_ms": 565,
+      "llm_share": 0.1083,
+      "llm_calls_per_1000": 108,
+      "mean_latency_ms": 317,
+      "n": 600,
+      "threshold": 0.7
+    },
+    {
+      "accuracy": 0.9067,
+      "accuracy_ci": [
+        0.8807,
+        0.9274
+      ],
+      "llm_share": 0.1283,
+      "llm_calls_per_1000": 128,
+      "mean_latency_ms": 351,
+      "n": 600,
+      "threshold": 0.75
+    },
+    {
+      "accuracy": 0.9083,
+      "accuracy_ci": [
+        0.8826,
+        0.9289
+      ],
+      "llm_share": 0.15,
+      "llm_calls_per_1000": 150,
+      "mean_latency_ms": 383,
       "n": 600,
       "threshold": 0.8
     },
     {
-      "accuracy": 0.905,
+      "accuracy": 0.9133,
       "accuracy_ci": [
-        0.8789,
-        0.926
+        0.8881,
+        0.9333
       ],
       "llm_share": 0.1767,
       "llm_calls_per_1000": 177,
-      "mean_latency_ms": 654,
+      "mean_latency_ms": 429,
       "n": 600,
       "threshold": 0.85
     },
     {
-      "accuracy": 0.905,
+      "accuracy": 0.915,
       "accuracy_ci": [
-        0.8789,
-        0.926
+        0.89,
+        0.9348
       ],
-      "llm_share": 0.22,
-      "llm_calls_per_1000": 220,
-      "mean_latency_ms": 774,
+      "llm_share": 0.2233,
+      "llm_calls_per_1000": 223,
+      "mean_latency_ms": 515,
       "n": 600,
       "threshold": 0.9
     },
     {
-      "accuracy": 0.905,
+      "accuracy": 0.9133,
       "accuracy_ci": [
-        0.8789,
-        0.926
+        0.8881,
+        0.9333
       ],
       "llm_share": 0.2767,
       "llm_calls_per_1000": 277,
-      "mean_latency_ms": 935,
+      "mean_latency_ms": 607,
       "n": 600,
       "threshold": 0.95
     }
@@ -142,40 +142,40 @@
   "chosen_on": "val",
   "reported_on": "test",
   "alone": {
-    "accuracy": 0.885,
+    "accuracy": 0.8883,
     "accuracy_ci": [
-      0.857,
-      0.9081
+      0.8606,
+      0.9111
     ],
     "llm_share": 0.0,
     "llm_calls_per_1000": 0,
-    "mean_latency_ms": 133,
-    "p95_latency_ms": 176,
+    "mean_latency_ms": 87,
+    "p95_latency_ms": 108,
     "n": 600
   },
   "llm_alone": {
-    "accuracy": 0.905,
+    "accuracy": 0.915,
     "accuracy_ci": [
-      0.8789,
-      0.926
+      0.89,
+      0.9348
     ],
     "llm_share": 1.0,
     "llm_calls_per_1000": 1000,
-    "mean_latency_ms": 2601,
-    "p95_latency_ms": 3858,
+    "mean_latency_ms": 1553,
+    "p95_latency_ms": 3102,
     "n": 600
   },
   "by_tools": {
     "5": {
       "fallback": {
-        "accuracy": 0.9667,
+        "accuracy": 0.975,
         "accuracy_ci": [
-          0.9174,
-          0.987
+          0.9291,
+          0.9915
         ],
-        "llm_share": 0.0833,
-        "llm_calls_per_1000": 83,
-        "mean_latency_ms": 328,
+        "llm_share": 0.0667,
+        "llm_calls_per_1000": 67,
+        "mean_latency_ms": 215,
         "n": 120
       },
       "alone": {
@@ -186,20 +186,20 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 130,
-        "p95_latency_ms": 175,
+        "mean_latency_ms": 85,
+        "p95_latency_ms": 103,
         "n": 120
       },
       "llm_alone": {
-        "accuracy": 0.9583,
+        "accuracy": 0.975,
         "accuracy_ci": [
-          0.9062,
-          0.9821
+          0.9291,
+          0.9915
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2419,
-        "p95_latency_ms": 3317,
+        "mean_latency_ms": 1480,
+        "p95_latency_ms": 3011,
         "n": 120
       }
     },
@@ -210,9 +210,9 @@
           0.9174,
           0.987
         ],
-        "llm_share": 0.2,
-        "llm_calls_per_1000": 200,
-        "mean_latency_ms": 729,
+        "llm_share": 0.1833,
+        "llm_calls_per_1000": 183,
+        "mean_latency_ms": 409,
         "n": 120
       },
       "alone": {
@@ -223,8 +223,8 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 133,
-        "p95_latency_ms": 195,
+        "mean_latency_ms": 84,
+        "p95_latency_ms": 104,
         "n": 120
       },
       "llm_alone": {
@@ -235,21 +235,21 @@
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2579,
-        "p95_latency_ms": 4128,
+        "mean_latency_ms": 1525,
+        "p95_latency_ms": 3053,
         "n": 120
       }
     },
     "20": {
       "fallback": {
-        "accuracy": 0.925,
+        "accuracy": 0.9333,
         "accuracy_ci": [
-          0.8636,
-          0.96
+          0.8739,
+          0.9658
         ],
-        "llm_share": 0.2583,
-        "llm_calls_per_1000": 258,
-        "mean_latency_ms": 941,
+        "llm_share": 0.275,
+        "llm_calls_per_1000": 275,
+        "mean_latency_ms": 662,
         "n": 120
       },
       "alone": {
@@ -260,33 +260,33 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 135,
-        "p95_latency_ms": 168,
+        "mean_latency_ms": 87,
+        "p95_latency_ms": 106,
         "n": 120
       },
       "llm_alone": {
-        "accuracy": 0.925,
+        "accuracy": 0.9417,
         "accuracy_ci": [
-          0.8636,
-          0.96
+          0.8845,
+          0.9715
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2754,
-        "p95_latency_ms": 4254,
+        "mean_latency_ms": 1598,
+        "p95_latency_ms": 3234,
         "n": 120
       }
     },
     "40": {
       "fallback": {
-        "accuracy": 0.8583,
+        "accuracy": 0.8667,
         "accuracy_ci": [
-          0.7848,
-          0.9096
+          0.7944,
+          0.9162
         ],
-        "llm_share": 0.4083,
-        "llm_calls_per_1000": 408,
-        "mean_latency_ms": 1322,
+        "llm_share": 0.425,
+        "llm_calls_per_1000": 425,
+        "mean_latency_ms": 895,
         "n": 120
       },
       "alone": {
@@ -297,57 +297,57 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 131,
-        "p95_latency_ms": 157,
+        "mean_latency_ms": 88,
+        "p95_latency_ms": 110,
         "n": 120
       },
       "llm_alone": {
-        "accuracy": 0.8583,
+        "accuracy": 0.8667,
         "accuracy_ci": [
-          0.7848,
-          0.9096
+          0.7944,
+          0.9162
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2648,
-        "p95_latency_ms": 3878,
+        "mean_latency_ms": 1558,
+        "p95_latency_ms": 3102,
         "n": 120
       }
     },
     "77": {
       "fallback": {
-        "accuracy": 0.8083,
+        "accuracy": 0.825,
         "accuracy_ci": [
-          0.7288,
-          0.8688
+          0.7472,
+          0.8826
         ],
         "llm_share": 0.4333,
         "llm_calls_per_1000": 433,
-        "mean_latency_ms": 1354,
+        "mean_latency_ms": 854,
         "n": 120
       },
       "alone": {
-        "accuracy": 0.7667,
+        "accuracy": 0.7833,
         "accuracy_ci": [
-          0.6834,
-          0.8333
+          0.7015,
+          0.8476
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 138,
-        "p95_latency_ms": 172,
+        "mean_latency_ms": 92,
+        "p95_latency_ms": 111,
         "n": 120
       },
       "llm_alone": {
-        "accuracy": 0.8167,
+        "accuracy": 0.825,
         "accuracy_ci": [
-          0.738,
-          0.8757
+          0.7472,
+          0.8826
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2606,
-        "p95_latency_ms": 3696,
+        "mean_latency_ms": 1602,
+        "p95_latency_ms": 2935,
         "n": 120
       }
     }

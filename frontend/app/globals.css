@@ -113,6 +113,9 @@ header button, header select { padding: 6px 10px; font-size: 13.5px; }
 
 .meta { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
 .meta code { font-family: ui-monospace, Consolas, monospace; }
+.steps { font-size: 12.5px; color: var(--muted); }
+.steps summary { cursor: pointer; }
+.steps ol { margin: 4px 0 0; padding-left: 18px; }
 .fallback { font-style: italic; text-decoration: underline; text-underline-offset: 2px; }
 
 .typing { display: flex; gap: 4px; align-items: center; height: 40px; }
