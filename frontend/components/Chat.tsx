@@ -150,6 +150,13 @@ export default function Chat({ token, name, onSignOut }: { token: string; name: 
               )}
             </div>
             {m.result && <RouteInfo r={m.result} />}
+
+            {m.result && typeof m.result.confidence === "number" &&
+              Number.isFinite(m.result.confidence) &&
+              m.result.confidence >= 0 &&
+              m.result.confidence <= 1 && (
+                <ConfidenceBar confidence={m.result.confidence} />
+              )}
           </div>
         ))}
 
@@ -239,6 +246,36 @@ function RouteInfo({ r }: { r: ChatResult }) {
           {")"}
         </span>
       )}
+    </div>
+  );
+}
+function ConfidenceBar({ confidence }: { confidence: number }) {
+  const percent = Math.round(confidence * 100);
+
+  const level =
+    confidence >= 0.8
+      ? "high"
+      : confidence >= 0.5
+        ? "medium"
+        : "low";
+
+  return (
+    <div className="confidence-indicator">
+      <div className="confidence-label">
+        <span>Router confidence</span>
+        <strong>{percent}%</strong>
+      </div>
+
+      <div className="confidence-track">
+        <div
+          className={`confidence-fill ${level}`}
+          style={{ width: `${percent}%` }}
+        />
+      </div>
+
+      <span className="fine muted">
+        Reported confidence, not guaranteed accuracy.
+      </span>
     </div>
   );
 }

@@ -62,6 +62,15 @@ def run(model_name, limit=None, cases_path="data/test_cases.json"):
     todo = [c for c in test_cases if c["case_id"] not in done]
     print(f"{model_name}: {len(done)} cases already done, {len(todo)} to run")
 
+    if model_name == "laya" and todo:
+        print("Warming up Laya...")
+        model.warmup(
+            text=todo[0]["text"],
+            candidate_tools=todo[0]["candidate_tools"],
+            tool_definitions=tools,
+        )
+        print("Warm-up complete.")
+
     for i, case in enumerate(todo, 1):
         start = time.perf_counter()
         error = None

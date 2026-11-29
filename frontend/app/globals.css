@@ -190,6 +190,51 @@ header button, header select { padding: 6px 10px; font-size: 13.5px; }
 .cmp-status td.missing, .cmp-status td.todo { color: var(--muted); font-size: 12px; }
 .cmp-status td.done { font-weight: 600; }
 .cmp-sub { display: block; }
+/* Confidence Indicator */
+.confidence-indicator {
+  width: 100%;
+  max-width: 320px;
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.confidence-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12.5px;
+}
+
+.confidence-track {
+  width: 100%;
+  height: 7px;
+  background: var(--hover);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.confidence-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.confidence-fill.high {
+  background: var(--right);
+}
+
+.confidence-fill.medium {
+  background: #d9a326;
+}
+
+.confidence-fill.low {
+  background: var(--wrong);
+}
 
 /* Threshold slider (chat header, fallback modes) */
 .threshold { display: inline-flex; align-items: center; gap: 6px; }

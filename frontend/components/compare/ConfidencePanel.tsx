@@ -10,14 +10,55 @@
 import { type MetricResults, type Row, Panel, fixed } from "./common";
 
 const ROWS: Row[] = [
-  // Starter row: calibration error before any recalibration.
-  { label: "ECE (raw)", hint: "lower is better", value: (r) => fixed(r.before?.ece) },
-  // TODO (Laya owner): add rows for
-  //   - what the confidence means (r.meaning), so the audience knows what is being compared
-  //   - AUROC (does confidence separate right from wrong?)
-  //   - errors made at confidence ≥ 0.8, out of all errors
-  //   - ECE after temperature scaling and after isotonic (fit on val, reported on test)
-  // Optional: draw a small reliability diagram from r.before.reliability below the table (pass it as children).
+  {
+    label: "Confidence meaning",
+    value: (r) => r.meaning ?? "N/A",
+  },
+  {
+    label: "ECE (raw)",
+    hint: "lower is better",
+    value: (r) => fixed(r.before?.ece),
+  },
+  {
+    label: "AUROC (raw)",
+    hint: "higher is better",
+    value: (r) => fixed(r.before?.auroc),
+  },
+  {
+    label: "High-confidence errors",
+    hint: "confidence ≥ 0.8",
+    value: (r) =>
+      r.before?.high_conf_errors != null &&
+      r.before?.n_wrong != null
+        ? `${r.before.high_conf_errors} / ${r.before.n_wrong}`
+        : "N/A",
+  },
+  {
+    label: "ECE (Temperature Scaling)",
+    hint: "lower is better",
+    value: (r) => fixed(r.temperature?.ece),
+  },
+  {
+    label: "ECE (Isotonic)",
+    hint: "lower is better",
+    value: (r) => fixed(r.isotonic?.ece),
+  },
+  {
+    label: "AUROC (Temperature Scaling)",
+    value: (r) => fixed(r.temperature?.auroc),
+  },
+  {
+    label: "AUROC (Isotonic)",
+    value: (r) => fixed(r.isotonic?.auroc),
+  },
+  {
+    label: "High-confidence errors (Temperature)",
+    value: (r) => fixed(r.temperature?.high_conf_errors, 0),
+  },
+  {
+    label: "High-confidence errors (Isotonic)",
+    value: (r) => fixed(r.isotonic?.high_conf_errors, 0),
+  },
 ];
 
 export default function ConfidencePanel({ results }: { results?: MetricResults }) {
@@ -28,7 +69,29 @@ export default function ConfidencePanel({ results }: { results?: MetricResults }
       owner="Laya owner"
       question="Can we trust each model's confidence enough to decide when to fall back?"
       results={results}
-      rows={ROWS}
+      rows={ROWS.map((row) => ({
+        ...row,
+        value: (r, model) => {
+          if (model !== "fallback" || !r.modes) {
+            return row.value(r, model);
+          }
+
+          return (
+            <>
+              {["jev_llm", "laya_llm"].map((mode) => (
+                <div key={mode} className="cmp-sub">
+                  <strong>
+                    {mode === "jev_llm" ? "Jev → LLM" : "Laya → LLM"}:
+                  </strong>{" "}
+                  {r.modes[mode]?.status === "done"
+                    ? row.value(r.modes[mode], model)
+                    : "Pending"}
+                </div>
+              ))}
+            </>
+          );
+        },
+      }))}
     />
   );
 }
