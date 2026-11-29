@@ -1,0 +1,310 @@
+{
+  "activate_my_card": {
+    "label": 0,
+    "description": "Helps the customer activate a card they have just received, whether it is new or a replacement. Covers how to switch the card on before its first use."
+  },
+  "age_limit": {
+    "label": 1,
+    "description": "Answers questions about the minimum age needed to open an account or use its features. Covers whether younger customers or children are allowed to hold an account."
+  },
+  "apple_pay_or_google_pay": {
+    "label": 2,
+    "description": "Helps the customer add their card to Apple Pay or Google Pay and pay with their phone. Covers setup questions and whether mobile wallets are supported."
+  },
+  "atm_support": {
+    "label": 3,
+    "description": "Answers general questions about ATMs: where they can be used, whether they are compatible with the card, and which ATM services are supported. Not for problems with a specific withdrawal."
+  },
+  "automatic_top_up": {
+    "label": 4,
+    "description": "Helps the customer set up, change or turn off automatic top-ups that add money to the account on a schedule or when the balance is low. Also explains how automatic top-ups work."
+  },
+  "balance_not_updated_after_bank_transfer": {
+    "label": 5,
+    "description": "Helps when money sent by bank transfer into the account has not yet shown up in the balance. Covers checking why the balance has not changed after the transfer."
+  },
+  "balance_not_updated_after_cheque_or_cash_deposit": {
+    "label": 6,
+    "description": "Helps when a cheque or cash deposit has been made but the balance has not increased. Covers waiting times and what to check for deposits."
+  },
+  "beneficiary_not_allowed": {
+    "label": 7,
+    "description": "Helps when the customer cannot add, select or use a beneficiary to send a transfer. Covers beneficiary rejections and restrictions on who can be paid."
+  },
+  "cancel_transfer": {
+    "label": 8,
+    "description": "Helps the customer cancel or stop a transfer they have already made or scheduled. Covers whether a transfer can still be stopped and how."
+  },
+  "card_about_to_expire": {
+    "label": 9,
+    "description": "Answers questions about a card that is close to its expiry date. Covers whether a replacement is sent automatically and what the customer needs to do."
+  },
+  "card_acceptance": {
+    "label": 10,
+    "description": "Answers questions about where and under what conditions the card is accepted, such as in which shops, countries or online. Not for a card that stops working at a particular terminal."
+  },
+  "card_arrival": {
+    "label": 11,
+    "description": "Helps the customer find out where an ordered card is and whether it has arrived. Covers cards that are late, missing or not yet received."
+  },
+  "card_delivery_estimate": {
+    "label": 12,
+    "description": "Answers questions about how long it will take for a card to be delivered after ordering. Covers expected delivery times rather than the status of a specific late card."
+  },
+  "card_linking": {
+    "label": 13,
+    "description": "Helps the customer link or connect a card to their account, such as a card they already own or have just received. Covers why a card does not appear in the account."
+  },
+  "card_not_working": {
+    "label": 14,
+    "description": "Helps when the customer's card does not work during normal everyday use. Covers cards that fail at shops, online or at terminals without a clear reason."
+  },
+  "card_payment_fee_charged": {
+    "label": 15,
+    "description": "Helps with an unexpected fee that was added to a card payment. Covers why a payment cost more than the amount of the purchase."
+  },
+  "card_payment_not_recognised": {
+    "label": 16,
+    "description": "Helps when the customer sees a card payment or transaction on their account that they do not recognise. Covers possible fraud and unfamiliar merchants."
+  },
+  "card_payment_wrong_exchange_rate": {
+    "label": 17,
+    "description": "Helps when a card payment in a foreign currency seems to have used an incorrect exchange rate. Covers disputes about the rate applied to a purchase."
+  },
+  "card_swallowed": {
+    "label": 18,
+    "description": "Helps when an ATM has kept or swallowed the customer's card. Covers how to get the card back or replace it."
+  },
+  "cash_withdrawal_charge": {
+    "label": 19,
+    "description": "Helps with an unexpected fee that was charged for withdrawing cash at an ATM. Covers why a withdrawal cost more than the amount received."
+  },
+  "cash_withdrawal_not_recognised": {
+    "label": 20,
+    "description": "Helps when the customer sees an ATM cash withdrawal on their account that they did not make. Covers possible fraud on cash withdrawals."
+  },
+  "change_pin": {
+    "label": 21,
+    "description": "Helps the customer change the PIN of their card. Covers how to choose a new PIN and where it can be changed."
+  },
+  "compromised_card": {
+    "label": 22,
+    "description": "Helps when the customer thinks their card details have been stolen, leaked or used by someone else. Covers blocking the card and protecting the account."
+  },
+  "contactless_not_working": {
+    "label": 23,
+    "description": "Helps when contactless payments with the card do not work. Covers taps that are refused or terminals that do not respond to the card."
+  },
+  "country_support": {
+    "label": 24,
+    "description": "Answers questions about which countries accounts or cards are available in or can be used in. Covers whether the service works in the customer's country."
+  },
+  "declined_card_payment": {
+    "label": 25,
+    "description": "Helps when a card payment in a shop or online was declined. Covers the reasons a purchase might be refused."
+  },
+  "declined_cash_withdrawal": {
+    "label": 26,
+    "description": "Helps when an ATM refused a cash withdrawal. Covers the reasons a withdrawal might be declined."
+  },
+  "declined_transfer": {
+    "label": 27,
+    "description": "Helps when a transfer was declined by the system or bank. Covers the reasons a money transfer was refused."
+  },
+  "direct_debit_payment_not_recognised": {
+    "label": 28,
+    "description": "Helps when the customer sees a direct debit payment on their account that they do not recognise. Covers unexpected recurring payments taken from the account."
+  },
+  "disposable_card_limits": {
+    "label": 29,
+    "description": "Answers questions about the limits that apply to disposable virtual cards, such as spending or usage limits. Not about how to get one."
+  },
+  "edit_personal_details": {
+    "label": 30,
+    "description": "Helps the customer change personal details held on the account, such as name, address or phone number. Covers how to update and correct this information."
+  },
+  "exchange_charge": {
+    "label": 31,
+    "description": "Helps with a fee that was charged for exchanging one currency into another. Covers why a currency exchange cost extra."
+  },
+  "exchange_rate": {
+    "label": 32,
+    "description": "Answers questions about the exchange rates used when converting currencies. Covers how the rate is set and what rate applies."
+  },
+  "exchange_via_app": {
+    "label": 33,
+    "description": "Answers questions about exchanging currencies inside the app. Covers how to make an exchange and which exchanges the app supports."
+  },
+  "extra_charge_on_statement": {
+    "label": 34,
+    "description": "Helps when the customer finds an unexpected extra charge on their account statement. Covers charges the customer cannot explain."
+  },
+  "failed_transfer": {
+    "label": 35,
+    "description": "Helps when a transfer did not go through and has failed. Covers why the money transfer did not complete."
+  },
+  "fiat_currency_support": {
+    "label": 36,
+    "description": "Answers questions about which national currencies can be held, exchanged or used. Covers whether a particular currency is supported."
+  },
+  "get_disposable_virtual_card": {
+    "label": 37,
+    "description": "Helps the customer get a disposable virtual card, meant for a single use or short-term use. Covers how to create one."
+  },
+  "get_physical_card": {
+    "label": 38,
+    "description": "Helps the customer get a physical plastic card. Covers how to obtain a card they can hold and use in person."
+  },
+  "getting_spare_card": {
+    "label": 39,
+    "description": "Helps the customer get an additional card for the same account, such as a spare or backup card. Covers asking for a second card."
+  },
+  "getting_virtual_card": {
+    "label": 40,
+    "description": "Helps the customer get a regular virtual card for online use. Covers how to create and use a virtual card."
+  },
+  "lost_or_stolen_card": {
+    "label": 41,
+    "description": "Helps when the customer's card has been lost or stolen. Covers blocking the card and ordering a replacement."
+  },
+  "lost_or_stolen_phone": {
+    "label": 42,
+    "description": "Helps when the phone used to access the account has been lost or stolen. Covers securing the account and logging in from a new phone."
+  },
+  "order_physical_card": {
+    "label": 43,
+    "description": "Helps the customer order a physical card to be sent to them. Covers placing the order and choosing the delivery."
+  },
+  "passcode_forgotten": {
+    "label": 44,
+    "description": "Helps when the customer has forgotten the passcode they use to open the app. Covers resetting or recovering access to the app."
+  },
+  "pending_card_payment": {
+    "label": 45,
+    "description": "Answers questions about a card payment that is still pending and has not been completed. Covers how long it stays pending."
+  },
+  "pending_cash_withdrawal": {
+    "label": 46,
+    "description": "Answers questions about an ATM cash withdrawal that still shows as pending. Covers when it will be completed."
+  },
+  "pending_top_up": {
+    "label": 47,
+    "description": "Answers questions about a top-up that is still pending and has not reached the balance. Covers how long a top-up stays pending."
+  },
+  "pending_transfer": {
+    "label": 48,
+    "description": "Answers questions about a transfer that is still pending and has not been completed. Covers how long a transfer stays pending."
+  },
+  "pin_blocked": {
+    "label": 49,
+    "description": "Helps when the card PIN has been blocked, usually after too many wrong attempts. Covers how to unblock the PIN."
+  },
+  "receiving_money": {
+    "label": 50,
+    "description": "Answers questions about receiving money into the account. Covers how others can send money and what is needed to receive it."
+  },
+  "Refund_not_showing_up": {
+    "label": 51,
+    "description": "Helps when a refund the customer was expecting has not appeared in the account. Covers how long refunds take and what to check."
+  },
+  "request_refund": {
+    "label": 52,
+    "description": "Helps the customer ask for a refund for a payment they made. Covers how to start a refund request."
+  },
+  "reverted_card_payment?": {
+    "label": 53,
+    "description": "Answers questions about a card payment that has been reverted or cancelled after it was made. Covers why the payment was reversed."
+  },
+  "supported_cards_and_currencies": {
+    "label": 54,
+    "description": "Answers questions about which types of card and which currencies can be used together. Covers what the account supports overall."
+  },
+  "terminate_account": {
+    "label": 55,
+    "description": "Helps the customer close or delete their account. Covers how to end the account and what happens afterwards."
+  },
+  "top_up_by_bank_transfer_charge": {
+    "label": 56,
+    "description": "Answers questions about fees when topping up the account by bank transfer. Covers whether adding money this way costs anything."
+  },
+  "top_up_by_card_charge": {
+    "label": 57,
+    "description": "Answers questions about fees when topping up the account with a card. Covers whether adding money by card costs anything."
+  },
+  "top_up_by_cash_or_cheque": {
+    "label": 58,
+    "description": "Helps the customer top up the account using cash or a cheque. Covers how and where to add money this way."
+  },
+  "top_up_failed": {
+    "label": 59,
+    "description": "Helps when a top-up did not succeed and the money was not added. Covers why a top-up failed."
+  },
+  "top_up_limits": {
+    "label": 60,
+    "description": "Answers questions about the minimum and maximum amounts that can be topped up. Covers limits on adding money to the account."
+  },
+  "top_up_reverted": {
+    "label": 61,
+    "description": "Helps when a top-up was reversed after it had been made and the money was taken back. Covers why a top-up was reverted."
+  },
+  "topping_up_by_card": {
+    "label": 62,
+    "description": "Helps the customer add money to the account using a card. Covers how to top up with a debit or credit card."
+  },
+  "transaction_charged_twice": {
+    "label": 63,
+    "description": "Helps when the same transaction appears to have been charged two times. Covers duplicate payments on the account."
+  },
+  "transfer_fee_charged": {
+    "label": 64,
+    "description": "Helps with a fee that was charged for sending a transfer. Covers why a transfer cost extra."
+  },
+  "transfer_into_account": {
+    "label": 65,
+    "description": "Helps the customer move money into their own account by transfer. Covers how to send money into the account from elsewhere."
+  },
+  "transfer_not_received_by_recipient": {
+    "label": 66,
+    "description": "Helps when a transfer was sent but the person receiving it has not got the money. Covers tracing a transfer that never arrived at the recipient."
+  },
+  "transfer_timing": {
+    "label": 67,
+    "description": "Answers questions about how long transfers take to arrive. Covers expected transfer times rather than a specific delayed payment."
+  },
+  "unable_to_verify_identity": {
+    "label": 68,
+    "description": "Helps when the customer tries to verify their identity but cannot complete it. Covers failed or rejected identity checks."
+  },
+  "verify_my_identity": {
+    "label": 69,
+    "description": "Helps the customer verify their identity. Covers how to start and complete the identity check."
+  },
+  "verify_source_of_funds": {
+    "label": 70,
+    "description": "Helps the customer prove where the money in their account comes from. Covers providing evidence of the source of funds."
+  },
+  "verify_top_up": {
+    "label": 71,
+    "description": "Helps the customer verify a top-up or the card used to make it. Covers confirming a top-up before the money is added."
+  },
+  "virtual_card_not_working": {
+    "label": 72,
+    "description": "Helps when a virtual card does not work for payments. Covers virtual cards that are refused online."
+  },
+  "visa_or_mastercard": {
+    "label": 73,
+    "description": "Answers questions about whether the card is a Visa or a Mastercard. Covers which card network the customer can get."
+  },
+  "why_verify_identity": {
+    "label": 74,
+    "description": "Explains why identity verification is required. Covers the reasons the customer is asked to prove who they are."
+  },
+  "wrong_amount_of_cash_received": {
+    "label": 75,
+    "description": "Helps when an ATM gave out a different amount of cash than the customer asked for. Covers withdrawals where the cash received is too little or too much."
+  },
+  "wrong_exchange_rate_for_cash_withdrawal": {
+    "label": 76,
+    "description": "Helps when a cash withdrawal abroad seems to have used an incorrect exchange rate. Covers disputes about the rate applied to an ATM withdrawal."
+  }
+}

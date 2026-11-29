@@ -1,0 +1,308 @@
+{
+  "metric": "failures",
+  "model": "llm",
+  "categories": {
+    "Failed call": {
+      "count": 1,
+      "share": 0.0084,
+      "mean_confidence": null
+    },
+    "Order-sensitive": {
+      "count": 17,
+      "share": 0.1429,
+      "mean_confidence": null
+    },
+    "Similar-intent confusion": {
+      "count": 88,
+      "share": 0.7395,
+      "mean_confidence": null
+    },
+    "Hard for all models": {
+      "count": 6,
+      "share": 0.0504,
+      "mean_confidence": null
+    },
+    "Other": {
+      "count": 7,
+      "share": 0.0588,
+      "mean_confidence": null
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "get_physical_card",
+      "predicted": "change_pin",
+      "count": 12,
+      "similarity": 0.3929
+    },
+    {
+      "true": "top_up_by_bank_transfer_charge",
+      "predicted": "transfer_fee_charged",
+      "count": 9,
+      "similarity": 0.25
+    },
+    {
+      "true": "contactless_not_working",
+      "predicted": "apple_pay_or_google_pay",
+      "count": 9,
+      "similarity": 0.25
+    },
+    {
+      "true": "declined_transfer",
+      "predicted": "declined_card_payment",
+      "count": 7,
+      "similarity": 0.25
+    },
+    {
+      "true": "card_not_working",
+      "predicted": "declined_card_payment",
+      "count": 6,
+      "similarity": 0.6429
+    },
+    {
+      "true": "topping_up_by_card",
+      "predicted": "top_up_reverted",
+      "count": 6,
+      "similarity": 0.25
+    },
+    {
+      "true": "card_payment_fee_charged",
+      "predicted": "card_payment_not_recognised",
+      "count": 6,
+      "similarity": 0.325
+    },
+    {
+      "true": "wrong_exchange_rate_for_cash_withdrawal",
+      "predicted": "card_payment_wrong_exchange_rate",
+      "count": 4,
+      "similarity": 0.7955
+    }
+  ],
+  "similar_vs_random": {
+    "5": {
+      "random": {
+        "accuracy": 0.98,
+        "accuracy_ci": [
+          0.93,
+          0.9945
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.89,
+        "accuracy_ci": [
+          0.8137,
+          0.9375
+        ],
+        "n": 100
+      }
+    },
+    "10": {
+      "random": {
+        "accuracy": 0.98,
+        "accuracy_ci": [
+          0.93,
+          0.9945
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.89,
+        "accuracy_ci": [
+          0.8137,
+          0.9375
+        ],
+        "n": 100
+      }
+    },
+    "20": {
+      "random": {
+        "accuracy": 0.93,
+        "accuracy_ci": [
+          0.8625,
+          0.9657
+        ],
+        "n": 100
+      },
+      "similar": {
+        "accuracy": 0.88,
+        "accuracy_ci": [
+          0.8019,
+          0.93
+        ],
+        "n": 100
+      }
+    }
+  },
+  "order": {
+    "pairs": 500,
+    "flip_rate": 0.048,
+    "flip_ci": [
+      0.0325,
+      0.0704
+    ]
+  },
+  "wording": {
+    "short": {
+      "5": {
+        "accuracy": 0.975,
+        "accuracy_ci": [
+          0.9428,
+          0.9893
+        ],
+        "n": 200,
+        "p_vs_original": 1.0
+      },
+      "10": {
+        "accuracy": 0.96,
+        "accuracy_ci": [
+          0.9231,
+          0.9796
+        ],
+        "n": 200,
+        "p_vs_original": 0.625
+      },
+      "20": {
+        "accuracy": 0.92,
+        "accuracy_ci": [
+          0.874,
+          0.9502
+        ],
+        "n": 200,
+        "p_vs_original": 0.125
+      },
+      "40": {
+        "accuracy": 0.88,
+        "accuracy_ci": [
+          0.8277,
+          0.918
+        ],
+        "n": 200,
+        "p_vs_original": 1.0
+      },
+      "77": {
+        "accuracy": 0.825,
+        "accuracy_ci": [
+          0.7664,
+          0.8714
+        ],
+        "n": 200,
+        "p_vs_original": 0.4531
+      }
+    },
+    "detailed": {
+      "5": {
+        "accuracy": 0.95,
+        "accuracy_ci": [
+          0.9104,
+          0.9726
+        ],
+        "n": 200,
+        "p_vs_original": 0.0625
+      },
+      "10": {
+        "accuracy": 0.98,
+        "accuracy_ci": [
+          0.9497,
+          0.9922
+        ],
+        "n": 200,
+        "p_vs_original": 0.5
+      },
+      "20": {
+        "accuracy": 0.94,
+        "accuracy_ci": [
+          0.8981,
+          0.9653
+        ],
+        "n": 200,
+        "p_vs_original": 1.0
+      },
+      "40": {
+        "accuracy": 0.86,
+        "accuracy_ci": [
+          0.8051,
+          0.9013
+        ],
+        "n": 200,
+        "p_vs_original": 0.1797
+      },
+      "77": {
+        "accuracy": 0.82,
+        "accuracy_ci": [
+          0.7609,
+          0.8671
+        ],
+        "n": 200,
+        "p_vs_original": 0.424
+      }
+    }
+  },
+  "examples": {
+    "Failed call": [
+      {
+        "text": "How do I use contactless payments?",
+        "true_label": "contactless_not_working",
+        "predicted_label": null,
+        "confidence": null
+      }
+    ],
+    "Order-sensitive": [
+      {
+        "text": "There's a debit on my account that I didn't do.",
+        "true_label": "direct_debit_payment_not_recognised",
+        "predicted_label": "card_payment_not_recognised",
+        "confidence": null
+      },
+      {
+        "text": "Help me find my card pin!",
+        "true_label": "get_physical_card",
+        "predicted_label": "pin_blocked",
+        "confidence": null
+      }
+    ],
+    "Similar-intent confusion": [
+      {
+        "text": "There's a debit on my account that I didn't do.",
+        "true_label": "direct_debit_payment_not_recognised",
+        "predicted_label": "cash_withdrawal_not_recognised",
+        "confidence": null
+      },
+      {
+        "text": "Help me find my card pin!",
+        "true_label": "get_physical_card",
+        "predicted_label": "card_not_working",
+        "confidence": null
+      }
+    ],
+    "Hard for all models": [
+      {
+        "text": "I have friends that would like to top-up my account is that possible?",
+        "true_label": "topping_up_by_card",
+        "predicted_label": "receiving_money",
+        "confidence": null
+      },
+      {
+        "text": "I got my American Express in Apple Bay but top up is not working",
+        "true_label": "apple_pay_or_google_pay",
+        "predicted_label": "topping_up_by_card",
+        "confidence": null
+      }
+    ],
+    "Other": [
+      {
+        "text": "What methods can I use to add money to my account?",
+        "true_label": "transfer_into_account",
+        "predicted_label": "topping_up_by_card",
+        "confidence": null
+      },
+      {
+        "text": "I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",
+        "true_label": "declined_transfer",
+        "predicted_label": "card_not_working",
+        "confidence": null
+      }
+    ]
+  },
+  "status": "done"
+}

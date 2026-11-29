@@ -6,3 +6,4 @@ frontend/.next/
 frontend/next-env.d.ts
 *.tsbuildinfo
 report/
+.env
