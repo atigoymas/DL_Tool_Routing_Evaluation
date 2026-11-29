@@ -29,7 +29,7 @@
         "n": 1000,
         "n_correct": 664,
         "n_wrong": 336,
-        "median_latency_ms": 27,
+        "median_latency_ms": 30,
         "conf_correct": 0.9064,
         "conf_correct_ci": [
           0.8937,
@@ -147,7 +147,7 @@
           "n": 200,
           "n_correct": 181,
           "n_wrong": 19,
-          "median_latency_ms": 26,
+          "median_latency_ms": 29,
           "conf_correct": 0.8304,
           "conf_correct_ci": [
             0.803,
@@ -169,7 +169,7 @@
           "n": 200,
           "n_correct": 164,
           "n_wrong": 36,
-          "median_latency_ms": 26,
+          "median_latency_ms": 29,
           "conf_correct": 0.8879,
           "conf_correct_ci": [
             0.859,
@@ -191,7 +191,7 @@
           "n": 200,
           "n_correct": 143,
           "n_wrong": 57,
-          "median_latency_ms": 26,
+          "median_latency_ms": 29,
           "conf_correct": 0.9611,
           "conf_correct_ci": [
             0.9422,
@@ -213,7 +213,7 @@
           "n": 200,
           "n_correct": 104,
           "n_wrong": 96,
-          "median_latency_ms": 27,
+          "median_latency_ms": 30,
           "conf_correct": 0.9585,
           "conf_correct_ci": [
             0.9324,
@@ -235,7 +235,7 @@
           "n": 200,
           "n_correct": 72,
           "n_wrong": 128,
-          "median_latency_ms": 35,
+          "median_latency_ms": 40,
           "conf_correct": 0.9557,
           "conf_correct_ci": [
             0.9282,
@@ -777,7 +777,7 @@
         ],
         "llm_share": 0.4317,
         "llm_calls_per_1000": 432,
-        "mean_latency_ms": 751,
+        "mean_latency_ms": 754,
         "n": 600
       },
       "curve": [
@@ -790,7 +790,7 @@
           ],
           "llm_share": 0.0,
           "llm_calls_per_1000": 0,
-          "mean_latency_ms": 29,
+          "mean_latency_ms": 32,
           "n": 600
         },
         {
@@ -802,7 +802,7 @@
           ],
           "llm_share": 0.1167,
           "llm_calls_per_1000": 117,
-          "mean_latency_ms": 222,
+          "mean_latency_ms": 226,
           "n": 600
         },
         {
@@ -814,7 +814,7 @@
           ],
           "llm_share": 0.1533,
           "llm_calls_per_1000": 153,
-          "mean_latency_ms": 277,
+          "mean_latency_ms": 280,
           "n": 600
         },
         {
@@ -826,7 +826,7 @@
           ],
           "llm_share": 0.1783,
           "llm_calls_per_1000": 178,
-          "mean_latency_ms": 312,
+          "mean_latency_ms": 316,
           "n": 600
         },
         {
@@ -838,7 +838,7 @@
           ],
           "llm_share": 0.2067,
           "llm_calls_per_1000": 207,
-          "mean_latency_ms": 359,
+          "mean_latency_ms": 362,
           "n": 600
         },
         {
@@ -850,7 +850,7 @@
           ],
           "llm_share": 0.2317,
           "llm_calls_per_1000": 232,
-          "mean_latency_ms": 402,
+          "mean_latency_ms": 405,
           "n": 600
         },
         {
@@ -862,7 +862,7 @@
           ],
           "llm_share": 0.25,
           "llm_calls_per_1000": 250,
-          "mean_latency_ms": 438,
+          "mean_latency_ms": 442,
           "n": 600
         },
         {
@@ -874,7 +874,7 @@
           ],
           "llm_share": 0.2783,
           "llm_calls_per_1000": 278,
-          "mean_latency_ms": 493,
+          "mean_latency_ms": 496,
           "n": 600
         },
         {
@@ -886,7 +886,7 @@
           ],
           "llm_share": 0.3167,
           "llm_calls_per_1000": 317,
-          "mean_latency_ms": 551,
+          "mean_latency_ms": 554,
           "n": 600
         },
         {
@@ -898,7 +898,7 @@
           ],
           "llm_share": 0.3583,
           "llm_calls_per_1000": 358,
-          "mean_latency_ms": 630,
+          "mean_latency_ms": 633,
           "n": 600
         },
         {
@@ -910,7 +910,7 @@
           ],
           "llm_share": 0.4317,
           "llm_calls_per_1000": 432,
-          "mean_latency_ms": 751,
+          "mean_latency_ms": 754,
           "n": 600
         },
         {
@@ -922,7 +922,7 @@
           ],
           "llm_share": 1.0,
           "llm_calls_per_1000": 1000,
-          "mean_latency_ms": 1581,
+          "mean_latency_ms": 1584,
           "n": 600
         }
       ]
@@ -935,7 +935,7 @@
         0.6178,
         0.6936
       ],
-      "mean_latency_ms": 29,
+      "mean_latency_ms": 32,
       "llm_share": 0.0,
       "llm_calls_per_1000": 0,
       "n": 600
