@@ -617,6 +617,17 @@
         "mean_latency_ms": 607,
         "n": 600
       },
+      "vs_llm": {
+        "mcnemar_p": 1.0,
+        "difference": -0.0017,
+        "ci95": [
+          -0.005,
+          0.0
+        ],
+        "cases_differing": 1,
+        "n": 600,
+        "messages": 60
+      },
       "curve": [
         {
           "threshold": 0.0,
@@ -779,6 +790,17 @@
         "llm_calls_per_1000": 432,
         "mean_latency_ms": 754,
         "n": 600
+      },
+      "vs_llm": {
+        "mcnemar_p": 0.0,
+        "difference": -0.0967,
+        "ci95": [
+          -0.1383,
+          -0.055
+        ],
+        "cases_differing": 84,
+        "n": 600,
+        "messages": 60
       },
       "curve": [
         {

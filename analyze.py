@@ -116,6 +116,30 @@ def stats(rows):
 # Fallback policy
 # ---------------------------------------------------------------------------
 
+def paired_vs_llm(cases, primary, threshold, reps=10000, seed=0):
+    """Fallback minus LLM-alone accuracy on the same cases, with a 95% bootstrap CI
+    that resamples whole messages (example_id), since cases of one message are not independent."""
+    by_msg = defaultdict(list)
+    for c in cases:
+        first = c[primary]
+        use_first = first["confidence"] is not None and first["confidence"] >= threshold
+        got = first["correct"] if use_first else c[FALLBACK]["correct"]
+        by_msg[first["example_id"]].append(int(got) - int(c[FALLBACK]["correct"]))
+    msgs = list(by_msg)
+    rng = random.Random(seed)
+    diffs = []
+    for _ in range(reps):
+        pick = [rng.choice(msgs) for _ in msgs]
+        diffs.append(sum(sum(by_msg[m]) for m in pick) / sum(len(by_msg[m]) for m in pick))
+    diffs.sort()
+    n = sum(len(v) for v in by_msg.values())
+    all_d = [d for v in by_msg.values() for d in v]
+    b, c = sum(d > 0 for d in all_d), sum(d < 0 for d in all_d)  # discordant cases, exact two-sided McNemar
+    p = min(1.0, 2 * sum(math.comb(b + c, i) for i in range(min(b, c) + 1)) / 2 ** (b + c)) if b + c else 1.0
+    return {"mcnemar_p": round(p, 4), "difference": round(sum(all_d) / n, 4), "ci95": [round(diffs[int(0.025 * reps)], 4), round(diffs[int(0.975 * reps)], 4)],
+            "cases_differing": sum(d != 0 for d in all_d), "n": n, "messages": len(msgs)}
+
+
 def simulate(cases, primary, threshold):
     k = calls = 0
     latency = []
@@ -307,6 +331,7 @@ def main():
                 "chosen_on": "val" if has_split else "all (in-sample)",
                 "reported_on": "test" if has_split else "all (in-sample)",
                 "result": simulate(report, primary, best["threshold"]),
+                "vs_llm": paired_vs_llm(report, primary, best["threshold"]),
                 "curve": [simulate(report, primary, t) for t in SWEEP],
             }
 
