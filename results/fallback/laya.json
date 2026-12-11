@@ -3,14 +3,14 @@
   "model": "laya",
   "chosen_threshold": 0.95,
   "test": {
-    "accuracy": 0.8133,
+    "accuracy": 0.8183,
     "accuracy_ci": [
-      0.7802,
-      0.8425
+      0.7855,
+      0.8471
     ],
     "llm_share": 0.4317,
     "llm_calls_per_1000": 432,
-    "mean_latency_ms": 1200,
+    "mean_latency_ms": 754,
     "n": 600,
     "threshold": 0.95
   },
@@ -23,7 +23,7 @@
       ],
       "llm_share": 0.1167,
       "llm_calls_per_1000": 117,
-      "mean_latency_ms": 353,
+      "mean_latency_ms": 226,
       "n": 600,
       "threshold": 0.5
     },
@@ -35,7 +35,7 @@
       ],
       "llm_share": 0.1533,
       "llm_calls_per_1000": 153,
-      "mean_latency_ms": 448,
+      "mean_latency_ms": 280,
       "n": 600,
       "threshold": 0.55
     },
@@ -47,7 +47,7 @@
       ],
       "llm_share": 0.1783,
       "llm_calls_per_1000": 178,
-      "mean_latency_ms": 516,
+      "mean_latency_ms": 316,
       "n": 600,
       "threshold": 0.6
     },
@@ -59,7 +59,7 @@
       ],
       "llm_share": 0.2067,
       "llm_calls_per_1000": 207,
-      "mean_latency_ms": 590,
+      "mean_latency_ms": 362,
       "n": 600,
       "threshold": 0.65
     },
@@ -71,45 +71,33 @@
       ],
       "llm_share": 0.2317,
       "llm_calls_per_1000": 232,
-      "mean_latency_ms": 654,
+      "mean_latency_ms": 405,
       "n": 600,
       "threshold": 0.7
     },
     {
-      "accuracy": 0.7717,
+      "accuracy": 0.7733,
       "accuracy_ci": [
-        0.7364,
-        0.8035
+        0.7382,
+        0.805
       ],
       "llm_share": 0.25,
       "llm_calls_per_1000": 250,
-      "mean_latency_ms": 705,
+      "mean_latency_ms": 442,
       "n": 600,
       "threshold": 0.75
     },
     {
-      "accuracy": 0.7767,
+      "accuracy": 0.78,
       "accuracy_ci": [
-        0.7416,
-        0.8082
+        0.7451,
+        0.8113
       ],
       "llm_share": 0.2783,
       "llm_calls_per_1000": 278,
-      "mean_latency_ms": 792,
+      "mean_latency_ms": 496,
       "n": 600,
       "threshold": 0.8
-    },
-    {
-      "accuracy": 0.79,
-      "accuracy_ci": [
-        0.7556,
-        0.8207
-      ],
-      "llm_share": 0.3167,
-      "llm_calls_per_1000": 317,
-      "mean_latency_ms": 899,
-      "n": 600,
-      "threshold": 0.85
     },
     {
       "accuracy": 0.7933,
@@ -117,21 +105,33 @@
         0.7591,
         0.8238
       ],
+      "llm_share": 0.3167,
+      "llm_calls_per_1000": 317,
+      "mean_latency_ms": 554,
+      "n": 600,
+      "threshold": 0.85
+    },
+    {
+      "accuracy": 0.7983,
+      "accuracy_ci": [
+        0.7644,
+        0.8285
+      ],
       "llm_share": 0.3583,
       "llm_calls_per_1000": 358,
-      "mean_latency_ms": 1015,
+      "mean_latency_ms": 633,
       "n": 600,
       "threshold": 0.9
     },
     {
-      "accuracy": 0.8133,
+      "accuracy": 0.8183,
       "accuracy_ci": [
-        0.7802,
-        0.8425
+        0.7855,
+        0.8471
       ],
       "llm_share": 0.4317,
       "llm_calls_per_1000": 432,
-      "mean_latency_ms": 1200,
+      "mean_latency_ms": 754,
       "n": 600,
       "threshold": 0.95
     }
@@ -149,33 +149,33 @@
     ],
     "llm_share": 0.0,
     "llm_calls_per_1000": 0,
-    "mean_latency_ms": 29,
-    "p95_latency_ms": 36,
+    "mean_latency_ms": 32,
+    "p95_latency_ms": 40,
     "n": 600
   },
   "llm_alone": {
-    "accuracy": 0.905,
+    "accuracy": 0.915,
     "accuracy_ci": [
-      0.8789,
-      0.926
+      0.89,
+      0.9348
     ],
     "llm_share": 1.0,
     "llm_calls_per_1000": 1000,
-    "mean_latency_ms": 2601,
-    "p95_latency_ms": 3858,
+    "mean_latency_ms": 1553,
+    "p95_latency_ms": 3102,
     "n": 600
   },
   "by_tools": {
     "5": {
       "fallback": {
-        "accuracy": 0.9583,
+        "accuracy": 0.975,
         "accuracy_ci": [
-          0.9062,
-          0.9821
+          0.9291,
+          0.9915
         ],
         "llm_share": 0.6667,
         "llm_calls_per_1000": 667,
-        "mean_latency_ms": 1660,
+        "mean_latency_ms": 1040,
         "n": 120
       },
       "alone": {
@@ -186,33 +186,33 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 27,
-        "p95_latency_ms": 31,
+        "mean_latency_ms": 29,
+        "p95_latency_ms": 34,
         "n": 120
       },
       "llm_alone": {
-        "accuracy": 0.9583,
+        "accuracy": 0.975,
         "accuracy_ci": [
-          0.9062,
-          0.9821
+          0.9291,
+          0.9915
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2419,
-        "p95_latency_ms": 3317,
+        "mean_latency_ms": 1480,
+        "p95_latency_ms": 3011,
         "n": 120
       }
     },
     "10": {
       "fallback": {
-        "accuracy": 0.9583,
+        "accuracy": 0.9667,
         "accuracy_ci": [
-          0.9062,
-          0.9821
+          0.9174,
+          0.987
         ],
         "llm_share": 0.5,
         "llm_calls_per_1000": 500,
-        "mean_latency_ms": 1396,
+        "mean_latency_ms": 880,
         "n": 120
       },
       "alone": {
@@ -223,8 +223,8 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 26,
-        "p95_latency_ms": 31,
+        "mean_latency_ms": 29,
+        "p95_latency_ms": 32,
         "n": 120
       },
       "llm_alone": {
@@ -235,21 +235,21 @@
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2579,
-        "p95_latency_ms": 4128,
+        "mean_latency_ms": 1525,
+        "p95_latency_ms": 3053,
         "n": 120
       }
     },
     "20": {
       "fallback": {
-        "accuracy": 0.875,
+        "accuracy": 0.8833,
         "accuracy_ci": [
-          0.804,
-          0.9228
+          0.8137,
+          0.9292
         ],
         "llm_share": 0.3083,
         "llm_calls_per_1000": 308,
-        "mean_latency_ms": 949,
+        "mean_latency_ms": 590,
         "n": 120
       },
       "alone": {
@@ -260,33 +260,33 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 27,
-        "p95_latency_ms": 32,
+        "mean_latency_ms": 30,
+        "p95_latency_ms": 33,
         "n": 120
       },
       "llm_alone": {
-        "accuracy": 0.925,
+        "accuracy": 0.9417,
         "accuracy_ci": [
-          0.8636,
-          0.96
+          0.8845,
+          0.9715
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2754,
-        "p95_latency_ms": 4254,
+        "mean_latency_ms": 1598,
+        "p95_latency_ms": 3234,
         "n": 120
       }
     },
     "40": {
       "fallback": {
-        "accuracy": 0.6417,
+        "accuracy": 0.6333,
         "accuracy_ci": [
-          0.5527,
-          0.7218
+          0.5442,
+          0.7142
         ],
         "llm_share": 0.2667,
         "llm_calls_per_1000": 267,
-        "mean_latency_ms": 821,
+        "mean_latency_ms": 487,
         "n": 120
       },
       "alone": {
@@ -297,20 +297,20 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 28,
-        "p95_latency_ms": 34,
+        "mean_latency_ms": 31,
+        "p95_latency_ms": 35,
         "n": 120
       },
       "llm_alone": {
-        "accuracy": 0.8583,
+        "accuracy": 0.8667,
         "accuracy_ci": [
-          0.7848,
-          0.9096
+          0.7944,
+          0.9162
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2648,
-        "p95_latency_ms": 3878,
+        "mean_latency_ms": 1558,
+        "p95_latency_ms": 3102,
         "n": 120
       }
     },
@@ -323,7 +323,7 @@
         ],
         "llm_share": 0.4167,
         "llm_calls_per_1000": 417,
-        "mean_latency_ms": 1171,
+        "mean_latency_ms": 774,
         "n": 120
       },
       "alone": {
@@ -334,20 +334,20 @@
         ],
         "llm_share": 0.0,
         "llm_calls_per_1000": 0,
-        "mean_latency_ms": 35,
-        "p95_latency_ms": 37,
+        "mean_latency_ms": 40,
+        "p95_latency_ms": 42,
         "n": 120
       },
       "llm_alone": {
-        "accuracy": 0.8167,
+        "accuracy": 0.825,
         "accuracy_ci": [
-          0.738,
-          0.8757
+          0.7472,
+          0.8826
         ],
         "llm_share": 1.0,
         "llm_calls_per_1000": 1000,
-        "mean_latency_ms": 2606,
-        "p95_latency_ms": 3696,
+        "mean_latency_ms": 1602,
+        "p95_latency_ms": 2935,
         "n": 120
       }
     }

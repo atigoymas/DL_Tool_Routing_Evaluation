@@ -1,0 +1,225 @@
+{
+  "metric": "accuracy",
+  "model": "fallback",
+  "jev_llm": {
+    "by_tools": {
+      "5": {
+        "accuracy": 0.975,
+        "accuracy_ci": [
+          0.9428,
+          0.9893
+        ],
+        "n": 200
+      },
+      "10": {
+        "accuracy": 0.97,
+        "accuracy_ci": [
+          0.9361,
+          0.9862
+        ],
+        "n": 200
+      },
+      "20": {
+        "accuracy": 0.935,
+        "accuracy_ci": [
+          0.892,
+          0.9616
+        ],
+        "n": 200
+      },
+      "40": {
+        "accuracy": 0.89,
+        "accuracy_ci": [
+          0.8391,
+          0.9262
+        ],
+        "n": 200
+      },
+      "77": {
+        "accuracy": 0.84,
+        "accuracy_ci": [
+          0.7829,
+          0.8843
+        ],
+        "n": 200
+      }
+    },
+    "draw_spread": {
+      "5": {
+        "set0": 0.98,
+        "set1": 0.97,
+        "difference": 0.01
+      },
+      "10": {
+        "set0": 0.98,
+        "set1": 0.96,
+        "difference": 0.02
+      },
+      "20": {
+        "set0": 0.92,
+        "set1": 0.95,
+        "difference": 0.03
+      },
+      "40": {
+        "set0": 0.89,
+        "set1": 0.89,
+        "difference": 0.0
+      },
+      "77": {
+        "set0": 0.84,
+        "set1": 0.84,
+        "difference": 0.0
+      }
+    },
+    "breaking_point": 40,
+    "threshold": 0.95,
+    "vs_llm": {
+      "5": {
+        "model_only": 0,
+        "llm_only": 0,
+        "p_value": 1.0,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      "10": {
+        "model_only": 0,
+        "llm_only": 0,
+        "p_value": 1.0,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      "20": {
+        "model_only": 0,
+        "llm_only": 2,
+        "p_value": 0.5,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      "40": {
+        "model_only": 1,
+        "llm_only": 0,
+        "p_value": 1.0,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      "77": {
+        "model_only": 0,
+        "llm_only": 0,
+        "p_value": 1.0,
+        "p_holm": 1.0,
+        "significant": false
+      }
+    }
+  },
+  "laya_llm": {
+    "by_tools": {
+      "5": {
+        "accuracy": 0.975,
+        "accuracy_ci": [
+          0.9428,
+          0.9893
+        ],
+        "n": 200
+      },
+      "10": {
+        "accuracy": 0.97,
+        "accuracy_ci": [
+          0.9361,
+          0.9862
+        ],
+        "n": 200
+      },
+      "20": {
+        "accuracy": 0.875,
+        "accuracy_ci": [
+          0.822,
+          0.9139
+        ],
+        "n": 200
+      },
+      "40": {
+        "accuracy": 0.685,
+        "accuracy_ci": [
+          0.6176,
+          0.7454
+        ],
+        "n": 200
+      },
+      "77": {
+        "accuracy": 0.635,
+        "accuracy_ci": [
+          0.5663,
+          0.6986
+        ],
+        "n": 200
+      }
+    },
+    "draw_spread": {
+      "5": {
+        "set0": 0.98,
+        "set1": 0.97,
+        "difference": 0.01
+      },
+      "10": {
+        "set0": 0.97,
+        "set1": 0.97,
+        "difference": 0.0
+      },
+      "20": {
+        "set0": 0.88,
+        "set1": 0.87,
+        "difference": 0.01
+      },
+      "40": {
+        "set0": 0.72,
+        "set1": 0.65,
+        "difference": 0.07
+      },
+      "77": {
+        "set0": 0.64,
+        "set1": 0.63,
+        "difference": 0.01
+      }
+    },
+    "breaking_point": 20,
+    "threshold": 0.95,
+    "vs_llm": {
+      "5": {
+        "model_only": 0,
+        "llm_only": 0,
+        "p_value": 1.0,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      "10": {
+        "model_only": 1,
+        "llm_only": 1,
+        "p_value": 1.0,
+        "p_holm": 1.0,
+        "significant": false
+      },
+      "20": {
+        "model_only": 3,
+        "llm_only": 17,
+        "p_value": 0.0026,
+        "p_holm": 0.0077,
+        "significant": true
+      },
+      "40": {
+        "model_only": 5,
+        "llm_only": 45,
+        "p_value": 0.0,
+        "p_holm": 0.0,
+        "significant": true
+      },
+      "77": {
+        "model_only": 6,
+        "llm_only": 47,
+        "p_value": 0.0,
+        "p_holm": 0.0,
+        "significant": true
+      }
+    }
+  },
+  "status": "done"
+}

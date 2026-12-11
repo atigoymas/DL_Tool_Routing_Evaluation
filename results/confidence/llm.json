@@ -1,0 +1,9 @@
+{
+  "metric": "confidence",
+  "model": "llm",
+  "meaning": "LLM does not report confidence.",
+  "before": {},
+  "temperature": {},
+  "isotonic": {},
+  "status": "done"
+}

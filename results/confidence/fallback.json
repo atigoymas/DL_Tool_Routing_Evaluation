@@ -1,0 +1,171 @@
+{
+  "metric": "confidence",
+  "model": "fallback",
+  "meaning": "Confidence of the final answering router.",
+  "modes": {
+    "jev_llm": {
+      "meaning": "Confidence of the selected router when available.",
+      "before": {
+        "ece": 0.0276,
+        "auroc": 0.7794,
+        "high_conf_errors": 14,
+        "n_wrong": 14,
+        "reliability": [
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "confidence": 0.9953,
+            "accuracy": 0.9677,
+            "n": 434
+          }
+        ]
+      },
+      "temperature": {
+        "T": 1.75,
+        "ece": 0.0084,
+        "auroc": 0.7794,
+        "high_conf_errors": 14,
+        "n_wrong": 14,
+        "reliability": [
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "confidence": 0.8596,
+            "accuracy": 0.8438,
+            "n": 32
+          },
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "confidence": 0.9854,
+            "accuracy": 0.9776,
+            "n": 402
+          }
+        ]
+      },
+      "isotonic": {
+        "ece": 0.0161,
+        "auroc": 0.7781,
+        "high_conf_errors": 14,
+        "n_wrong": 14,
+        "reliability": [
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "confidence": 0.9838,
+            "accuracy": 0.9677,
+            "n": 434
+          }
+        ]
+      },
+      "status": "done",
+      "threshold": 0.95,
+      "n_selected": 1000,
+      "n_with_confidence": 745
+    },
+    "laya_llm": {
+      "meaning": "Confidence of the selected router when available.",
+      "before": {
+        "ece": 0.2504,
+        "auroc": 0.5435,
+        "high_conf_errors": 88,
+        "n_wrong": 88,
+        "reliability": [
+          {
+            "bin": [
+              0.9,
+              1.0
+            ],
+            "confidence": 0.9923,
+            "accuracy": 0.7419,
+            "n": 341
+          }
+        ]
+      },
+      "temperature": {
+        "T": 5.0,
+        "ece": 0.0728,
+        "auroc": 0.5327,
+        "high_conf_errors": 44,
+        "n_wrong": 88,
+        "reliability": [
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "confidence": 0.6702,
+            "accuracy": 0.7324,
+            "n": 71
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "confidence": 0.7476,
+            "accuracy": 0.7093,
+            "n": 86
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "confidence": 0.8539,
+            "accuracy": 0.7609,
+            "n": 184
+          }
+        ]
+      },
+      "isotonic": {
+        "ece": 0.05,
+        "auroc": 0.5492,
+        "high_conf_errors": 30,
+        "n_wrong": 88,
+        "reliability": [
+          {
+            "bin": [
+              0.6,
+              0.7
+            ],
+            "confidence": 0.6725,
+            "accuracy": 0.8182,
+            "n": 11
+          },
+          {
+            "bin": [
+              0.7,
+              0.8
+            ],
+            "confidence": 0.7294,
+            "accuracy": 0.7005,
+            "n": 187
+          },
+          {
+            "bin": [
+              0.8,
+              0.9
+            ],
+            "confidence": 0.8604,
+            "accuracy": 0.7902,
+            "n": 143
+          }
+        ]
+      },
+      "status": "done",
+      "threshold": 0.95,
+      "n_selected": 1000,
+      "n_with_confidence": 582
+    }
+  },
+  "status": "done"
+}

@@ -1,0 +1,76 @@
+{
+  "metric": "accuracy",
+  "model": "llm",
+  "by_tools": {
+    "5": {
+      "accuracy": 0.975,
+      "accuracy_ci": [
+        0.9428,
+        0.9893
+      ],
+      "n": 200
+    },
+    "10": {
+      "accuracy": 0.97,
+      "accuracy_ci": [
+        0.9361,
+        0.9862
+      ],
+      "n": 200
+    },
+    "20": {
+      "accuracy": 0.945,
+      "accuracy_ci": [
+        0.9042,
+        0.969
+      ],
+      "n": 200
+    },
+    "40": {
+      "accuracy": 0.885,
+      "accuracy_ci": [
+        0.8334,
+        0.9221
+      ],
+      "n": 200
+    },
+    "77": {
+      "accuracy": 0.84,
+      "accuracy_ci": [
+        0.7829,
+        0.8843
+      ],
+      "n": 200
+    }
+  },
+  "draw_spread": {
+    "5": {
+      "set0": 0.98,
+      "set1": 0.97,
+      "difference": 0.01
+    },
+    "10": {
+      "set0": 0.98,
+      "set1": 0.96,
+      "difference": 0.02
+    },
+    "20": {
+      "set0": 0.93,
+      "set1": 0.96,
+      "difference": 0.03
+    },
+    "40": {
+      "set0": 0.89,
+      "set1": 0.88,
+      "difference": 0.01
+    },
+    "77": {
+      "set0": 0.84,
+      "set1": 0.84,
+      "difference": 0.0
+    }
+  },
+  "breaking_point": 40,
+  "vs_llm": {},
+  "status": "done"
+}

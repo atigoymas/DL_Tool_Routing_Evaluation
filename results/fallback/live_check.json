@@ -1,0 +1,47 @@
+{
+  "n": 30,
+  "thresholds": {
+    "jev": 0.95,
+    "laya": 0.95
+  },
+  "threshold_source": {
+    "jev": "val",
+    "laya": "val"
+  },
+  "modes": {
+    "jev_llm": {
+      "threshold": 0.95,
+      "live": {
+        "n": 30,
+        "errors": 0,
+        "accuracy": 0.9,
+        "llm_share": 0.3,
+        "mean_latency_ms": 850
+      },
+      "simulated": {
+        "n": 30,
+        "accuracy": 0.9333,
+        "llm_share": 0.3333,
+        "same_route": 0.9667,
+        "same_intent": 0.9667
+      }
+    },
+    "laya_llm": {
+      "threshold": 0.95,
+      "live": {
+        "n": 30,
+        "errors": 0,
+        "accuracy": 0.9667,
+        "llm_share": 0.3667,
+        "mean_latency_ms": 1339
+      },
+      "simulated": {
+        "n": 30,
+        "accuracy": 0.9333,
+        "llm_share": 0.3667,
+        "same_route": 1.0,
+        "same_intent": 0.9667
+      }
+    }
+  }
+}

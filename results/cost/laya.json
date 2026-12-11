@@ -9,69 +9,69 @@
   "overall": {
     "requests": 1000,
     "latency_ms": {
-      "median": 27,
-      "p95": 36,
-      "mean": 42
+      "median": 30,
+      "p95": 40,
+      "mean": 32
     },
-    "usd_per_request": 6.12e-06,
-    "usd_per_1000": 0.00612,
-    "usd_per_1000_correct": 0.00921
+    "usd_per_request": 4.69e-06,
+    "usd_per_1000": 0.00469,
+    "usd_per_1000_correct": 0.00706
   },
   "by_tools": {
     "5": {
       "requests": 200,
       "latency_ms": {
-        "median": 26,
-        "p95": 33,
-        "mean": 93
+        "median": 29,
+        "p95": 35,
+        "mean": 29
       },
-      "usd_per_request": 1.358e-05,
-      "usd_per_1000": 0.01358,
-      "usd_per_1000_correct": 0.015
+      "usd_per_request": 4.29e-06,
+      "usd_per_1000": 0.00429,
+      "usd_per_1000_correct": 0.00474
     },
     "10": {
       "requests": 200,
       "latency_ms": {
-        "median": 26,
-        "p95": 31,
-        "mean": 26
+        "median": 29,
+        "p95": 33,
+        "mean": 30
       },
-      "usd_per_request": 3.84e-06,
-      "usd_per_1000": 0.00384,
-      "usd_per_1000_correct": 0.00468
+      "usd_per_request": 4.4e-06,
+      "usd_per_1000": 0.0044,
+      "usd_per_1000_correct": 0.00537
     },
     "20": {
       "requests": 200,
       "latency_ms": {
-        "median": 26,
-        "p95": 33,
-        "mean": 27
+        "median": 29,
+        "p95": 34,
+        "mean": 30
       },
-      "usd_per_request": 3.91e-06,
-      "usd_per_1000": 0.00391,
-      "usd_per_1000_correct": 0.00547
+      "usd_per_request": 4.36e-06,
+      "usd_per_1000": 0.00436,
+      "usd_per_1000_correct": 0.0061
     },
     "40": {
       "requests": 200,
       "latency_ms": {
-        "median": 27,
-        "p95": 32,
-        "mean": 28
+        "median": 30,
+        "p95": 35,
+        "mean": 31
       },
-      "usd_per_request": 4.05e-06,
-      "usd_per_1000": 0.00405,
-      "usd_per_1000_correct": 0.00779
+      "usd_per_request": 4.55e-06,
+      "usd_per_1000": 0.00455,
+      "usd_per_1000_correct": 0.00875
     },
     "77": {
       "requests": 200,
       "latency_ms": {
-        "median": 35,
-        "p95": 38,
-        "mean": 36
+        "median": 40,
+        "p95": 42,
+        "mean": 40
       },
-      "usd_per_request": 5.2e-06,
-      "usd_per_1000": 0.0052,
-      "usd_per_1000_correct": 0.01446
+      "usd_per_request": 5.84e-06,
+      "usd_per_1000": 0.00584,
+      "usd_per_1000_correct": 0.01621
     }
   },
   "missing_cost": 0,
