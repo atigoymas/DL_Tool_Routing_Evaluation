@@ -4,10 +4,12 @@ Course project (CSE 598, Group 5). We compare two pretrained routers, **Laya** a
 
 **Question.** As the number of candidate tools grows (5, 10, 20, 40, 77), when does tool-selection accuracy degrade for Laya and Jev compared with the LLM, and does their confidence warn us when they are wrong? We also test a confidence-based fallback that sends low-confidence requests to the LLM.
 
+![Evaluation pipeline: each router sees the same k candidate tools; in a fallback variant the LLM answers only when the router's confidence is below the threshold t](docs/architecture.png)
+
 ## Models
 
-- **Laya** (`laya` 0.5.7): a local, non-autoregressive "System 1" decision engine that returns calibrated probabilities. Runs on CPU or GPU and downloads its checkpoint on first use (<https://huggingface.co/convaiinnovations/laya>).
-- **Jev** (`typesafe-sdk` 0.7.6): a hosted TypeSafe AI router (<https://typesafe.ai>). We call `system_one` with a `Choice` question and read `answer.choice` (prediction) and `answer.confidence`.
+- **Laya** (`laya` 0.3.26): a local, non-autoregressive "System 1" decision engine that returns calibrated probabilities. Runs on CPU or GPU and downloads its checkpoint on first use (<https://huggingface.co/convaiinnovations/laya>).
+- **Jev** (`typesafe-sdk` 0.7.2): a hosted TypeSafe AI router (<https://typesafe.ai>). We call `system_one` with a `Choice` question and read `answer.choice` (prediction) and `answer.confidence`.
 - **LLM baseline**: `openai/gpt5_6_luna`, prompted to return one tool name at temperature 0. It gives no confidence score.
 
 All models receive the same request, the same candidate tools and the same one-sentence descriptions (`data/tools.json`). Banking77 labels are the ground truth.
@@ -19,6 +21,8 @@ All models receive the same request, the same candidate tools and the same one-s
 - Messages are split 40 validation / 60 test. The fallback threshold is chosen on validation only and reported on the 600 test cases.
 
 ## Results
+
+![Accuracy vs. tool count, calibration, confidence on right vs. wrong answers, and test accuracy with the fallback](docs/results.png)
 
 The report and slides use the numbers in `results/summary.json`. Raw predictions for every model and description set are committed in `results/runs/`, so all results can be reproduced without API keys.
 
