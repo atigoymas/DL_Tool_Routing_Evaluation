@@ -1,106 +1,43 @@
 # Toolbox and Its Limits: Evaluating Tool Routing as the Tool Space Grows
 
-## Overview
+Course project (CSE 598, Group 5). We compare two pretrained routers, **Laya** and **Jev**, with a general-purpose **LLM baseline** (GPT-5.6 Luna) on **Banking77**, where each of the 77 banking intents is a tool. Nothing is trained or fine-tuned: all models are used through inference.
 
-This project studies tool-routing performance in **Laya** and **Jev**, using a general-purpose **LLM as a baseline**.
+**Question.** As the number of candidate tools grows (5, 10, 20, 40, 77), when does tool-selection accuracy degrade for Laya and Jev compared with the LLM, and does their confidence warn us when they are wrong? We also test a confidence-based fallback that sends low-confidence requests to the LLM.
 
-We use the **Banking77** dataset and treat each banking intent as a possible tool. We want to understand how increasing the number of available tools affects the model's ability to select the correct tool and whether confidence reflects incorrect decisions.
+## Models
 
-No model training or fine-tuning is required. We use pretrained models and evaluate them through inference.
+- **Laya** (`laya` 0.5.7): a local, non-autoregressive "System 1" decision engine that returns calibrated probabilities. Runs on CPU or GPU and downloads its checkpoint on first use (<https://huggingface.co/convaiinnovations/laya>).
+- **Jev** (`typesafe-sdk` 0.7.6): a hosted TypeSafe AI router (<https://typesafe.ai>). We call `system_one` with a `Choice` question and read `answer.choice` (prediction) and `answer.confidence`.
+- **LLM baseline**: `openai/gpt5_6_luna`, prompted to return one tool name at temperature 0. It gives no confidence score.
 
-## Research Question
-
-> **As the number of available tools increases, at what point does tool-selection performance begin to degrade for Laya and Jev compared with an LLM baseline, and do their confidence scores reliably reflect these failures?**
+All models receive the same request, the same candidate tools and the same one-sentence descriptions (`data/tools.json`). Banking77 labels are the ground truth.
 
 ## Experiment
 
-Each model will receive the same user request and the same set of candidate tools.
+- 100 Banking77 test messages (seed 0, `SEED = 0` in `prepare_dataset.py`), each run at 5, 10, 20, 40 and 77 candidate tools. The correct tool is always included; the rest are random distractors.
+- Two independent distractor draws per message and size (1,000 random cases), plus reordered copies (500 pairs), similar-distractor sets (300 cases), and short and detailed description variants. 1,800 cases per description set.
+- Messages are split 40 validation / 60 test. The fallback threshold is chosen on validation only and reported on the 600 test cases.
 
-For example:
+## Results
 
-```text
-User request:
-"The ATM kept my card."
-
-Candidate tools:
-- atm_support
-- card_not_working
-- card_swallowed
-- cash_withdrawal_charge
-- cash_withdrawal_not_recognised
-
-Correct tool:
-card_swallowed
-```
-
-We will increase the number of available tools:
-
-```text
-5 → 10 → 20 → 40 → 77
-```
-
-The correct tool will always be included. The other tools will act as competing choices.
-
-We will use multiple candidate sets and vary the order of the tools to check whether our results are consistent.
-
-## Baseline Analysis
-
-Our initial analysis focuses on two things:
-
-1. **Accuracy:** How does routing accuracy change as the number of available tools increases?
-2. **Confidence:** When Laya or Jev makes a wrong prediction, does its confidence decrease or does the model remain confident?
-
-The LLM will mainly be used as an accuracy baseline.
-
-## Current Work
-
-We are currently:
-
-- representing Banking77 intents as tools with shared descriptions;
-- creating candidate sets for different tool-space sizes;
-- setting up Laya, Jev, and the LLM;
-- checking what confidence scores Laya and Jev provide;
-- building a shared evaluation pipeline;
-- running initial accuracy and confidence experiments.
-
-## Next Step
-
-After the baseline experiment, we plan to test a **confidence-based fallback**.
-
-If Laya or Jev has low confidence in its prediction, the request will be sent to the LLM.
-
-The confidence threshold will be selected using validation data and evaluated on held-out test examples.
-
-We will compare:
-
-- accuracy;
-- latency;
-- cost;
-- percentage of requests sent to the LLM.
-
-## Optional Future Work
-
-If time permits, we may further investigate why routing failures happen.
-
-Possible areas include:
-
-- **Similar tools:** whether the model confuses tools with similar purposes.
-- **Ambiguous requests:** whether unclear user requests make routing more difficult and whether confidence reflects this uncertainty.
-- **Tool descriptions:** whether changing how a tool is described affects the selected tool.
-- **Tool ordering:** whether changing the order of the available tools affects the prediction.
-- **High-confidence errors:** cases where the model selects the wrong tool while remaining highly confident.
-
-The exact failure analysis will depend on what we observe in the baseline experiments.
+The report and slides use the numbers in `results/summary.json`. Raw predictions for every model and description set are committed in `results/runs/`, so all results can be reproduced without API keys.
 
 ## Reproducing the results
 
-All commands run from the repository root (Python 3.12).
+### Reproduce the report numbers without API keys
 
 ```bash
 pip install -r requirements.txt
+python analyze.py                    # reads the committed results/runs/*.json, writes results/summary.json
+for m in laya jev llm fallback; do python -m analysis.cost.$m; done   # cost and latency table
+python analysis/make_figures.py      # writes report/figures/routing.pdf (folder is created if missing)
 ```
 
-Credentials, set in the terminal (no `.env` file needed):
+`analyze.py` produces accuracy, calibration, AUROC, controlled comparisons, error categories and fallback thresholds. Cost, latency and the per-member metrics come from `python -m analysis.<metric>.<model>` (step 4 below). The committed `results/runs/` files are used by default; `results/results.json` (a small pilot) is only a fallback when `results/runs/` is empty. Re-running the models themselves needs the credentials below.
+
+All commands run from the repository root (Python 3.12).
+
+To re-run the models themselves you also need credentials, set in the terminal (no `.env` file needed):
 
 - LLM baseline: `CREATEAI_SERVICE_TOKEN`
 - Jev: `TYPESAFE_API_KEY` (read by `typesafe-sdk`)
@@ -115,7 +52,7 @@ Credentials, set in the terminal (no `.env` file needed):
 | 4. Each member's metrics for their model (accuracy, confidence, failures, fallback, cost) | each member | `python -m analysis.<metric>.<laya\|jev\|llm\|fallback>` | `results/<metric>/<model>.json` |
 | 5. Report figure | fallback-agent owner | `python analysis/make_figures.py` | `report/figures/routing.pdf` |
 
-Without `results/runs/`, `analyze.py` uses the pilot run in `results/results.json`. Cost and latency per model: `python -m analysis.cost.<laya|jev|llm|fallback>`, using real token counts from each API and the list prices (with sources) in `data/prices.json`. `analyze.py` chooses the fallback threshold on the `val` split and reports it on the `test` split when the test cases have a `split` field; otherwise it marks the results as in-sample.
+Cost and latency per model: `python -m analysis.cost.<laya|jev|llm|fallback>`, using real token counts from each API and the list prices (with sources) in `data/prices.json`. `analyze.py` chooses the fallback threshold on the `val` split and reports it on the `test` split when the test cases have a `split` field; otherwise it marks the results as in-sample.
 
 ## Banking support agent (demo)
 
